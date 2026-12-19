@@ -60,6 +60,16 @@ export function match(p, f, now = cityNow(), catName = '') {
 }
 export const isFree = (p) => p.price_min === 0 && p.price_max === 0;
 
+// Погода Open-Meteo: адрес запроса и перевод ответа. Нужны и серверу, и версии для GitHub Pages.
+export const WEATHER_URL = 'https://api.open-meteo.com/v1/forecast?latitude=49.8047&longitude=73.1094&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m,is_day&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=Asia%2FAlmaty&forecast_days=3&wind_speed_unit=ms';
+export function weatherOut(j) {
+  const c = j.current;
+  return {
+    temp: Math.round(c.temperature_2m), feels: Math.round(c.apparent_temperature), code: c.weather_code, wind: Math.round(c.wind_speed_10m), day: !!c.is_day, time: c.time,
+    daily: j.daily.time.map((t, i) => ({ date: t, code: j.daily.weather_code[i], max: Math.round(j.daily.temperature_2m_max[i]), min: Math.round(j.daily.temperature_2m_min[i]) })),
+  };
+}
+
 export function weatherKind(w) {
   if (w.temp <= -10) return 'frost';
   if ((w.code >= 71 && w.code <= 77) || w.code === 85 || w.code === 86) return 'snow';

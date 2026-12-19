@@ -12,6 +12,7 @@ if (fs.existsSync(envFile)) process.loadEnvFile(envFile);
 const { all, get, run, insert, uniqueSlug, DATA_DIR, UPLOADS_DIR, ROOT } = require('./db');
 
 const aizere = require('./aizere');
+const { WEATHER_URL, weatherOut } = require('../public/logic.js');
 
 const env = process.env;
 const AI_KEY = (env.ANTHROPIC_API_KEY || '').trim();
@@ -137,14 +138,9 @@ let weatherCache = null; let weatherJob = null;
 async function weather() {
   if (weatherCache && Date.now() - weatherCache.at < 10 * 60e3) return weatherCache.data;
   weatherJob ??= (async () => {
-    const u = 'https://api.open-meteo.com/v1/forecast?latitude=49.8047&longitude=73.1094&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m,is_day&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=Asia%2FAlmaty&forecast_days=3&wind_speed_unit=ms';
-    const r = await fetch(u, { signal: AbortSignal.timeout(8000) });
+    const r = await fetch(WEATHER_URL, { signal: AbortSignal.timeout(8000) });
     if (!r.ok) throw new Error(`Open-Meteo ${r.status}`);
-    const j = await r.json(); const c = j.current;
-    const data = {
-      temp: Math.round(c.temperature_2m), feels: Math.round(c.apparent_temperature), code: c.weather_code, wind: Math.round(c.wind_speed_10m), day: !!c.is_day, time: c.time,
-      daily: j.daily.time.map((t, i) => ({ date: t, code: j.daily.weather_code[i], max: Math.round(j.daily.temperature_2m_max[i]), min: Math.round(j.daily.temperature_2m_min[i]) })),
-    };
+    const data = weatherOut(await r.json());
     weatherCache = { at: Date.now(), data };
     return data;
   })().finally(() => { weatherJob = null; });

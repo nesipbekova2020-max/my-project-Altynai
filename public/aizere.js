@@ -23,7 +23,7 @@ export function simpleAnswer(text, { data, weather, ctx = {}, index = [], now })
   const s = ` ${norm(text).replace(/[^\p{L}\p{N}\s]/gu, ' ').replace(/\s+/g, ' ').trim()} `; const out = (o) => ({ ...none, ctx, ...o });
   if (has(s, ' не хочу жить| не хочется жить| покончить с| суицид| убить себя| хочу умереть| самоубий')) return out({ reply: 'Мне очень жаль, что тебе сейчас так тяжело. Пожалуйста, не оставайся с этим в одиночестве: позвони близкому человеку или врачу. Если есть опасность для жизни, звони 112 прямо сейчас.' });
   if (has(s, ' интернет| тариф| вайфай| wifi| wi fi| роутер| казахтелеком')) return out({ reply: 'Тарифы Казахтелекома и проверка адреса собраны в разделе «Интернет для дома». Доступность по адресу подтверждает только сам оператор.', links: ['/internet'] });
-  if (has(s, ' заброн| бронь| брони| столик')) return out({ reply: 'Открой страницу места и нажми «Забронировать». Это запрос: бронью он станет после подтверждения. Статус виден в «Избранном».', links: ['/places', '/favorites'] });
+  if (has(s, ' заброн| бронь| брони| столик')) return out(data.static ? { reply: 'Через эту версию сайта забронировать нельзя. Открой страницу места: если телефон известен, он там есть.', links: ['/places'] } : { reply: 'Открой страницу места и нажми «Забронировать». Это запрос: бронью он станет после подтверждения. Статус виден в «Избранном».', links: ['/places', '/favorites'] });
   if (has(s, ' концерт| событи| мероприят| афиш| билет')) return out(data.events.length ? { reply: 'Вот ближайшие события в Караганде.', events: data.events.slice(0, 3).map((e) => e.id), links: ['/events'] } : { reply: 'Ближайших событий в афише пока нет.', links: ['/events'] });
 
   const moods = MOODS.filter(([w]) => has(s, w)); const kinds = KINDS.filter(([w]) => has(s, w)).map((x) => x[1]); const more = has(s, ' еще | другое | другие | не подходит');
@@ -87,7 +87,7 @@ export function mountAizere(h) { // h: помощники из app.js
   function bubble(m, last) {
     if (m.role === 'user') return `<div class="azme"><p>${esc(m.text)}</p></div>`;
     const pl = (m.places || []).map((id) => data.places.find((p) => p.id === id)).filter(Boolean); const ev = (m.events || []).map((id) => h.index().find((x) => x.type === 'event' && x.e.id === id)).filter(Boolean);
-    return `<div class="azshe"><p>${esc(m.text).replace(/\n+/g, '<br>')}</p>${pl.map(placeRow).join('')}${ev.map(hit).join('')}${m.links?.length ? `<div class="azlinks">${m.links.map((u) => `<a href="${u}">${PAGE[u]}${icon('arrow')}</a>`).join('')}</div>` : ''}${last ? chips(m.suggestions) : ''}</div>`;
+    return `<div class="azshe"><p>${esc(m.text).replace(/\n+/g, '<br>')}</p>${pl.map(placeRow).join('')}${ev.map(hit).join('')}${m.links?.length ? `<div class="azlinks">${m.links.map((u) => `<a href="${h.at(u)}">${PAGE[u]}${icon('arrow')}</a>`).join('')}</div>` : ''}${last ? chips(m.suggestions) : ''}</div>`;
   }
   function draw() {
     const hello = `<div class="azshe"><p>Привет! Я Айзере. Расскажи, какое у тебя настроение и с кем идёшь, а я подберу место в Караганде.</p>${log.length ? '' : chips(START)}</div>`;

@@ -1,14 +1,18 @@
-import { icon } from '/icons.js';
-import kk from '/kk.js';
-import * as L10 from '/logic.js';
-import { mountAizere, FACE, START } from '/aizere.js';
+import { icon } from './icons.js';
+import kk from './kk.js';
+import * as L10 from './logic.js';
+import { mountAizere, FACE, START } from './aizere.js';
 
-const { WEATHER, AGE, GROUP, BUDGET, TIME, KEYS, match, openState, isFree, cityNow, weatherKind, weatherText, ADVICE, searchItems, skyKind, skyHtml } = L10;
+const { WEATHER, AGE, GROUP, BUDGET, TIME, KEYS, match, openState, isFree, cityNow, weatherKind, weatherText, ADVICE, searchItems, skyKind, skyHtml, WEATHER_URL, weatherOut } = L10;
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const ASK = 'Уточняйте у заведения';
 const main = $('#main'); const dialog = $('#dialog');
+// Версия для GitHub Pages: сайт лежит в подпапке (BASE) и работает без сервера (STATIC). Её собирает tools/build-pages.mjs.
+const { base: BASE = '', static: STATIC } = document.documentElement.dataset;
+const at = (u) => (BASE && /^\/(?!\/)/.test(u) ? BASE + u : u);
+const here = () => location.pathname.slice(BASE.length) || '/';
 
 // ───────── Хранилище посетителя ─────────
 const store = {
@@ -22,7 +26,17 @@ const t = (s) => (lang === 'kk' && kk[s]) || s;
 // ───────── Мелочи ─────────
 let toastTimer;
 function toast(m) { const el = $('#toast'); el.textContent = m; el.classList.add('on'); clearTimeout(toastTimer); toastTimer = setTimeout(() => el.classList.remove('on'), 3200); }
+async function noServer(url) {
+  if (url === '/api/assistant') return { mode: 'simple' };
+  if (url === '/api/internet/check') return { status: 'not_connected', url: data.settings.internet_check_url || 'https://telecom.kz/' };
+  if (url === '/api/want' || url === '/api/banner-click') return { ok: true };
+  const w = url === '/api/weather'; if (!w && url !== '/api/bootstrap') throw new Error('На этой версии сайта это не работает.');
+  const r = await fetch(w ? WEATHER_URL : at('/data.json'), w ? { referrerPolicy: 'no-referrer' } : {}); if (!r.ok) throw new Error('Не получилось загрузить данные. Попробуйте позже.');
+  const j = await r.json(); if (w) return weatherOut(j);
+  const d = cityNow().date; return { ...j, events: j.events.filter((e) => e.date >= d) };
+}
 async function call(url, body) {
+  if (STATIC) return noServer(url);
   let r;
   try { r = await fetch(url, body ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) } : {}); } catch { throw new Error('Нет связи с сайтом. Проверьте интернет и попробуйте ещё раз.'); }
   const j = await r.json().catch(() => ({}));
@@ -30,7 +44,7 @@ async function call(url, body) {
   return j;
 }
 // В бесплатный парк и торговый центр столик не бронируют.
-const bookable = (p) => !isFree(p) && p.category !== 'mall';
+const bookable = (p) => !STATIC && !isFree(p) && p.category !== 'mall';
 const money = (n) => `${Number(n).toLocaleString('ru-RU')} ₸`;
 const plural = (n, a, b, c) => { const x = n % 100; const y = n % 10; return `${n} ${x > 10 && x < 20 ? c : y === 1 ? a : y > 1 && y < 5 ? b : c}`; };
 const places = (n) => plural(n, 'место', 'места', 'мест');
@@ -42,7 +56,7 @@ const cat = (s) => data.categories.find((c) => c.slug === s) || { slug: s, name:
 const catName = (c) => (lang === 'kk' && c.name_kk) || c.name;
 const tel = (p) => `<a href="tel:${esc(p.replace(/[^\d+]/g, ''))}">${esc(p)}</a>`;
 const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return 'сайт'; } };
-const mapLink = (p) => (p.lat ? `/map?place=${p.slug}` : `https://2gis.kz/karaganda/search/${encodeURIComponent(`${p.name} ${p.address}`.trim())}`);
+const mapLink = (p) => (p.lat ? at(`/map?place=${p.slug}`) : `https://2gis.kz/karaganda/search/${encodeURIComponent(`${p.name} ${p.address}`.trim())}`);
 const ext = 'target="_blank" rel="noopener"';
 
 function status(p) {
@@ -63,7 +77,7 @@ function hoursText(p) {
 function cover(p, big = false) {
   const c = cat(p.category);
   return p.photo
-    ? `<img src="${esc(p.photo)}" alt="${esc(p.name)}" ${big ? '' : 'loading="lazy"'} decoding="async">`
+    ? `<img src="${esc(at(p.photo))}" alt="${esc(p.name)}" ${big ? '' : 'loading="lazy"'} decoding="async">`
     : `<span class="nophoto" style="--c:${esc(c.color)}">${icon(c.icon)}<small>Фото пока нет</small></span>`;
 }
 const heart = (p) => `<button class="heart ${fav.has(p.id) ? 'on' : ''}" data-fav="${p.id}" aria-pressed="${fav.has(p.id)}" aria-label="${fav.has(p.id) ? 'Убрать из избранного' : 'Добавить в избранное'}: ${esc(p.name)}">${icon('heart')}</button>`;
@@ -108,21 +122,21 @@ function eventCard(e) {
 }
 function banner(where) {
   const b = data.banners.filter((x) => x.placement === where);
-  return b.length ? `<section class="wrap">${b.map((x) => `<a class="ad" href="${esc(x.url || '/contacts')}" data-ad="${x.id}" ${/^https?:/.test(x.url) ? 'target="_blank" rel="noopener sponsored"' : ''}>${x.image ? `<img src="${esc(x.image)}" alt="" loading="lazy">` : ''}<span><small>Реклама${x.advertiser ? `. ${esc(x.advertiser)}` : ''}</small><b>${esc(x.title)}</b>${x.text ? `<span>${esc(x.text)}</span>` : ''}${x.button ? `<i class="btn">${esc(x.button)}</i>` : ''}</span></a>`).join('')}</section>` : '';
+  return b.length ? `<section class="wrap">${b.map((x) => `<a class="ad" href="${esc(at(x.url || '/contacts'))}" data-ad="${x.id}" ${/^https?:/.test(x.url) ? 'target="_blank" rel="noopener sponsored"' : ''}>${x.image ? `<img src="${esc(at(x.image))}" alt="" loading="lazy">` : ''}<span><small>Реклама${x.advertiser ? `. ${esc(x.advertiser)}` : ''}</small><b>${esc(x.title)}</b>${x.text ? `<span>${esc(x.text)}</span>` : ''}${x.button ? `<i class="btn">${esc(x.button)}</i>` : ''}</span></a>`).join('')}</section>` : '';
 }
 
 // ───────── Каркас ─────────
-const NAV = [['/', 'Главная'], ['/places', 'Куда сходить'], ['/events', 'Мероприятия'], ['/kids', 'Для детей'], ['/favorites', 'Избранное'], ['/internet', 'Интернет для дома'], ['/contacts', 'Контакты']];
+const NAV = [['/', 'Главная'], ['/places', 'Куда сходить'], ['/events', 'Мероприятия'], ['/kids', 'Для детей'], ['/favorites', 'Избранное'], ['/internet', 'Интернет для дома'], ['/contacts', 'Контакты']].filter(([h]) => !STATIC || h !== '/contacts');
 function chrome(path) {
   const cur = (h) => (h === path ? 'aria-current="page"' : '');
   $('#header').innerHTML = `<div class="wrap bar"><a class="logo" href="/"><img src="/icon.svg" alt="" width="38" height="38"><span>Афиша <b>Караганды</b></span></a>
-    <nav id="nav" aria-label="Основное меню">${NAV.map(([h, n]) => `<a href="${h}" ${cur(h)}>${t(n)}${h === '/favorites' && fav.size ? `<em>${fav.size}</em>` : ''}</a>`).join('')}</nav>
+    <nav id="nav" aria-label="Основное меню">${NAV.map(([h, n]) => `<a href="${at(h)}" ${cur(h)}>${t(n)}${h === '/favorites' && fav.size ? `<em>${fav.size}</em>` : ''}</a>`).join('')}</nav>
     <button class="sbtn" data-search aria-label="Поиск по сайту">${icon('search')}</button>${data?.settings.kk_enabled ? `<button class="lang" data-lang>${lang === 'ru' ? 'ҚАЗ' : 'РУС'}</button>` : ''}
     <button class="burger" aria-label="${t('Меню')}" aria-expanded="false" aria-controls="nav">${icon('menu')}</button></div>`;
-  $('#tabs').innerHTML = [['/', 'home', 'Главная'], ['/places', 'search', 'Найти'], ['/map', 'map', 'Карта'], ['/favorites', 'heart', 'Избранное'], ['/internet', 'wifi', 'Интернет']].map(([h, i, n]) => `<a href="${h}" ${cur(h)}>${icon(i)}<span>${t(n)}</span></a>`).join('');
+  $('#tabs').innerHTML = [['/', 'home', 'Главная'], ['/places', 'search', 'Найти'], ['/map', 'map', 'Карта'], ['/favorites', 'heart', 'Избранное'], ['/internet', 'wifi', 'Интернет']].map(([h, i, n]) => `<a href="${at(h)}" ${cur(h)}>${icon(i)}<span>${t(n)}</span></a>`).join('');
   $('#footer').innerHTML = `<div class="wrap foot"><div><p class="logo"><img src="/icon.svg" alt="" width="38" height="38"><span>Афиша <b>Караганды</b></span></p><p>Не знаешь, куда сходить? Афиша Караганды подскажет!</p></div>
-    <nav aria-label="Разделы">${NAV.map(([h, n]) => `<a href="${h}">${t(n)}</a>`).join('')}<a href="/map">${t('Карта')}</a></nav>
-    <nav aria-label="О портале"><a href="/contacts?topic=place">Добавить заведение</a><a href="/contacts?topic=ad">Реклама и партнёрство</a><a href="/credits">Источники и фото</a><a href="/privacy">Персональные данные</a></nav></div>`;
+    <nav aria-label="Разделы">${NAV.map(([h, n]) => `<a href="${at(h)}">${t(n)}</a>`).join('')}<a href="/map">${t('Карта')}</a></nav>
+    <nav aria-label="О портале">${STATIC ? '' : '<a href="/contacts?topic=place">Добавить заведение</a><a href="/contacts?topic=ad">Реклама и партнёрство</a>'}<a href="/credits">Источники и фото</a><a href="/privacy">Персональные данные</a></nav></div>`;
 }
 
 // ───────── Фильтры ─────────
@@ -145,7 +159,7 @@ function weatherCard() {
     <p class="wadv">${ADVICE[k][0]}</p><div class="wcats">${ADVICE[k][1].map((s) => cat(s)).map((c) => `<a href="/places?cat=${c.slug}&weather=${k}">${icon(c.icon)}${esc(catName(c))}</a>`).join('')}</div>`;
 }
 function block(title, list, href, how = rail) {
-  return list.length ? `<section class="wrap block"><div class="bhead"><h2>${t(title)}</h2>${href ? `<a class="more" href="${href}">Смотреть все${icon('arrow')}</a>` : ''}</div>${how(list)}</section>` : '';
+  return list.length ? `<section class="wrap block"><div class="bhead"><h2>${t(title)}</h2>${href ? `<a class="more" href="${at(href)}">Смотреть все${icon('arrow')}</a>` : ''}</div>${how(list)}</section>` : '';
 }
 const mixed = (list, n) => { // чередуем категории, чтобы блок не состоял из одних кафе
   const by = new Map(); [...list].sort((a, b) => !!b.photo - !!a.photo).forEach((p) => by.set(p.category, [...(by.get(p.category) || []), p]));
@@ -217,7 +231,7 @@ function placesPage(kids = false) {
 function eventsPage() {
   main.innerHTML = `<section class="phead"><div class="wrap"><h1>${t('Мероприятия')}</h1><p>Концерты, спектакли и события города. Прошедшие исчезают сами.</p></div></section>
     <div class="wrap block">${data.events.length ? `<div class="events">${data.events.map(eventCard).join('')}</div>` : '<p class="empty">Сейчас в афише нет событий. Загляните позже.</p>'}
-    <p class="note">Проводите мероприятие в Караганде? <a href="/contacts?topic=event">Расскажите нам</a>, добавим в афишу.</p></div>
+    ${STATIC ? '' : '<p class="note">Проводите мероприятие в Караганде? <a href="/contacts?topic=event">Расскажите нам</a>, добавим в афишу.</p>'}</div>
     ${block('Площадки города', data.places.filter((p) => ['theatre', 'circus', 'concerts'].includes(p.category)), '')}`;
 }
 
@@ -234,12 +248,13 @@ async function placePage(slug) {
       <div class="pacts">${!bookable(p) ? '' : `<button class="btn big" data-book="${p.id}">${t('Забронировать')}</button>`}${wantBtn(p)}${heart(p)}</div>
       <dl class="info">${row('pin', 'Адрес', esc(p.address))}${row('clock', 'График работы', esc(hoursText(p)))}${row('money', 'Стоимость', esc(p.price_text))}${row('card', 'Способы оплаты', esc(p.payment))}${row('ticket', 'Возрастные ограничения', esc(p.age_limit))}${row('family', 'Подходит для детей', p.kids === 1 ? 'Да' : p.kids === 0 ? 'Нет' : '')}${row('phone', 'Телефон', p.phone && tel(p.phone))}${row('link', 'Сайт и Instagram', site)}</dl>
       <div class="plinks"><a class="btn soft" href="${esc(mapLink(p))}" ${p.lat ? '' : ext}>${icon('map')}${t('Показать на карте')}</a>${p.lat ? `<a class="btn soft" href="https://2gis.kz/karaganda/directions/points/%7C${p.lng}%2C${p.lat}" ${ext}>${icon('route')}Маршрут в 2ГИС</a>` : ''}</div>
-      ${p.source ? `<p class="src">Источник: ${p.source_url ? `<a href="${esc(p.source_url)}" ${ext}>${esc(p.source)}</a>` : esc(p.source)}${p.source_date ? `, сведения от ${dm(p.source_date)} ${p.source_date.slice(0, 4)}` : ''}. Позвоните перед визитом: данные могли измениться. <a href="/contacts?topic=fix&place=${p.slug}">Сообщить об ошибке</a></p>` : ''}
+      ${p.source ? `<p class="src">Источник: ${p.source_url ? `<a href="${esc(p.source_url)}" ${ext}>${esc(p.source)}</a>` : esc(p.source)}${p.source_date ? `, сведения от ${dm(p.source_date)} ${p.source_date.slice(0, 4)}` : ''}. Позвоните перед визитом: данные могли измениться.${STATIC ? '' : ` <a href="/contacts?topic=fix&place=${p.slug}">Сообщить об ошибке</a>`}</p>` : ''}
     </div></div>
-    <section class="reviews"><h2>Отзывы</h2><div id="revs"><p class="empty">Загружаем отзывы…</p></div>
+    ${STATIC ? '' : `<section class="reviews"><h2>Отзывы</h2><div id="revs"><p class="empty">Загружаем отзывы…</p></div>
       <form class="form" id="revform"><h3>Оставить отзыв</h3><fieldset class="stars"><legend>Ваша оценка</legend>${[5, 4, 3, 2, 1].map((n) => `<input type="radio" name="rating" id="s${n}" value="${n}" required><label for="s${n}" title="${n}">${icon('star')}<span class="vh">${n} из 5</span></label>`).join('')}</fieldset>
-      <label>Имя<input name="name" required maxlength="60" autocomplete="given-name"></label><label>Отзыв<textarea name="text" required maxlength="1500" rows="4"></textarea></label><button class="btn">Отправить отзыв</button><p class="hint">Отзыв появится после проверки модератором.</p></form></section></div>
+      <label>Имя<input name="name" required maxlength="60" autocomplete="given-name"></label><label>Отзыв<textarea name="text" required maxlength="1500" rows="4"></textarea></label><button class="btn">Отправить отзыв</button><p class="hint">Отзыв появится после проверки модератором.</p></form></section>`}</div>
     ${block('Похожие места', near, `/places?cat=${c.slug}`)}`;
+  if (STATIC) return;
   $('#revform').addEventListener('submit', (e) => submit(e, async (v) => { await call('/api/reviews', { ...v, rating: Number(v.rating), place_id: p.id }); e.target.innerHTML = '<p class="ok">Спасибо! Отзыв отправлен на проверку.</p>'; }));
   try {
     const r = await call(`/api/reviews?place=${p.id}`);
@@ -281,10 +296,10 @@ async function favoritesPage() {
   const pick = (s) => data.places.filter((p) => s.has(p.id));
   const f = pick(fav); const w = pick(want);
   main.innerHTML = `<section class="phead"><div class="wrap"><h1>${t('Избранное')}</h1><p>Хранится в этом браузере, входить никуда не нужно.</p></div></section><div class="wrap">
-    <section class="block"><h2>Мои заявки</h2><div id="mybook">${tokens.length ? '<p class="empty">Проверяем статусы…</p>' : '<p class="empty">Заявок на бронирование пока нет.</p>'}</div></section>
+    ${STATIC ? '' : `<section class="block"><h2>Мои заявки</h2><div id="mybook">${tokens.length ? '<p class="empty">Проверяем статусы…</p>' : '<p class="empty">Заявок на бронирование пока нет.</p>'}</div></section>`}
     <section class="block"><h2>Сохранённые места</h2>${f.length ? grid(f) : '<div class="empty"><p>Нажмите на сердечко на карточке, и место появится здесь.</p><a class="btn" href="/places">Выбрать место</a></div>'}</section>
     ${w.length ? `<section class="block"><h2>Хочу пойти</h2>${grid(w)}</section>` : ''}</div>`;
-  if (!tokens.length) return;
+  if (STATIC || !tokens.length) return;
   const draw = (r) => { if ($('#mybook')) $('#mybook').innerHTML = r.length ? `<ul class="books">${r.map((b) => `<li class="s-${b.status}"><div><b>${esc(b.place)}</b><span>${dm(b.date)} в ${esc(b.time)}, ${plural(b.people, 'гость', 'гостя', 'гостей')}</span></div><div><strong>${ST[b.status][0]}</strong><span>${esc(b.note || ST[b.status][1])}</span></div>${['new', 'sent', 'confirmed'].includes(b.status) ? `<button class="btn soft" data-cancel="${b.token}">Отменить</button>` : ''}</li>`).join('')}</ul>` : '<p class="empty">Заявок на бронирование пока нет.</p>'; };
   try { draw(await call('/api/bookings/status', { tokens })); } catch (e) { $('#mybook').innerHTML = `<p class="empty">${esc(e.message)}</p>`; }
   main.onclick = async (e) => {
@@ -331,7 +346,7 @@ function internetPage() {
 let leaflet;
 const loadLeaflet = () => (leaflet ??= new Promise((ok, no) => {
   document.head.insertAdjacentHTML('beforeend', '<link rel="stylesheet" href="/vendor/leaflet/leaflet.css">');
-  const s = document.createElement('script'); s.src = '/vendor/leaflet/leaflet.js'; s.onload = () => ok(window.L); s.onerror = () => { leaflet = null; no(new Error('Карта не загрузилась')); }; document.head.append(s);
+  const s = document.createElement('script'); s.src = at('/vendor/leaflet/leaflet.js'); s.onload = () => ok(window.L); s.onerror = () => { leaflet = null; no(new Error('Карта не загрузилась')); }; document.head.append(s);
 }));
 async function mapPage() {
   const start = new URLSearchParams(location.search).get('place'); let active = '';
@@ -389,6 +404,7 @@ function creditsPage() {
   main.innerHTML = `<section class="phead"><div class="wrap"><h1>Источники данных и фотографий</h1></div></section><div class="wrap block text"><h2>Заведения</h2><p>Координаты, адреса, часы и телефоны взяты из <a href="https://www.openstreetmap.org/copyright" ${ext}>OpenStreetMap</a> (лицензия ODbL), с сайтов заведений и из открытых справочников. Источник и дата указаны на странице каждого места. Кому подходит место, определяет редакция по его типу.</p><h2>Погода</h2><p><a href="https://open-meteo.com/" ${ext}>Open-Meteo</a>, лицензия CC BY 4.0.</p><h2>Фотографии</h2><p>Снимки уменьшены, других изменений нет.</p><ul class="cred">${ph.map((p) => `<li><a href="/place/${p.slug}">${esc(p.name)}</a>: ${p.photo_source ? `<a href="${esc(p.photo_source)}" ${ext}>${esc(p.photo_credit)}</a>` : esc(p.photo_credit)}</li>`).join('')}<li>Фон главной страницы: <a href="https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0,_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%91%D1%83%D1%85%D0%B0%D1%80-%D0%96%D1%8B%D1%80%D0%B0%D1%83_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83.jpg" ${ext}>Nikolai Bulykin, CC BY-SA 4.0, Wikimedia Commons, 2022</a></li></ul></div>`;
 }
 function privacyPage() {
+  if (STATIC) { main.innerHTML = `<section class="phead"><div class="wrap"><h1>Персональные данные</h1></div></section><div class="wrap block text"><h2>Что мы получаем</h2><p>Ничего. На этой версии сайта нет заявок, отзывов и форм, которые отправляют нам ваши данные. Рекламных счётчиков тоже нет.</p><h2>Что хранится в вашем браузере</h2><p>Избранное и отметки «Хочу пойти». Переписка с Айзере остаётся в этой вкладке и исчезает, когда вы её закрываете. Ответы подбирает сам сайт, сообщения никуда не отправляются.</p><h2>Адрес для проверки интернета</h2><p>Никуда не отправляется и не сохраняется. Проверка идёт на сайте Казахтелекома.</p><h2>Другие сервисы</h2><p>Сайт размещён на GitHub Pages. Шрифты загружаются с Google Fonts, погода с Open-Meteo, карта с OpenStreetMap. Эти сервисы видят ваш IP-адрес, как при открытии любой страницы.</p><h2>Ваше место на карте</h2><p>Запрашивается по кнопке «Маршрут от меня» и передаётся сервису маршрутов OSRM.</p></div>`; return; }
   main.innerHTML = `<section class="phead"><div class="wrap"><h1>Персональные данные</h1></div></section><div class="wrap block text"><h2>Что мы получаем</h2><p>При запросе на бронирование: имя, телефон, дату, время и число гостей. В форме обратной связи: имя, контакт и текст. В отзыве: имя и текст, они публикуются после проверки.</p><h2>Зачем</h2><p>Только чтобы обработать вашу заявку или ответить. Если у заведения подключён приём заявок, запрос передаётся ему.</p><h2>Что хранится в вашем браузере</h2><p>Избранное, отметки «Хочу пойти» и коды заявок. Рекламных счётчиков на сайте нет.</p><h2>Чат с Айзере</h2><p>${data.assistant_ai ? 'Ваши сообщения передаются компании Anthropic, её модель Claude составляет ответ. Портал переписку не сохраняет.' : 'Ответы подбирает сам сайт, сообщения никуда не отправляются.'} История остаётся в этой вкладке браузера и исчезает, когда вы её закрываете.</p><h2>Адрес для проверки интернета</h2><p>Не сохраняется. Он уходит Казахтелекому, только если подключена официальная интеграция.</p><h2>Ваше место на карте</h2><p>Запрашивается по кнопке «Маршрут от меня» и передаётся сервису маршрутов OSRM.</p><h2>Удаление</h2><p>Напишите через <a href="/contacts">форму контактов</a>, и мы удалим ваши данные.</p></div>`;
 }
 function notFound() { main.innerHTML = '<div class="wrap nf"><h1>Где-где? Не в Караганде</h1><p>Такой страницы нет. Зато есть куда сходить.</p><a class="btn big" href="/places">Выбрать место</a></div>'; document.title = 'Страница не найдена — Афиша Караганды'; }
@@ -406,11 +422,11 @@ function searchIndex() {
   }
   for (const e of data.events) items.push({ type: 'event', title: e.title, text: `${e.kind} ${e.venue} ${e.address} ${e.description} мероприятия события афиша билеты ${dm(e.date)}`, url: '/events', ic: 'ticket', color: '#7a1fd1', sub: `${dm(e.date)}${e.time ? `, ${e.time}` : ''}, ${e.venue}`, e });
   for (const x of data.tariffs) items.push({ type: 'net', title: x.name, text: `тариф интернет для дома казахтелеком ${x.speed} ${x.features} ${x.kind === 'bundle' ? 'телевидение тв пакет' : ''}`, url: '/internet', ic: 'wifi', color: '#0a5fc0', sub: [x.speed, x.price === null ? '' : `${money(x.price)} в месяц`].filter(Boolean).join(', ') });
-  for (const [url, title, text, ic] of [['/internet', 'Интернет для дома', 'казахтелеком gpon оптика роутер модем подключить проверка адреса тарифы', 'wifi'], ['/events', 'Мероприятия', 'концерты события афиша билеты', 'ticket'], ['/kids', 'Куда сходить с детьми', 'дети ребенок детские развлечения', 'balloon'], ['/map', 'Карта Караганды', 'маршрут адреса', 'map'], ['/favorites', 'Избранное и мои заявки', 'бронь бронирование сохраненные', 'heart'], ['/contacts', 'Контакты', 'реклама добавить заведение обратная связь сотрудничество', 'phone'], ['/places?budget=free', 'Бесплатные развлечения', 'бесплатно даром', 'tree'], ['/places?tag=date', 'Идеи для свидания', 'свидание романтика вдвоем', 'heart']]) items.push({ type: 'page', title, text, url, ic, color: '#5a24e0', sub: 'Раздел сайта', boost: 10 });
+  for (const [url, title, text, ic] of [['/internet', 'Интернет для дома', 'казахтелеком gpon оптика роутер модем подключить проверка адреса тарифы', 'wifi'], ['/events', 'Мероприятия', 'концерты события афиша билеты', 'ticket'], ['/kids', 'Куда сходить с детьми', 'дети ребенок детские развлечения', 'balloon'], ['/map', 'Карта Караганды', 'маршрут адреса', 'map'], ['/favorites', STATIC ? 'Избранное' : 'Избранное и мои заявки', STATIC ? 'сохраненные' : 'бронь бронирование сохраненные', 'heart'], ['/contacts', 'Контакты', 'реклама добавить заведение обратная связь сотрудничество', 'phone'], ['/places?budget=free', 'Бесплатные развлечения', 'бесплатно даром', 'tree'], ['/places?tag=date', 'Идеи для свидания', 'свидание романтика вдвоем', 'heart']]) if (!STATIC || url !== '/contacts') items.push({ type: 'page', title, text, url, ic, color: '#5a24e0', sub: 'Раздел сайта', boost: 10 });
   return (indexCache = items);
 }
 const GROUPS = [['cat', 'Категории'], ['page', 'Разделы'], ['place', 'Места'], ['event', 'Мероприятия'], ['net', 'Интернет для дома']];
-const hit = (x) => `<a class="hit" href="${esc(x.url)}"><span style="--c:${esc(x.color)}">${icon(x.ic)}</span><span><b>${esc(x.title)}</b><small>${esc(x.sub)}</small></span></a>`;
+const hit = (x) => `<a class="hit" href="${esc(at(x.url))}"><span style="--c:${esc(x.color)}">${icon(x.ic)}</span><span><b>${esc(x.title)}</b><small>${esc(x.sub)}</small></span></a>`;
 const searchForm = (q = '') => `<form class="sbox" role="search" action="/search"><label class="search">${icon('search')}<span class="vh">Поиск по сайту</span><input type="search" name="q" value="${esc(q)}" placeholder="${t('Поиск: кино, Абая, концерт')}" autocomplete="off" maxlength="80"><button class="btn">${t('Найти')}</button></label><div class="hits" hidden></div></form>`;
 function openSearch() {
   if (!data) return;
@@ -420,7 +436,7 @@ function openSearch() {
 document.addEventListener('input', (e) => {
   const box = e.target.closest('.sbox'); if (!box || !data) return;
   const q = e.target.value.trim(); const out = $('.hits', box);
-  if (location.pathname === '/search' && !box.closest('dialog')) { history.replaceState(null, '', `/search${q ? `?q=${encodeURIComponent(q)}` : ''}`); drawSearch(q); return; }
+  if (here() === '/search' && !box.closest('dialog')) { history.replaceState(null, '', at(`/search${q ? `?q=${encodeURIComponent(q)}` : ''}`)); drawSearch(q); return; }
   const r = q.length > 1 ? searchItems(searchIndex(), q) : []; out.hidden = q.length < 2;
   out.innerHTML = r.length ? `${r.slice(0, 6).map(hit).join('')}<a class="allhits" href="/search?q=${encodeURIComponent(q)}">Все результаты: ${r.length}</a>` : '<p>Ничего не нашлось. Попробуйте другое слово.</p>';
 });
@@ -448,18 +464,19 @@ function searchPage() {
 }
 
 // ───────── Переходы ─────────
-const TITLES = { '/search': 'Поиск по сайту', '/': 'Афиша Караганды — куда сходить сегодня, завтра и на выходных', '/places': 'Куда сходить в Караганде', '/events': 'Мероприятия в Караганде', '/kids': 'Куда сходить с детьми в Караганде', '/map': 'Карта развлечений Караганды', '/favorites': 'Избранное и мои заявки', '/internet': 'Интернет для дома в Караганде — тарифы Казахтелеком', '/contacts': 'Контакты', '/credits': 'Источники данных и фотографий', '/privacy': 'Персональные данные' };
+const TITLES = { '/search': 'Поиск по сайту', '/': 'Афиша Караганды — куда сходить сегодня, завтра и на выходных', '/places': 'Куда сходить в Караганде', '/events': 'Мероприятия в Караганде', '/kids': 'Куда сходить с детьми в Караганде', '/map': 'Карта развлечений Караганды', '/favorites': STATIC ? 'Избранное' : 'Избранное и мои заявки', '/internet': 'Интернет для дома в Караганде — тарифы Казахтелеком', '/contacts': 'Контакты', '/credits': 'Источники данных и фотографий', '/privacy': 'Персональные данные' };
 const ROUTES = { '/search': searchPage, '/': home, '/places': () => placesPage(), '/events': eventsPage, '/kids': () => placesPage(true), '/map': mapPage, '/favorites': favoritesPage, '/internet': internetPage, '/contacts': contactsPage, '/credits': creditsPage, '/privacy': privacyPage };
+if (STATIC) delete ROUTES['/contacts'];
 function render() {
   stopMap?.(); stopMap = null; main.onclick = null; if (dialog.open) dialog.close();
-  const p = location.pathname.replace(/(.)\/$/, '$1'); const slug = (p.match(/^\/place\/([a-z0-9-]+)$/) || [])[1];
+  const p = here().replace(/(.)\/$/, '$1'); const slug = (p.match(/^\/place\/([a-z0-9-]+)$/) || [])[1];
   const pl = slug && data.places.find((x) => x.slug === slug);
   document.title = pl ? `${pl.name} — ${cat(pl.category).name}, Караганда` : TITLES[p] || 'Афиша Караганды';
   document.body.classList.toggle('onmap', p === '/map');
   chrome(p);
   if (slug) placePage(slug); else (ROUTES[p] || notFound)();
 }
-function go(url) { history.pushState(null, '', url); render(); scrollTo(0, 0); main.focus({ preventScroll: true }); }
+function go(url) { history.pushState(null, '', BASE && url.startsWith(`${BASE}/`) ? url : at(url)); render(); scrollTo(0, 0); main.focus({ preventScroll: true }); }
 addEventListener('popstate', () => data && render());
 
 document.addEventListener('click', (e) => {
@@ -468,19 +485,19 @@ document.addEventListener('click', (e) => {
   if ((b = el('[data-fav]'))) {
     const id = Number(b.dataset.fav); const on = !fav.has(id); if (on) fav.add(id); else fav.delete(id); store.set('fav', [...fav]);
     $$(`[data-fav="${id}"]`).forEach((x) => { x.classList.toggle('on', on); x.setAttribute('aria-pressed', String(on)); x.setAttribute('aria-label', x.getAttribute('aria-label').replace(/^[^:]+/, on ? 'Убрать из избранного' : 'Добавить в избранное')); });
-    chrome(location.pathname); toast(on ? 'Добавлено в избранное' : 'Убрано из избранного'); if (location.pathname === '/favorites') favoritesPage(); return;
+    chrome(here()); toast(on ? 'Добавлено в избранное' : 'Убрано из избранного'); if (here() === '/favorites') favoritesPage(); return;
   }
   if ((b = el('[data-want]'))) {
     const id = Number(b.dataset.want); const on = !want.has(id); if (on) want.add(id); else want.delete(id); store.set('want', [...want]);
     call('/api/want', { place_id: id, on }).catch(() => {}); const p = data.places.find((x) => x.id === id);
-    $$(`[data-want="${id}"]`).forEach((x) => { x.outerHTML = wantBtn(p); }); toast(on ? 'Сохранили в «Хочу пойти»' : 'Убрали из «Хочу пойти»'); if (location.pathname === '/favorites') favoritesPage(); return;
+    $$(`[data-want="${id}"]`).forEach((x) => { x.outerHTML = wantBtn(p); }); toast(on ? 'Сохранили в «Хочу пойти»' : 'Убрали из «Хочу пойти»'); if (here() === '/favorites') favoritesPage(); return;
   }
   if ((b = el('[data-book]'))) return booking(Number(b.dataset.book));
   if (el('[data-close]') || e.target === dialog) return dialog.close();
   if ((b = el('[data-copy]'))) { navigator.clipboard.writeText(b.dataset.copy).then(() => toast('Адрес скопирован'), () => toast('Не удалось скопировать')); return; }
   if (el('[data-lang]')) { lang = lang === 'ru' ? 'kk' : 'ru'; store.set('lang', lang); document.documentElement.lang = lang; render(); return; }
   if ((b = el('.burger'))) { const on = $('#header').classList.toggle('open'); b.setAttribute('aria-expanded', String(on)); return; }
-  if (location.pathname === '/' && (b = el('[data-cat]'))) return go(`/places${b.dataset.cat ? `?cat=${b.dataset.cat}` : ''}`);
+  if (here() === '/' && (b = el('[data-cat]'))) return go(`/places${b.dataset.cat ? `?cat=${b.dataset.cat}` : ''}`);
   const a = el('a[href^="/"]');
   if (a && !a.target && !e.metaKey && !e.ctrlKey && !e.shiftKey && e.button === 0) { e.preventDefault(); $('#header').classList.remove('open'); go(a.getAttribute('href')); }
 });
@@ -491,11 +508,11 @@ async function loadWeather() {
   $('#weather').innerHTML = weatherCard(); $('#sky').innerHTML = skyHtml(weather);
 }
 (async () => {
-  chrome(location.pathname);
+  chrome(here());
   try { data = await call('/api/bootstrap'); } catch (e) { main.innerHTML = `<div class="wrap nf"><h1>Не удалось загрузить афишу</h1><p>${esc(e.message)}</p><a class="btn big" href="" target="_self">Обновить страницу</a></div>`; return; }
   if (data.settings.kk_enabled && store.get('lang', 'ru') === 'kk') { lang = 'kk'; document.documentElement.lang = 'kk'; }
   render();
-  mountAizere({ esc, icon, call, cat, cover, status, hit, data: () => data, weather: () => weather, index: searchIndex });
+  mountAizere({ at, esc, icon, call, cat, cover, status, hit, data: () => data, weather: () => weather, index: searchIndex });
   await loadWeather(); setInterval(() => { if (!document.hidden) loadWeather(); }, 10 * 60e3);
   if ($('#weather')) {
     $('#today').innerHTML = block('Куда сходить сегодня?', todayList(), '/places?time=now');
