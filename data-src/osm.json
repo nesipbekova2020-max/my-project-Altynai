@@ -1,0 +1,6549 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-19T08:14:03Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 671245148,
+  "lat": 49.8997019,
+  "lon": 73.0798099,
+  "timestamp": "2019-10-08T04:13:26Z",
+  "version": 5,
+  "changeset": 75399096,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Гянджа"
+  }
+},
+{
+  "type": "node",
+  "id": 671247691,
+  "lat": 49.8999944,
+  "lon": 73.0800174,
+  "timestamp": "2016-12-13T19:39:14Z",
+  "version": 3,
+  "changeset": 44380863,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Моряк"
+  }
+},
+{
+  "type": "node",
+  "id": 671275141,
+  "lat": 49.9042777,
+  "lon": 73.0812083,
+  "timestamp": "2011-05-14T21:55:35Z",
+  "version": 2,
+  "changeset": 8146350,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Шансон"
+  }
+},
+{
+  "type": "node",
+  "id": 676679105,
+  "lat": 49.8042865,
+  "lon": 73.0993398,
+  "timestamp": "2026-08-19T16:53:57Z",
+  "version": 4,
+  "changeset": 187701520,
+  "user": "Ruslan Fatih",
+  "uid": 12875574,
+  "tags": {
+    "amenity": "bar",
+    "name": "Gin"
+  }
+},
+{
+  "type": "node",
+  "id": 680076608,
+  "lat": 49.8080440,
+  "lon": 73.0916489,
+  "timestamp": "2011-07-12T07:57:27Z",
+  "version": 2,
+  "changeset": 8700609,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Каскад"
+  }
+},
+{
+  "type": "node",
+  "id": 680078453,
+  "lat": 49.8044604,
+  "lon": 73.0970552,
+  "timestamp": "2025-09-15T12:26:51Z",
+  "version": 3,
+  "changeset": 171963447,
+  "user": "vshuptar",
+  "uid": 982856,
+  "tags": {
+    "addr:city": "Караганда",
+    "addr:housenumber": "24/4",
+    "addr:street": "проспект Нуркена Абдирова",
+    "amenity": "cafe",
+    "name": "Карагандинец",
+    "opening_hours": "Mo-Su 12:00-00:00",
+    "outdoor_seating": "yes",
+    "phone": "+7 775 8979321",
+    "website": "https://www.instagram.com/karagandinec.cafe/"
+  }
+},
+{
+  "type": "node",
+  "id": 681287393,
+  "lat": 49.8077485,
+  "lon": 73.0918096,
+  "timestamp": "2010-04-02T09:48:01Z",
+  "version": 1,
+  "changeset": 4301657,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Capuccino"
+  }
+},
+{
+  "type": "node",
+  "id": 688841752,
+  "lat": 49.8198994,
+  "lon": 73.1028594,
+  "timestamp": "2020-10-12T11:23:42Z",
+  "version": 3,
+  "changeset": 92350303,
+  "user": "Ioannes09",
+  "uid": 11680766,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Кафе троечка"
+  }
+},
+{
+  "type": "node",
+  "id": 688843735,
+  "lat": 49.8212460,
+  "lon": 73.1032587,
+  "timestamp": "2023-08-21T02:42:16Z",
+  "version": 16,
+  "changeset": 140158896,
+  "user": "NorthCrab",
+  "uid": 15215305,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Прованс",
+    "name:en": "Provans",
+    "name:ru": "Прованс",
+    "opening_hours": "Mo-Su 12:00-23:00",
+    "phone": "+7 721 256 8449"
+  }
+},
+{
+  "type": "node",
+  "id": 688863514,
+  "lat": 49.8183533,
+  "lon": 73.1081641,
+  "timestamp": "2010-04-08T14:55:20Z",
+  "version": 1,
+  "changeset": 4364641,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Кафе Политехник"
+  }
+},
+{
+  "type": "node",
+  "id": 688935144,
+  "lat": 49.8233690,
+  "lon": 73.1048171,
+  "timestamp": "2017-11-26T15:44:53Z",
+  "version": 2,
+  "changeset": 54098191,
+  "user": "AquariusNox",
+  "uid": 3026005,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Кафе \"1001 ночь\""
+  }
+},
+{
+  "type": "node",
+  "id": 695776214,
+  "lat": 49.7818490,
+  "lon": 73.1476946,
+  "timestamp": "2013-06-15T05:47:06Z",
+  "version": 4,
+  "changeset": 16559051,
+  "user": "Андрей на Montero Sport",
+  "uid": 398165,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Ресторан \"Отрар\""
+  }
+},
+{
+  "type": "node",
+  "id": 695791493,
+  "lat": 49.7720496,
+  "lon": 73.1408175,
+  "timestamp": "2010-04-13T19:52:14Z",
+  "version": 1,
+  "changeset": 4417153,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cinema",
+    "name": "Кинотеатр \"Сары-Арка\""
+  }
+},
+{
+  "type": "node",
+  "id": 710520622,
+  "lat": 49.8141131,
+  "lon": 73.0789322,
+  "timestamp": "2012-02-17T20:00:23Z",
+  "version": 4,
+  "changeset": 10714609,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Кафе Сабина"
+  }
+},
+{
+  "type": "node",
+  "id": 710915364,
+  "lat": 49.7885618,
+  "lon": 73.1473986,
+  "timestamp": "2025-11-08T13:20:42Z",
+  "version": 4,
+  "changeset": 174376025,
+  "user": "Karagozek",
+  "uid": 19913150,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Акжол"
+  }
+},
+{
+  "type": "node",
+  "id": 736132440,
+  "lat": 49.8128694,
+  "lon": 73.1050759,
+  "timestamp": "2023-02-28T08:10:17Z",
+  "version": 3,
+  "changeset": 133117429,
+  "user": "Evgeniya_rocketdata",
+  "uid": 17513069,
+  "tags": {
+    "amenity": "restaurant",
+    "contact:email": "zakazpallermo@mail.ru",
+    "contact:facebook": "https://facebook.com/palermopizzakrg",
+    "contact:instagram": "https://instagram.com/pizza_pallermo_krg",
+    "contact:phone": "+7 700 302 5092;+7 701 750 8448;+7 7212 51 32 33",
+    "contact:vk": "https://vk.com/dostavkapalermo",
+    "contact:website": "https://pallermopizza.kz",
+    "name": "Pallermo",
+    "opening_hours": "Mo-Su 08:00-23:45",
+    "operator": "Pallermo"
+  }
+},
+{
+  "type": "node",
+  "id": 738455329,
+  "lat": 49.8039427,
+  "lon": 73.0885253,
+  "timestamp": "2010-06-06T12:45:03Z",
+  "version": 2,
+  "changeset": 4917331,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Пельменная"
+  }
+},
+{
+  "type": "node",
+  "id": 738465924,
+  "lat": 49.8049377,
+  "lon": 73.0867991,
+  "timestamp": "2010-12-06T15:13:44Z",
+  "version": 2,
+  "changeset": 6564498,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Кафе Оскар"
+  }
+},
+{
+  "type": "node",
+  "id": 738465926,
+  "lat": 49.8044567,
+  "lon": 73.0877655,
+  "timestamp": "2023-03-13T12:57:42Z",
+  "version": 3,
+  "changeset": 133624394,
+  "user": "quyse",
+  "uid": 18679028,
+  "tags": {
+    "name": "ТД Абзал",
+    "opening_hours": "PH,Mo-Su 10:00-20:00",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 738475834,
+  "lat": 49.8052976,
+  "lon": 73.0855922,
+  "timestamp": "2010-05-18T13:36:32Z",
+  "version": 1,
+  "changeset": 4738922,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Бакытгул ресторан"
+  }
+},
+{
+  "type": "node",
+  "id": 739818981,
+  "lat": 49.8038442,
+  "lon": 73.0855572,
+  "timestamp": "2018-09-13T12:58:36Z",
+  "version": 3,
+  "changeset": 62551063,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "name": "ТД Даулет",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 739831781,
+  "lat": 49.8135481,
+  "lon": 73.0767845,
+  "timestamp": "2010-11-12T17:12:47Z",
+  "version": 2,
+  "changeset": 6352334,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "bar",
+    "name": "Жемчужина трактир"
+  }
+},
+{
+  "type": "node",
+  "id": 742554827,
+  "lat": 49.7958540,
+  "lon": 73.0911819,
+  "timestamp": "2010-06-06T16:02:04Z",
+  "version": 5,
+  "changeset": 4919370,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Кафе Дани"
+  }
+},
+{
+  "type": "node",
+  "id": 742554832,
+  "lat": 49.7958776,
+  "lon": 73.0914170,
+  "timestamp": "2010-06-06T11:14:35Z",
+  "version": 4,
+  "changeset": 4916596,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Блинная Асаба"
+  }
+},
+{
+  "type": "node",
+  "id": 742557982,
+  "lat": 49.7961638,
+  "lon": 73.0917098,
+  "timestamp": "2010-06-06T11:14:36Z",
+  "version": 3,
+  "changeset": 4916596,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Кафе \"Панорама\""
+  }
+},
+{
+  "type": "node",
+  "id": 742614312,
+  "lat": 49.8020432,
+  "lon": 73.0866825,
+  "timestamp": "2018-09-13T12:58:36Z",
+  "version": 2,
+  "changeset": 62551063,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "name": "ТД Абсолют",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 742619324,
+  "lat": 49.8000953,
+  "lon": 73.0871091,
+  "timestamp": "2010-11-10T21:36:22Z",
+  "version": 2,
+  "changeset": 6339851,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cinema",
+    "name": "Кинотеатр KinoPlexx"
+  }
+},
+{
+  "type": "node",
+  "id": 742624937,
+  "lat": 49.8091455,
+  "lon": 73.0804412,
+  "timestamp": "2025-08-26T14:49:04Z",
+  "version": 4,
+  "changeset": 171034656,
+  "user": "Corsa5",
+  "uid": 7731115,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Блюз"
+  }
+},
+{
+  "type": "node",
+  "id": 745730377,
+  "lat": 49.8144697,
+  "lon": 73.0783886,
+  "timestamp": "2010-11-12T17:12:47Z",
+  "version": 3,
+  "changeset": 6352334,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Кафе-бар Ben"
+  }
+},
+{
+  "type": "node",
+  "id": 746608291,
+  "lat": 49.8088773,
+  "lon": 73.1047889,
+  "timestamp": "2010-05-23T16:39:07Z",
+  "version": 1,
+  "changeset": 4784932,
+  "user": "ldm",
+  "uid": 291436,
+  "tags": {
+    "amenity": "pub",
+    "name": "Жарптица"
+  }
+},
+{
+  "type": "node",
+  "id": 757117413,
+  "lat": 49.8115759,
+  "lon": 73.0824793,
+  "timestamp": "2019-09-24T09:51:33Z",
+  "version": 5,
+  "changeset": 74846297,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "amenity": "bar",
+    "name": "Bellini"
+  }
+},
+{
+  "type": "node",
+  "id": 757159776,
+  "lat": 49.8021550,
+  "lon": 73.0886882,
+  "timestamp": "2026-08-19T16:53:57Z",
+  "version": 4,
+  "changeset": 187701520,
+  "user": "Ruslan Fatih",
+  "uid": 12875574,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Анкара"
+  }
+},
+{
+  "type": "node",
+  "id": 757161886,
+  "lat": 49.8020687,
+  "lon": 73.0887754,
+  "timestamp": "2010-06-06T12:45:04Z",
+  "version": 2,
+  "changeset": 4917331,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "bar",
+    "name": "Гриль-бар"
+  }
+},
+{
+  "type": "node",
+  "id": 757166630,
+  "lat": 49.8019829,
+  "lon": 73.0876301,
+  "timestamp": "2018-09-13T12:58:36Z",
+  "version": 2,
+  "changeset": 62551063,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "name": "Абсолют-2 ТД",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 757166643,
+  "lat": 49.8014958,
+  "lon": 73.0878671,
+  "timestamp": "2018-09-13T12:58:36Z",
+  "version": 3,
+  "changeset": 62551063,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Спорткомбинат им. Нуркена Абдирова",
+    "sport": "swimming"
+  }
+},
+{
+  "type": "node",
+  "id": 765119113,
+  "lat": 49.8602014,
+  "lon": 73.1923267,
+  "timestamp": "2012-01-20T03:06:02Z",
+  "version": 2,
+  "changeset": 10442985,
+  "user": "Andrewkt",
+  "uid": 577532,
+  "tags": {
+    "leisure": "water_park",
+    "name": "Сауна"
+  }
+},
+{
+  "type": "node",
+  "id": 765135629,
+  "lat": 49.8611724,
+  "lon": 73.1911456,
+  "timestamp": "2014-12-15T16:46:52Z",
+  "version": 2,
+  "changeset": 27486312,
+  "user": "AfterMap",
+  "uid": 2185533,
+  "tags": {
+    "amenity": "cafe",
+    "name": "МАЯК"
+  }
+},
+{
+  "type": "node",
+  "id": 765135630,
+  "lat": 49.8056797,
+  "lon": 73.1052065,
+  "timestamp": "2011-02-08T06:31:33Z",
+  "version": 2,
+  "changeset": 7223648,
+  "user": "Lightstar",
+  "uid": 406023,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Ресторан Пахлава"
+  }
+},
+{
+  "type": "node",
+  "id": 765135632,
+  "lat": 49.7745269,
+  "lon": 73.1277968,
+  "timestamp": "2026-07-04T12:52:44Z",
+  "version": 8,
+  "changeset": 185089480,
+  "user": "TrickyFoxy",
+  "uid": 11528195,
+  "tags": {
+    "amenity": "restaurant",
+    "contact:vk": "https://vk.com/club5032383",
+    "cuisine": "international",
+    "name": "Наири"
+  }
+},
+{
+  "type": "node",
+  "id": 765175082,
+  "lat": 49.8136685,
+  "lon": 73.0921140,
+  "timestamp": "2026-07-31T04:28:54Z",
+  "version": 2,
+  "changeset": 186684403,
+  "user": "Ruslan Fatih",
+  "uid": 12875574,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Карат"
+  }
+},
+{
+  "type": "node",
+  "id": 765664755,
+  "lat": 49.8034616,
+  "lon": 73.0865017,
+  "timestamp": "2018-09-13T12:58:36Z",
+  "version": 3,
+  "changeset": 62551063,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "name": "ЦУМ",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 778091155,
+  "lat": 49.7821883,
+  "lon": 73.1472145,
+  "timestamp": "2010-06-20T08:36:19Z",
+  "version": 1,
+  "changeset": 5030674,
+  "user": "alexrey",
+  "uid": 300317,
+  "tags": {
+    "amenity": "pub",
+    "name": "Пивная 01"
+  }
+},
+{
+  "type": "node",
+  "id": 778096552,
+  "lat": 49.7835300,
+  "lon": 73.1392350,
+  "timestamp": "2010-06-20T08:40:57Z",
+  "version": 1,
+  "changeset": 5030709,
+  "user": "alexrey",
+  "uid": 300317,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Ресторан  \"Olympia\""
+  }
+},
+{
+  "type": "node",
+  "id": 823477952,
+  "lat": 49.7972436,
+  "lon": 73.0807428,
+  "timestamp": "2012-01-14T16:37:56Z",
+  "version": 2,
+  "changeset": 10389511,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "nightclub",
+    "name": "Стриптиз-клуб Фата-Моргана"
+  }
+},
+{
+  "type": "node",
+  "id": 828843605,
+  "lat": 49.8012626,
+  "lon": 73.0830596,
+  "timestamp": "2018-09-07T07:09:36Z",
+  "version": 4,
+  "changeset": 62363677,
+  "user": "iWowik",
+  "uid": 481934,
+  "tags": {
+    "addr:housenumber": "53/1",
+    "addr:street": "улица Воинов Интернационалистов",
+    "leisure": "sports_centre",
+    "name": "Таевондо-до школа",
+    "sport": "таэквондо"
+  }
+},
+{
+  "type": "node",
+  "id": 828843608,
+  "lat": 49.8009071,
+  "lon": 73.0850052,
+  "timestamp": "2026-06-29T21:35:51Z",
+  "version": 3,
+  "changeset": 184820216,
+  "user": "huronOSM",
+  "uid": 21167494,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Акжолтай ледовый дворец",
+    "sport": "ice_hockey"
+  }
+},
+{
+  "type": "node",
+  "id": 828853753,
+  "lat": 49.8031314,
+  "lon": 73.0836467,
+  "timestamp": "2010-07-22T14:46:23Z",
+  "version": 1,
+  "changeset": 5288020,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "name": "Мир фантазий РЦ",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 833217517,
+  "lat": 49.8019360,
+  "lon": 73.0666123,
+  "timestamp": "2012-07-21T20:06:16Z",
+  "version": 3,
+  "changeset": 12419100,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Арго кафе"
+  }
+},
+{
+  "type": "node",
+  "id": 841893368,
+  "lat": 49.8062337,
+  "lon": 73.0662004,
+  "timestamp": "2019-01-16T22:06:47Z",
+  "version": 2,
+  "changeset": 66377083,
+  "user": "datacleanup",
+  "uid": 9362643,
+  "tags": {
+    "leisure": "sauna",
+    "name": "Баня №2"
+  }
+},
+{
+  "type": "node",
+  "id": 844683484,
+  "lat": 49.8073937,
+  "lon": 73.0678321,
+  "timestamp": "2010-11-09T20:23:50Z",
+  "version": 2,
+  "changeset": 6331171,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Остров сокровищ ресторан"
+  }
+},
+{
+  "type": "node",
+  "id": 844802131,
+  "lat": 49.8140706,
+  "lon": 73.1001935,
+  "timestamp": "2010-08-03T13:20:38Z",
+  "version": 1,
+  "changeset": 5389951,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Золотой Шафран ресторан"
+  }
+},
+{
+  "type": "node",
+  "id": 844842680,
+  "lat": 49.8158479,
+  "lon": 73.0913204,
+  "timestamp": "2010-08-03T13:45:03Z",
+  "version": 1,
+  "changeset": 5390123,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Кафе Ностальжи"
+  }
+},
+{
+  "type": "node",
+  "id": 852298439,
+  "lat": 49.8164339,
+  "lon": 73.0959890,
+  "timestamp": "2011-07-11T16:50:59Z",
+  "version": 3,
+  "changeset": 8695493,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Кафе \"Бизон\""
+  }
+},
+{
+  "type": "node",
+  "id": 883067932,
+  "lat": 49.8222134,
+  "lon": 73.0813851,
+  "timestamp": "2011-07-28T21:58:59Z",
+  "version": 2,
+  "changeset": 8859058,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Marco polo"
+  }
+},
+{
+  "type": "node",
+  "id": 915322616,
+  "lat": 49.8781877,
+  "lon": 73.1981807,
+  "timestamp": "2011-06-12T22:30:58Z",
+  "version": 2,
+  "changeset": 8420682,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "ДК Нового Майкудука"
+  }
+},
+{
+  "type": "node",
+  "id": 915323183,
+  "lat": 49.8618762,
+  "lon": 73.1928159,
+  "timestamp": "2019-10-11T09:55:59Z",
+  "version": 2,
+  "changeset": 75554458,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Шах кафе"
+  }
+},
+{
+  "type": "node",
+  "id": 915334853,
+  "lat": 49.7967754,
+  "lon": 73.1230807,
+  "timestamp": "2010-09-17T09:25:51Z",
+  "version": 1,
+  "changeset": 5802035,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Принцесса ресторан"
+  }
+},
+{
+  "type": "node",
+  "id": 983630885,
+  "lat": 49.9046119,
+  "lon": 73.0651124,
+  "timestamp": "2010-11-09T19:45:21Z",
+  "version": 1,
+  "changeset": 6330800,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Трактир"
+  }
+},
+{
+  "type": "node",
+  "id": 984734865,
+  "lat": 49.7986020,
+  "lon": 73.0872233,
+  "timestamp": "2010-11-10T21:36:22Z",
+  "version": 1,
+  "changeset": 6339851,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "bar",
+    "name": "5-й угол клуб"
+  }
+},
+{
+  "type": "node",
+  "id": 984738080,
+  "lat": 49.8176903,
+  "lon": 73.0777953,
+  "timestamp": "2011-01-13T18:04:07Z",
+  "version": 3,
+  "changeset": 6959733,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Кочегарка рок-кафе"
+  }
+},
+{
+  "type": "node",
+  "id": 984738083,
+  "lat": 49.8154817,
+  "lon": 73.0854864,
+  "timestamp": "2010-11-10T21:42:28Z",
+  "version": 1,
+  "changeset": 6339897,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "nightclub",
+    "email": "events@amg.rt.kz",
+    "name": "Сахар ночной клуб",
+    "phone": "42-43-53;42-44-46"
+  }
+},
+{
+  "type": "node",
+  "id": 984747883,
+  "lat": 49.8105632,
+  "lon": 73.0864232,
+  "timestamp": "2010-11-10T21:49:52Z",
+  "version": 1,
+  "changeset": 6339946,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "theatre",
+    "name": "Буратино детский театр кукол"
+  }
+},
+{
+  "type": "node",
+  "id": 984751138,
+  "lat": 49.8134068,
+  "lon": 73.0919473,
+  "timestamp": "2026-07-31T04:28:54Z",
+  "version": 4,
+  "changeset": 186684403,
+  "user": "Ruslan Fatih",
+  "uid": 12875574,
+  "tags": {
+    "amenity": "nightclub",
+    "name": "Klondike",
+    "phone": "56-08-90;56-27-87"
+  }
+},
+{
+  "type": "node",
+  "id": 984754247,
+  "lat": 49.8128920,
+  "lon": 73.0944433,
+  "timestamp": "2010-11-10T21:56:49Z",
+  "version": 1,
+  "changeset": 6339997,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "nightclub",
+    "name": "Fabrick ночной клуб"
+  }
+},
+{
+  "type": "node",
+  "id": 984754249,
+  "lat": 49.8129381,
+  "lon": 73.0946788,
+  "timestamp": "2010-11-10T21:56:49Z",
+  "version": 1,
+  "changeset": 6339997,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "bar",
+    "name": "Chivas lounge-bar"
+  }
+},
+{
+  "type": "node",
+  "id": 984754255,
+  "lat": 49.8130195,
+  "lon": 73.0943971,
+  "timestamp": "2011-11-26T15:46:26Z",
+  "version": 3,
+  "changeset": 9957124,
+  "user": "Legalize",
+  "uid": 559081,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Ночной клуб \"Рай\""
+  }
+},
+{
+  "type": "node",
+  "id": 984754257,
+  "lat": 49.8131361,
+  "lon": 73.0944980,
+  "timestamp": "2010-11-10T21:56:49Z",
+  "version": 1,
+  "changeset": 6339997,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "Rich банкетный зал"
+  }
+},
+{
+  "type": "node",
+  "id": 984756804,
+  "lat": 49.8146072,
+  "lon": 73.0943656,
+  "timestamp": "2026-07-31T04:28:54Z",
+  "version": 2,
+  "changeset": 186684403,
+  "user": "Ruslan Fatih",
+  "uid": 12875574,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Fortune mon amie"
+  }
+},
+{
+  "type": "node",
+  "id": 984758217,
+  "lat": 49.8161906,
+  "lon": 73.0997753,
+  "timestamp": "2010-11-10T22:00:06Z",
+  "version": 1,
+  "changeset": 6340029,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Музкафе"
+  }
+},
+{
+  "type": "node",
+  "id": 986819053,
+  "lat": 49.8133362,
+  "lon": 73.0742479,
+  "timestamp": "2019-09-16T11:09:13Z",
+  "version": 2,
+  "changeset": 74525525,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Айса ресторан"
+  }
+},
+{
+  "type": "node",
+  "id": 1013648966,
+  "lat": 49.8106760,
+  "lon": 73.0907210,
+  "timestamp": "2017-05-02T11:41:53Z",
+  "version": 2,
+  "changeset": 48332749,
+  "user": "Javier Munguia",
+  "uid": 4683141,
+  "tags": {
+    "name": "Областной краеведческий музей",
+    "name:en": "Karaganda Oblast Museum",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 1015929836,
+  "lat": 49.8048177,
+  "lon": 73.1012698,
+  "timestamp": "2026-08-19T16:53:57Z",
+  "version": 5,
+  "changeset": 187701520,
+  "user": "Ruslan Fatih",
+  "uid": 12875574,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "KEMER"
+  }
+},
+{
+  "type": "node",
+  "id": 1017827820,
+  "lat": 49.8068947,
+  "lon": 73.0821690,
+  "timestamp": "2012-06-23T13:09:14Z",
+  "version": 2,
+  "changeset": 11988773,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Думан кафе"
+  }
+},
+{
+  "type": "node",
+  "id": 1017830241,
+  "lat": 49.8104414,
+  "lon": 73.0708128,
+  "timestamp": "2010-12-03T09:14:00Z",
+  "version": 1,
+  "changeset": 6523788,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Fitness SPA спорт. центр"
+  }
+},
+{
+  "type": "node",
+  "id": 1018243616,
+  "lat": 49.8168151,
+  "lon": 73.0783510,
+  "timestamp": "2025-08-26T14:49:04Z",
+  "version": 2,
+  "changeset": 171034656,
+  "user": "Corsa5",
+  "uid": 7731115,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Амила"
+  }
+},
+{
+  "type": "node",
+  "id": 1102324953,
+  "lat": 49.8136850,
+  "lon": 73.1146282,
+  "timestamp": "2011-01-13T18:10:16Z",
+  "version": 1,
+  "changeset": 6959792,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "name": "Южный ТЦ",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 1106361399,
+  "lat": 49.7833768,
+  "lon": 73.0780129,
+  "timestamp": "2011-01-16T16:55:34Z",
+  "version": 1,
+  "changeset": 6990160,
+  "user": "megados",
+  "uid": 287492,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Олимп"
+  }
+},
+{
+  "type": "node",
+  "id": 1106452799,
+  "lat": 49.7834597,
+  "lon": 73.0757364,
+  "timestamp": "2011-01-16T18:05:43Z",
+  "version": 1,
+  "changeset": 6991319,
+  "user": "megados",
+  "uid": 287492,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Аврора"
+  }
+},
+{
+  "type": "node",
+  "id": 1143780614,
+  "lat": 49.7770634,
+  "lon": 73.1438862,
+  "timestamp": "2017-11-26T15:44:55Z",
+  "version": 2,
+  "changeset": 54098191,
+  "user": "AquariusNox",
+  "uid": 3026005,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Ресторан \"Коныр\""
+  }
+},
+{
+  "type": "node",
+  "id": 1143780616,
+  "lat": 49.7771432,
+  "lon": 73.1437749,
+  "timestamp": "2011-02-09T13:00:55Z",
+  "version": 1,
+  "changeset": 7235853,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Бильярд Коныр"
+  }
+},
+{
+  "type": "node",
+  "id": 1180710413,
+  "lat": 49.7960075,
+  "lon": 73.1361362,
+  "timestamp": "2016-07-22T17:14:24Z",
+  "version": 4,
+  "changeset": 40955416,
+  "user": "Natalyakia",
+  "uid": 4059458,
+  "tags": {
+    "name": "Супермаркет METRO",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 1219271025,
+  "lat": 49.8150494,
+  "lon": 73.1322814,
+  "timestamp": "2023-02-25T11:35:49Z",
+  "version": 2,
+  "changeset": 133001587,
+  "user": "Mir76",
+  "uid": 204582,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Арекий дворъ"
+  }
+},
+{
+  "type": "node",
+  "id": 1219289830,
+  "lat": 49.8079782,
+  "lon": 73.0741518,
+  "timestamp": "2011-03-26T17:04:59Z",
+  "version": 1,
+  "changeset": 7677739,
+  "user": "Андрей на Montero Sport",
+  "uid": 398165,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "chinese",
+    "name": "Чао-Ян"
+  }
+},
+{
+  "type": "node",
+  "id": 1257806558,
+  "lat": 49.8158589,
+  "lon": 73.0815739,
+  "timestamp": "2019-09-24T04:32:48Z",
+  "version": 2,
+  "changeset": 74833510,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Блинная"
+  }
+},
+{
+  "type": "node",
+  "id": 1257817074,
+  "lat": 49.8143662,
+  "lon": 73.0831340,
+  "timestamp": "2011-04-24T10:16:40Z",
+  "version": 1,
+  "changeset": 7951271,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Кафетерий Жанар"
+  }
+},
+{
+  "type": "node",
+  "id": 1259622734,
+  "lat": 49.9090081,
+  "lon": 73.0784151,
+  "timestamp": "2019-10-07T11:48:15Z",
+  "version": 2,
+  "changeset": 75372388,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Кафе баян-аул"
+  }
+},
+{
+  "type": "node",
+  "id": 1259633219,
+  "lat": 49.8148915,
+  "lon": 73.0833375,
+  "timestamp": "2026-10-03T08:10:32Z",
+  "version": 2,
+  "changeset": 189914490,
+  "user": "Mir76",
+  "uid": 204582,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Ресторан Rainbow"
+  }
+},
+{
+  "type": "node",
+  "id": 1259655669,
+  "lat": 49.9154730,
+  "lon": 73.0767488,
+  "timestamp": "2017-02-03T11:23:38Z",
+  "version": 3,
+  "changeset": 45775510,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Зодиак кафе"
+  }
+},
+{
+  "type": "node",
+  "id": 1282397650,
+  "lat": 49.8014537,
+  "lon": 73.0902710,
+  "timestamp": "2023-03-22T13:49:33Z",
+  "version": 4,
+  "changeset": 133979444,
+  "user": "Mir76",
+  "uid": 204582,
+  "tags": {
+    "amenity": "nightclub",
+    "name": "PETROLEUM Club"
+  }
+},
+{
+  "type": "node",
+  "id": 1285215492,
+  "lat": 49.8167065,
+  "lon": 73.0792722,
+  "timestamp": "2011-05-14T20:40:34Z",
+  "version": 1,
+  "changeset": 8145745,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "bar",
+    "name": "Спортивный бар Олимп"
+  }
+},
+{
+  "type": "node",
+  "id": 1285215578,
+  "lat": 49.8173206,
+  "lon": 73.0816108,
+  "timestamp": "2019-09-24T04:32:48Z",
+  "version": 3,
+  "changeset": 74833510,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Кафе Восток"
+  }
+},
+{
+  "type": "node",
+  "id": 1285215778,
+  "lat": 49.8166823,
+  "lon": 73.0791658,
+  "timestamp": "2016-06-29T00:03:43Z",
+  "version": 2,
+  "changeset": 40355519,
+  "user": "Lawrencevkim",
+  "uid": 3781375,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Ресторан Ribs"
+  }
+},
+{
+  "type": "node",
+  "id": 1285349338,
+  "lat": 49.7975310,
+  "lon": 73.0920115,
+  "timestamp": "2011-05-14T22:05:09Z",
+  "version": 1,
+  "changeset": 8146434,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "name": "ТЦ Мечта",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 1289303304,
+  "lat": 49.8080855,
+  "lon": 73.0849999,
+  "timestamp": "2025-07-27T07:35:47Z",
+  "version": 2,
+  "changeset": 169542289,
+  "user": "apm-wa",
+  "uid": 1960718,
+  "tags": {
+    "amenity": "bar",
+    "name": "Forposter Brewery",
+    "opening_hours": "Mo-Su 12:00-02:00"
+  }
+},
+{
+  "type": "node",
+  "id": 1289375149,
+  "lat": 49.8240256,
+  "lon": 73.0734045,
+  "timestamp": "2011-05-17T19:30:59Z",
+  "version": 1,
+  "changeset": 8175125,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Летнее кафе Авангард"
+  }
+},
+{
+  "type": "node",
+  "id": 1290290864,
+  "lat": 49.8199131,
+  "lon": 73.0765778,
+  "timestamp": "2011-05-18T12:58:08Z",
+  "version": 1,
+  "changeset": 8180862,
+  "user": "megados",
+  "uid": 287492,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Степняк"
+  }
+},
+{
+  "type": "node",
+  "id": 1290290881,
+  "lat": 49.8202873,
+  "lon": 73.0766984,
+  "timestamp": "2026-03-11T15:58:56Z",
+  "version": 2,
+  "changeset": 179710757,
+  "user": "ColumbiaPlateau",
+  "uid": 22917151,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Хеда"
+  }
+},
+{
+  "type": "node",
+  "id": 1294899664,
+  "lat": 49.9097488,
+  "lon": 73.0791522,
+  "timestamp": "2011-05-21T13:49:40Z",
+  "version": 1,
+  "changeset": 8206866,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Кафе Снежок"
+  }
+},
+{
+  "type": "node",
+  "id": 1294904287,
+  "lat": 49.9110271,
+  "lon": 73.0798444,
+  "timestamp": "2026-10-06T04:06:44Z",
+  "version": 4,
+  "changeset": 190066903,
+  "user": "Ruslan Fatih",
+  "uid": 12875574,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Диана"
+  }
+},
+{
+  "type": "node",
+  "id": 1304596823,
+  "lat": 49.8112725,
+  "lon": 73.0573541,
+  "timestamp": "2011-05-29T09:48:44Z",
+  "version": 1,
+  "changeset": 8279078,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Кафе дюжина"
+  }
+},
+{
+  "type": "node",
+  "id": 1357957281,
+  "lat": 49.8165781,
+  "lon": 73.0815819,
+  "timestamp": "2019-09-23T17:49:58Z",
+  "version": 2,
+  "changeset": 74821259,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Кафе Time Gallery"
+  }
+},
+{
+  "type": "node",
+  "id": 1363587197,
+  "lat": 49.9016418,
+  "lon": 73.0571510,
+  "timestamp": "2017-01-09T15:24:33Z",
+  "version": 2,
+  "changeset": 45028625,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Жили-были кафе"
+  }
+},
+{
+  "type": "node",
+  "id": 1363686411,
+  "lat": 49.8793179,
+  "lon": 73.1878842,
+  "timestamp": "2011-07-16T17:51:54Z",
+  "version": 1,
+  "changeset": 8741603,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Кафе Натали"
+  }
+},
+{
+  "type": "node",
+  "id": 1366815003,
+  "lat": 49.8172386,
+  "lon": 73.1069863,
+  "timestamp": "2011-07-19T17:10:38Z",
+  "version": 1,
+  "changeset": 8770490,
+  "user": "Perprofan",
+  "uid": 492218,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "Барник"
+  }
+},
+{
+  "type": "node",
+  "id": 1374001950,
+  "lat": 49.7817564,
+  "lon": 73.1575112,
+  "timestamp": "2011-07-25T17:49:43Z",
+  "version": 1,
+  "changeset": 8828443,
+  "user": "megados",
+  "uid": 287492,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Кент"
+  }
+},
+{
+  "type": "node",
+  "id": 1383387272,
+  "lat": 49.7820898,
+  "lon": 73.0665001,
+  "timestamp": "2018-09-13T12:58:39Z",
+  "version": 2,
+  "changeset": 62551063,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Бильярд",
+    "sport": "cue"
+  }
+},
+{
+  "type": "node",
+  "id": 1383405830,
+  "lat": 49.7902951,
+  "lon": 73.1518270,
+  "timestamp": "2025-11-01T06:57:34Z",
+  "version": 3,
+  "changeset": 174047850,
+  "user": "Глеб",
+  "uid": 346125,
+  "tags": {
+    "amenity": "bar",
+    "name": "Гульдер"
+  }
+},
+{
+  "type": "node",
+  "id": 1383405831,
+  "lat": 49.7922645,
+  "lon": 73.1540326,
+  "timestamp": "2025-11-01T06:57:34Z",
+  "version": 2,
+  "changeset": 174047850,
+  "user": "Глеб",
+  "uid": 346125,
+  "tags": {
+    "name": "Гульдер",
+    "sport": "cue",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 1383405833,
+  "lat": 49.7921088,
+  "lon": 73.1542341,
+  "timestamp": "2019-01-16T22:06:48Z",
+  "version": 2,
+  "changeset": 66377083,
+  "user": "datacleanup",
+  "uid": 9362643,
+  "tags": {
+    "leisure": "sauna",
+    "name": "\"Гульдер\" сайна"
+  }
+},
+{
+  "type": "node",
+  "id": 1383407801,
+  "lat": 49.7810982,
+  "lon": 73.1155398,
+  "timestamp": "2013-02-07T12:14:26Z",
+  "version": 2,
+  "changeset": 14944328,
+  "user": "Сергей Зубенко",
+  "uid": 1145239,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Уйгурская кухня"
+  }
+},
+{
+  "type": "node",
+  "id": 1383419793,
+  "lat": 49.7770196,
+  "lon": 73.0656733,
+  "timestamp": "2026-08-11T01:13:41Z",
+  "version": 2,
+  "changeset": 187259224,
+  "user": "Ruslan Fatih",
+  "uid": 12875574,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Respekt"
+  }
+},
+{
+  "type": "node",
+  "id": 1383419794,
+  "lat": 49.7769368,
+  "lon": 73.0657299,
+  "timestamp": "2026-08-11T01:13:41Z",
+  "version": 3,
+  "changeset": 187259224,
+  "user": "Ruslan Fatih",
+  "uid": 12875574,
+  "tags": {
+    "leisure": "sauna",
+    "name": "Respekt"
+  }
+},
+{
+  "type": "node",
+  "id": 1383432397,
+  "lat": 49.7829118,
+  "lon": 73.0648975,
+  "timestamp": "2011-08-02T19:28:21Z",
+  "version": 1,
+  "changeset": 8904205,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "\"Каир\" ресторан"
+  }
+},
+{
+  "type": "node",
+  "id": 1427602615,
+  "lat": 49.8190051,
+  "lon": 73.1011791,
+  "timestamp": "2023-07-15T09:52:45Z",
+  "version": 2,
+  "changeset": 138537619,
+  "user": "temu4in",
+  "uid": 319822,
+  "tags": {
+    "amenity": "bar",
+    "cuisine": "international",
+    "name": "Лаунж бар Угли=Угли"
+  }
+},
+{
+  "type": "node",
+  "id": 1445365037,
+  "lat": 49.8138317,
+  "lon": 73.0708198,
+  "timestamp": "2011-09-25T12:00:20Z",
+  "version": 1,
+  "changeset": 9391870,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Кафе \"7 луза\""
+  }
+},
+{
+  "type": "node",
+  "id": 1445373620,
+  "lat": 49.7984044,
+  "lon": 73.0913315,
+  "timestamp": "2019-09-24T08:44:43Z",
+  "version": 3,
+  "changeset": 74843211,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Кафе \"Бистро\""
+  }
+},
+{
+  "type": "node",
+  "id": 1446087979,
+  "lat": 49.8195400,
+  "lon": 73.0514492,
+  "timestamp": "2013-12-30T18:01:08Z",
+  "version": 2,
+  "changeset": 19717118,
+  "user": "osm-kazakhstan",
+  "uid": 1861167,
+  "tags": {
+    "addr:postcode": "100000",
+    "addr:street": "Заводская улица",
+    "alt_name": "Ancient Rome",
+    "amenity": "restaurant",
+    "cuisine": "kebab",
+    "int_name": "Drevni Rim",
+    "name": "Древний РИМ"
+  }
+},
+{
+  "type": "node",
+  "id": 1488853361,
+  "lat": 49.7976675,
+  "lon": 73.0959380,
+  "timestamp": "2019-09-17T06:27:02Z",
+  "version": 3,
+  "changeset": 74559453,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "international",
+    "name": "Picasso"
+  }
+},
+{
+  "type": "node",
+  "id": 1511482787,
+  "lat": 49.8107511,
+  "lon": 73.0974856,
+  "timestamp": "2011-11-21T13:08:47Z",
+  "version": 1,
+  "changeset": 9897007,
+  "user": "Лента Караганды",
+  "uid": 557379,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "Станция"
+  }
+},
+{
+  "type": "node",
+  "id": 1517364508,
+  "lat": 49.9024778,
+  "lon": 73.0568534,
+  "timestamp": "2011-11-26T04:01:03Z",
+  "version": 1,
+  "changeset": 9951321,
+  "user": "Legalize",
+  "uid": 559081,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Рондо кафе"
+  }
+},
+{
+  "type": "node",
+  "id": 1517412554,
+  "lat": 49.9057564,
+  "lon": 73.0824022,
+  "timestamp": "2012-01-21T15:22:04Z",
+  "version": 2,
+  "changeset": 10456516,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Веранда кфеа"
+  }
+},
+{
+  "type": "node",
+  "id": 1517446994,
+  "lat": 49.9155791,
+  "lon": 73.0748948,
+  "timestamp": "2025-12-25T03:49:28Z",
+  "version": 3,
+  "changeset": 176381664,
+  "user": "Ruslan Fatih",
+  "uid": 12875574,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Одина"
+  }
+},
+{
+  "type": "node",
+  "id": 1517819730,
+  "lat": 49.9303383,
+  "lon": 73.0582169,
+  "timestamp": "2025-09-13T04:56:54Z",
+  "version": 16,
+  "changeset": 171859049,
+  "user": "┳┳╄╅┵┾┾┾",
+  "uid": 13860679,
+  "tags": {
+    "addr:street": "089-й учётный квартал, участок 058",
+    "amenity": "cafe",
+    "check_date": "2025-09-13",
+    "cuisine": "oriental",
+    "name": "Бүркіт",
+    "name:en": "Berkut",
+    "name:ru": "\"Беркут\" ресторанно-гостиничный комплекс",
+    "opening_hours": "24/7",
+    "phone": "87212789535",
+    "website": "http://cafe_berkut_krg_"
+  }
+},
+{
+  "type": "node",
+  "id": 1518089618,
+  "lat": 49.8143460,
+  "lon": 73.0990380,
+  "timestamp": "2015-07-12T19:37:29Z",
+  "version": 2,
+  "changeset": 32587748,
+  "user": "Lyubchenko Denis",
+  "uid": 705874,
+  "tags": {
+    "amenity": "nightclub",
+    "name": "4rooms"
+  }
+},
+{
+  "type": "node",
+  "id": 1521229247,
+  "lat": 49.9064049,
+  "lon": 73.0811730,
+  "timestamp": "2019-10-08T04:13:26Z",
+  "version": 3,
+  "changeset": 75399096,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "leisure": "sauna",
+    "name": "Баня"
+  }
+},
+{
+  "type": "node",
+  "id": 1559453647,
+  "lat": 49.7862449,
+  "lon": 73.1018869,
+  "timestamp": "2011-12-23T16:30:59Z",
+  "version": 1,
+  "changeset": 10188299,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Кафе \"Алтын балык\""
+  }
+},
+{
+  "type": "node",
+  "id": 1562635542,
+  "lat": 49.8318817,
+  "lon": 73.1083297,
+  "timestamp": "2017-03-02T11:46:11Z",
+  "version": 3,
+  "changeset": 46519965,
+  "user": "calmerav",
+  "uid": 4039719,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Шайба"
+  }
+},
+{
+  "type": "node",
+  "id": 1562720936,
+  "lat": 49.8145041,
+  "lon": 73.1190035,
+  "timestamp": "2017-09-07T04:48:47Z",
+  "version": 2,
+  "changeset": 51798235,
+  "user": "Rusto",
+  "uid": 531059,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Кафе \"Кироги\""
+  }
+},
+{
+  "type": "node",
+  "id": 1562720938,
+  "lat": 49.8166960,
+  "lon": 73.1218782,
+  "timestamp": "2017-09-07T04:44:10Z",
+  "version": 2,
+  "changeset": 51798169,
+  "user": "Rusto",
+  "uid": 531059,
+  "tags": {
+    "addr:street": "улица Пичугина",
+    "addr:unit": "5",
+    "amenity": "restaurant",
+    "name": "Ресторан \"Царь Тигран\""
+  }
+},
+{
+  "type": "node",
+  "id": 1573666781,
+  "lat": 49.8405537,
+  "lon": 73.1867670,
+  "timestamp": "2019-10-11T04:44:55Z",
+  "version": 2,
+  "changeset": 75542144,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Ресторан Акация"
+  }
+},
+{
+  "type": "node",
+  "id": 1573666788,
+  "lat": 49.8470132,
+  "lon": 73.1892897,
+  "timestamp": "2019-10-11T04:44:55Z",
+  "version": 2,
+  "changeset": 75542144,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Кафе Бригантина"
+  }
+},
+{
+  "type": "node",
+  "id": 1574162782,
+  "lat": 49.8795353,
+  "lon": 73.1853070,
+  "timestamp": "2012-01-02T15:06:13Z",
+  "version": 1,
+  "changeset": 10271113,
+  "user": "Legalize",
+  "uid": 559081,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "У Кима блинная"
+  }
+},
+{
+  "type": "node",
+  "id": 1584988950,
+  "lat": 49.8136615,
+  "lon": 73.0865210,
+  "timestamp": "2019-09-23T17:49:58Z",
+  "version": 2,
+  "changeset": 74821259,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Кафе \"Ассорти\""
+  }
+},
+{
+  "type": "node",
+  "id": 1585005997,
+  "lat": 49.8169020,
+  "lon": 73.0865303,
+  "timestamp": "2019-09-23T17:49:58Z",
+  "version": 2,
+  "changeset": 74821259,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Кафе \"Рауан\""
+  }
+},
+{
+  "type": "node",
+  "id": 1585018868,
+  "lat": 49.8027261,
+  "lon": 73.0934172,
+  "timestamp": "2013-03-30T16:14:26Z",
+  "version": 2,
+  "changeset": 15553066,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Абажу кафе-клуб"
+  }
+},
+{
+  "type": "node",
+  "id": 1600201397,
+  "lat": 49.9043875,
+  "lon": 73.0899249,
+  "timestamp": "2016-12-16T23:12:37Z",
+  "version": 2,
+  "changeset": 44460089,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Кафе \"У Иваныча\""
+  }
+},
+{
+  "type": "node",
+  "id": 1600740611,
+  "lat": 49.7812560,
+  "lon": 73.1575117,
+  "timestamp": "2012-01-22T06:28:00Z",
+  "version": 1,
+  "changeset": 10461926,
+  "user": "alexrey",
+  "uid": 300317,
+  "tags": {
+    "amenity": "bar",
+    "name": "Лонжерон"
+  }
+},
+{
+  "type": "node",
+  "id": 1606041292,
+  "lat": 49.7988102,
+  "lon": 73.0909985,
+  "timestamp": "2012-01-26T04:21:46Z",
+  "version": 1,
+  "changeset": 10499697,
+  "user": "alexrey",
+  "uid": 300317,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Авалон"
+  }
+},
+{
+  "type": "node",
+  "id": 1606042886,
+  "lat": 49.7825836,
+  "lon": 73.1106236,
+  "timestamp": "2012-01-26T04:27:52Z",
+  "version": 1,
+  "changeset": 10499716,
+  "user": "alexrey",
+  "uid": 300317,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Арзу"
+  }
+},
+{
+  "type": "node",
+  "id": 1606043995,
+  "lat": 49.7812570,
+  "lon": 73.1120291,
+  "timestamp": "2012-01-26T19:19:34Z",
+  "version": 2,
+  "changeset": 10505734,
+  "user": "xybot",
+  "uid": 70696,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "FITNESS STAR"
+  }
+},
+{
+  "type": "node",
+  "id": 1624501454,
+  "lat": 49.7900926,
+  "lon": 73.1636576,
+  "timestamp": "2012-02-09T07:27:29Z",
+  "version": 2,
+  "changeset": 10631201,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Кафе \"Грузинский дворик\""
+  }
+},
+{
+  "type": "node",
+  "id": 1626836696,
+  "lat": 49.8163018,
+  "lon": 73.0986165,
+  "timestamp": "2026-10-04T09:45:04Z",
+  "version": 2,
+  "changeset": 189969168,
+  "user": "Mir76",
+  "uid": 204582,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "Удача"
+  }
+},
+{
+  "type": "node",
+  "id": 1652467622,
+  "lat": 49.7650830,
+  "lon": 73.1550892,
+  "timestamp": "2019-09-24T09:51:33Z",
+  "version": 4,
+  "changeset": 74846297,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "Кафе \"Елена\""
+  }
+},
+{
+  "type": "node",
+  "id": 1654392488,
+  "lat": 49.7995797,
+  "lon": 73.0959833,
+  "timestamp": "2012-03-01T14:28:22Z",
+  "version": 1,
+  "changeset": 10838400,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Фитнесс-центр \"Гигант\""
+  }
+},
+{
+  "type": "node",
+  "id": 1657907967,
+  "lat": 49.7747641,
+  "lon": 73.1455986,
+  "timestamp": "2025-11-01T06:57:34Z",
+  "version": 2,
+  "changeset": 174047850,
+  "user": "Глеб",
+  "uid": 346125,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Роза Роз"
+  }
+},
+{
+  "type": "node",
+  "id": 1699951432,
+  "lat": 49.7754787,
+  "lon": 73.1351579,
+  "timestamp": "2025-11-01T06:57:34Z",
+  "version": 4,
+  "changeset": 174047850,
+  "user": "Глеб",
+  "uid": 346125,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Гараж"
+  }
+},
+{
+  "type": "node",
+  "id": 1699956461,
+  "lat": 49.7719527,
+  "lon": 73.1284015,
+  "timestamp": "2019-09-23T17:27:24Z",
+  "version": 2,
+  "changeset": 74820408,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Кафе \"Голд\""
+  }
+},
+{
+  "type": "node",
+  "id": 1699956462,
+  "lat": 49.7716267,
+  "lon": 73.1270447,
+  "timestamp": "2012-03-31T18:11:23Z",
+  "version": 1,
+  "changeset": 11169585,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Кафе \"Жанаарка\""
+  }
+},
+{
+  "type": "node",
+  "id": 1699963280,
+  "lat": 49.7744950,
+  "lon": 73.1223135,
+  "timestamp": "2025-11-01T12:15:31Z",
+  "version": 2,
+  "changeset": 174059248,
+  "user": "Глеб",
+  "uid": 346125,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Арман"
+  }
+},
+{
+  "type": "node",
+  "id": 1761698768,
+  "lat": 49.8041321,
+  "lon": 73.0682157,
+  "timestamp": "2012-05-21T23:29:49Z",
+  "version": 1,
+  "changeset": 11667329,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Туран кафе"
+  }
+},
+{
+  "type": "node",
+  "id": 1765531078,
+  "lat": 49.8135632,
+  "lon": 73.0773312,
+  "timestamp": "2012-05-25T20:17:02Z",
+  "version": 1,
+  "changeset": 11701525,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Кафе Riva"
+  }
+},
+{
+  "type": "node",
+  "id": 1765716294,
+  "lat": 49.7664385,
+  "lon": 73.1365374,
+  "timestamp": "2025-11-01T12:15:31Z",
+  "version": 3,
+  "changeset": 174059248,
+  "user": "Глеб",
+  "uid": 346125,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Боровичок"
+  }
+},
+{
+  "type": "node",
+  "id": 1772914681,
+  "lat": 49.8116606,
+  "lon": 73.0698915,
+  "timestamp": "2012-06-01T19:04:21Z",
+  "version": 1,
+  "changeset": 11770725,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "leisure": "sauna",
+    "name": "Сауна"
+  }
+},
+{
+  "type": "node",
+  "id": 1772914684,
+  "lat": 49.8116552,
+  "lon": 73.0699388,
+  "timestamp": "2012-06-01T19:04:22Z",
+  "version": 1,
+  "changeset": 11770725,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Столовая"
+  }
+},
+{
+  "type": "node",
+  "id": 1799371058,
+  "lat": 49.8031072,
+  "lon": 73.0846698,
+  "timestamp": "2026-02-07T03:43:39Z",
+  "version": 2,
+  "changeset": 178213415,
+  "user": "Ruslan Fatih",
+  "uid": 12875574,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Урумчи"
+  }
+},
+{
+  "type": "node",
+  "id": 1923844228,
+  "lat": 49.8058678,
+  "lon": 73.0996230,
+  "timestamp": "2014-12-15T16:46:52Z",
+  "version": 2,
+  "changeset": 27486312,
+  "user": "AfterMap",
+  "uid": 2185533,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Трактир \"Медведь\""
+  }
+},
+{
+  "type": "node",
+  "id": 1955332229,
+  "lat": 49.7894570,
+  "lon": 73.1530201,
+  "timestamp": "2025-11-01T06:57:34Z",
+  "version": 4,
+  "changeset": 174047850,
+  "user": "Глеб",
+  "uid": 346125,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Okei"
+  }
+},
+{
+  "type": "node",
+  "id": 1998345384,
+  "lat": 49.8950248,
+  "lon": 73.1968047,
+  "timestamp": "2023-01-24T12:37:48Z",
+  "version": 4,
+  "changeset": 131650058,
+  "user": "weed514",
+  "uid": 3272290,
+  "tags": {
+    "amenity": "cinema",
+    "name": "Сарыарка",
+    "name:en": "Sary Arka Cinema"
+  }
+},
+{
+  "type": "node",
+  "id": 1998345905,
+  "lat": 49.8952598,
+  "lon": 73.1955495,
+  "timestamp": "2025-08-26T14:55:07Z",
+  "version": 2,
+  "changeset": 171035017,
+  "user": "Corsa5",
+  "uid": 7731115,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Камелот"
+  }
+},
+{
+  "type": "node",
+  "id": 2091831961,
+  "lat": 49.9275461,
+  "lon": 73.0900480,
+  "timestamp": "2013-01-02T06:15:52Z",
+  "version": 1,
+  "changeset": 14495215,
+  "user": "Legalize",
+  "uid": 559081,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Беркут кафе"
+  }
+},
+{
+  "type": "node",
+  "id": 2092363775,
+  "lat": 49.8965560,
+  "lon": 73.0481033,
+  "timestamp": "2013-01-02T15:51:50Z",
+  "version": 1,
+  "changeset": 14501613,
+  "user": "Legalize",
+  "uid": 559081,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Luxor оздоровительный центр"
+  }
+},
+{
+  "type": "node",
+  "id": 2112858550,
+  "lat": 49.7835466,
+  "lon": 73.1128766,
+  "timestamp": "2013-01-24T20:40:01Z",
+  "version": 2,
+  "changeset": 14773991,
+  "user": "Сергей Зубенко",
+  "uid": 1145239,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Шанырак"
+  }
+},
+{
+  "type": "node",
+  "id": 2162332347,
+  "lat": 49.7919376,
+  "lon": 73.1297500,
+  "timestamp": "2015-02-09T12:26:45Z",
+  "version": 2,
+  "changeset": 28726088,
+  "user": "AfterMap",
+  "uid": 2185533,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Arista"
+  }
+},
+{
+  "type": "node",
+  "id": 2351837244,
+  "lat": 49.7694546,
+  "lon": 73.1533113,
+  "timestamp": "2013-06-19T06:00:52Z",
+  "version": 1,
+  "changeset": 16612772,
+  "user": "Eugene R",
+  "uid": 550784,
+  "tags": {
+    "amenity": "pub",
+    "name": "Кулинария"
+  }
+},
+{
+  "type": "node",
+  "id": 2376046895,
+  "lat": 49.7674137,
+  "lon": 73.1503950,
+  "timestamp": "2013-07-06T13:07:47Z",
+  "version": 1,
+  "changeset": 16848587,
+  "user": "SanyS",
+  "uid": 423252,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Шкипер"
+  }
+},
+{
+  "type": "node",
+  "id": 2631310472,
+  "lat": 49.8904316,
+  "lon": 73.1974940,
+  "timestamp": "2019-10-07T08:00:28Z",
+  "version": 2,
+  "changeset": 75362165,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "leisure": "swimming_pool",
+    "name": "Баня",
+    "sport": "swimming"
+  }
+},
+{
+  "type": "node",
+  "id": 2631333372,
+  "lat": 49.8961562,
+  "lon": 73.2118626,
+  "timestamp": "2014-01-21T17:02:00Z",
+  "version": 1,
+  "changeset": 20125403,
+  "user": "Legalize",
+  "uid": 559081,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Абиба"
+  }
+},
+{
+  "type": "node",
+  "id": 2631922376,
+  "lat": 49.8902065,
+  "lon": 73.2143477,
+  "timestamp": "2019-10-07T09:38:45Z",
+  "version": 2,
+  "changeset": 75366087,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "leisure": "swimming_pool",
+    "name": "Баня",
+    "sport": "swimming"
+  }
+},
+{
+  "type": "node",
+  "id": 2637739347,
+  "lat": 49.8620170,
+  "lon": 73.1903619,
+  "timestamp": "2014-01-26T04:15:20Z",
+  "version": 1,
+  "changeset": 20204367,
+  "user": "Legalize",
+  "uid": 559081,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "Столовая"
+  }
+},
+{
+  "type": "node",
+  "id": 2637742022,
+  "lat": 49.8566757,
+  "lon": 73.1896619,
+  "timestamp": "2014-01-26T04:23:40Z",
+  "version": 1,
+  "changeset": 20204367,
+  "user": "Legalize",
+  "uid": 559081,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Теремок"
+  }
+},
+{
+  "type": "node",
+  "id": 2962705395,
+  "lat": 49.8357873,
+  "lon": 73.1834384,
+  "timestamp": "2014-07-15T13:43:53Z",
+  "version": 2,
+  "changeset": 24161184,
+  "user": "AfterMap",
+  "uid": 2185533,
+  "tags": {
+    "name": "ТД Айгерим",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 3236457657,
+  "lat": 49.7971418,
+  "lon": 73.1134609,
+  "timestamp": "2014-12-15T16:46:45Z",
+  "version": 1,
+  "changeset": 27486312,
+  "user": "AfterMap",
+  "uid": 2185533,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Султан"
+  }
+},
+{
+  "type": "node",
+  "id": 3236457821,
+  "lat": 49.8054135,
+  "lon": 73.0999077,
+  "timestamp": "2018-07-03T12:29:48Z",
+  "version": 2,
+  "changeset": 60377889,
+  "user": "Traktorbek",
+  "uid": 7370308,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Мой Тбилиси",
+    "opening_hours": "Mo-Su 12:00-02:00",
+    "phone": "+77212477758"
+  }
+},
+{
+  "type": "node",
+  "id": 3246286768,
+  "lat": 49.7850280,
+  "lon": 73.1402254,
+  "timestamp": "2025-11-01T06:57:34Z",
+  "version": 2,
+  "changeset": 174047850,
+  "user": "Глеб",
+  "uid": 346125,
+  "tags": {
+    "name": "Рублёвка",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 3247838729,
+  "lat": 49.7947157,
+  "lon": 73.1323081,
+  "timestamp": "2014-12-22T14:57:33Z",
+  "version": 1,
+  "changeset": 27631764,
+  "user": "AfterMap",
+  "uid": 2185533,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "World Class"
+  }
+},
+{
+  "type": "node",
+  "id": 3247838730,
+  "lat": 49.7979845,
+  "lon": 73.1213862,
+  "timestamp": "2014-12-22T14:57:33Z",
+  "version": 1,
+  "changeset": 27631764,
+  "user": "AfterMap",
+  "uid": 2185533,
+  "tags": {
+    "amenity": "cafe",
+    "name": "INFINITY"
+  }
+},
+{
+  "type": "node",
+  "id": 3260479048,
+  "lat": 49.7797390,
+  "lon": 73.1383180,
+  "timestamp": "2017-11-26T15:44:56Z",
+  "version": 2,
+  "changeset": 54098191,
+  "user": "AquariusNox",
+  "uid": 3026005,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Ресторан \"Алтын Сарай\""
+  }
+},
+{
+  "type": "node",
+  "id": 3339628655,
+  "lat": 49.8118613,
+  "lon": 73.0802255,
+  "timestamp": "2015-02-09T12:26:42Z",
+  "version": 1,
+  "changeset": 28726088,
+  "user": "AfterMap",
+  "uid": 2185533,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Весна"
+  }
+},
+{
+  "type": "node",
+  "id": 3339628689,
+  "lat": 49.7940595,
+  "lon": 73.0664003,
+  "timestamp": "2015-02-09T12:26:43Z",
+  "version": 1,
+  "changeset": 28726088,
+  "user": "AfterMap",
+  "uid": 2185533,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Fitness First"
+  }
+},
+{
+  "type": "node",
+  "id": 3727907767,
+  "lat": 49.7881030,
+  "lon": 73.1233660,
+  "timestamp": "2016-06-03T19:37:33Z",
+  "version": 2,
+  "changeset": 39786451,
+  "user": "Natalyakia",
+  "uid": 4059458,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Кафе Жаровня"
+  }
+},
+{
+  "type": "node",
+  "id": 3763544348,
+  "lat": 49.7734839,
+  "lon": 73.1238185,
+  "timestamp": "2024-11-13T19:55:06Z",
+  "version": 2,
+  "changeset": 159105457,
+  "user": "Karagozek",
+  "uid": 19913150,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Empire City"
+  }
+},
+{
+  "type": "node",
+  "id": 3937787706,
+  "lat": 49.9167090,
+  "lon": 73.0763250,
+  "timestamp": "2016-01-10T15:15:04Z",
+  "version": 1,
+  "changeset": 36484749,
+  "user": "Lyubchenko Denis",
+  "uid": 705874,
+  "tags": {
+    "amenity": "cafe",
+    "name": "АЛМАЗ"
+  }
+},
+{
+  "type": "node",
+  "id": 4128398899,
+  "lat": 49.7709634,
+  "lon": 73.1434295,
+  "timestamp": "2016-04-17T17:35:54Z",
+  "version": 1,
+  "changeset": 38648119,
+  "user": "E_Arapov",
+  "uid": 3811453,
+  "tags": {
+    "addr:housenumber": "18/3",
+    "addr:street": "улица Муканова",
+    "amenity": "restaurant",
+    "name": "Ресторан \"Яссар\"",
+    "opening_hours": "Mo-Su 12:00-01:00"
+  }
+},
+{
+  "type": "node",
+  "id": 4166739189,
+  "lat": 49.8093561,
+  "lon": 73.1045002,
+  "timestamp": "2019-09-23T17:49:58Z",
+  "version": 2,
+  "changeset": 74821259,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "chinese",
+    "internet_access": "wlan",
+    "name": "Дракон",
+    "opening_hours": "Mo-Su 11:00-01:00",
+    "phone": "87011015888"
+  }
+},
+{
+  "type": "node",
+  "id": 4209148099,
+  "lat": 49.8159915,
+  "lon": 73.1018395,
+  "timestamp": "2025-08-26T14:42:37Z",
+  "version": 4,
+  "changeset": 171034315,
+  "user": "Corsa5",
+  "uid": 7731115,
+  "tags": {
+    "leisure": "water_park",
+    "name": "Дельфин",
+    "opening_hours": "Mo-Su 10:00-23:00",
+    "phone": "+7 (7212) 42-14-81",
+    "website": "https://www.instagram.com/aqua_krg/"
+  }
+},
+{
+  "type": "node",
+  "id": 4223445611,
+  "lat": 49.8503153,
+  "lon": 73.1791366,
+  "timestamp": "2016-06-04T05:10:56Z",
+  "version": 2,
+  "changeset": 39791437,
+  "user": "Legalize",
+  "uid": 559081,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Million"
+  }
+},
+{
+  "type": "node",
+  "id": 4242773147,
+  "lat": 49.8170014,
+  "lon": 73.0977865,
+  "timestamp": "2020-01-12T16:15:55Z",
+  "version": 2,
+  "changeset": 79480215,
+  "user": "megados",
+  "uid": 287492,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Братья Мушкины"
+  }
+},
+{
+  "type": "node",
+  "id": 4272676190,
+  "lat": 49.8322093,
+  "lon": 73.1070425,
+  "timestamp": "2025-08-26T14:42:37Z",
+  "version": 2,
+  "changeset": 171034315,
+  "user": "Corsa5",
+  "uid": 7731115,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Зелёный забор"
+  }
+},
+{
+  "type": "node",
+  "id": 4301534589,
+  "lat": 49.8012616,
+  "lon": 73.0841520,
+  "timestamp": "2026-09-26T10:24:16Z",
+  "version": 2,
+  "changeset": 189580857,
+  "user": "Anatoli66",
+  "uid": 24595288,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Ложка"
+  }
+},
+{
+  "type": "node",
+  "id": 4308958512,
+  "lat": 49.8181961,
+  "lon": 73.1567383,
+  "timestamp": "2016-07-18T13:08:19Z",
+  "version": 1,
+  "changeset": 40818604,
+  "user": "аalex85bai",
+  "uid": 4279367,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Беркут"
+  }
+},
+{
+  "type": "node",
+  "id": 4308958513,
+  "lat": 49.8182163,
+  "lon": 73.1566660,
+  "timestamp": "2016-07-18T13:08:20Z",
+  "version": 1,
+  "changeset": 40818604,
+  "user": "аalex85bai",
+  "uid": 4279367,
+  "tags": {
+    "leisure": "sauna",
+    "name": "Беркут"
+  }
+},
+{
+  "type": "node",
+  "id": 4315999190,
+  "lat": 49.7754814,
+  "lon": 73.1310159,
+  "timestamp": "2023-06-22T05:15:37Z",
+  "version": 5,
+  "changeset": 137629557,
+  "user": "Mir76",
+  "uid": 204582,
+  "tags": {
+    "amenity": "cafe",
+    "name": "кафе Тамерлан"
+  }
+},
+{
+  "type": "node",
+  "id": 4315999390,
+  "lat": 49.7706444,
+  "lon": 73.1431204,
+  "timestamp": "2017-11-03T06:29:17Z",
+  "version": 3,
+  "changeset": 53469583,
+  "user": "AquariusNox",
+  "uid": 3026005,
+  "tags": {
+    "addr:housenumber": "18/3",
+    "addr:street": "проспект Строителей",
+    "amenity": "restaurant",
+    "name": "Ресторан"
+  }
+},
+{
+  "type": "node",
+  "id": 4315999392,
+  "lat": 49.7734431,
+  "lon": 73.1317647,
+  "timestamp": "2023-08-21T02:42:16Z",
+  "version": 15,
+  "changeset": 140158896,
+  "user": "NorthCrab",
+  "uid": 15215305,
+  "tags": {
+    "amenity": "cafe",
+    "name": "кафе Кызыгурт",
+    "name:ru": "кафе Кызыгурт"
+  }
+},
+{
+  "type": "node",
+  "id": 4451255790,
+  "lat": 49.7927907,
+  "lon": 73.0928534,
+  "timestamp": "2023-08-21T02:42:16Z",
+  "version": 8,
+  "changeset": 140158896,
+  "user": "NorthCrab",
+  "uid": 15215305,
+  "tags": {
+    "amenity": "cafe",
+    "internet_access": "wlan",
+    "name": "Рациональ",
+    "name:en": "Rational",
+    "name:ru": "Рациональ",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "node",
+  "id": 4467981392,
+  "lat": 49.7710299,
+  "lon": 73.1282241,
+  "timestamp": "2016-12-18T23:35:47Z",
+  "version": 2,
+  "changeset": 44503279,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Кафе \"Жерұйық\""
+  }
+},
+{
+  "type": "node",
+  "id": 4511566287,
+  "lat": 49.8120758,
+  "lon": 73.1880904,
+  "timestamp": "2019-10-11T08:52:02Z",
+  "version": 3,
+  "changeset": 75551669,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Конный клуб \"Карат\""
+  }
+},
+{
+  "type": "node",
+  "id": 4826846349,
+  "lat": 49.8121048,
+  "lon": 73.0846969,
+  "timestamp": "2025-07-27T07:35:49Z",
+  "version": 3,
+  "changeset": 169542289,
+  "user": "apm-wa",
+  "uid": 1960718,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "internet_access": "no",
+    "name": "Blanco Coffee",
+    "name:en": "Blanco Coffee"
+  }
+},
+{
+  "type": "node",
+  "id": 4887639235,
+  "lat": 49.8097535,
+  "lon": 73.0838933,
+  "timestamp": "2023-08-21T06:05:20Z",
+  "version": 8,
+  "changeset": 140162780,
+  "user": "NorthCrab",
+  "uid": 15215305,
+  "tags": {
+    "addr:postcode": "100012",
+    "amenity": "theatre",
+    "name": "Управление культуры Карагандинской области",
+    "name:ru": "Управление культуры Карагандинской области",
+    "phone": "8 721 241 1468"
+  }
+},
+{
+  "type": "node",
+  "id": 5254407321,
+  "lat": 49.8130789,
+  "lon": 73.1058957,
+  "timestamp": "2017-12-10T14:21:36Z",
+  "version": 2,
+  "changeset": 54511987,
+  "user": "toyotagps",
+  "uid": 528240,
+  "tags": {
+    "addr:city": "Караганда",
+    "addr:housenumber": "7",
+    "addr:postcode": "100017",
+    "addr:street": "Алиханова улица",
+    "amenity": "cafe",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Hookah House, лаунж-бар",
+    "opening_hours": "Mo-Su 15:00-01:00"
+  }
+},
+{
+  "type": "node",
+  "id": 5255235189,
+  "lat": 49.8086521,
+  "lon": 73.1040869,
+  "timestamp": "2025-08-26T14:32:27Z",
+  "version": 3,
+  "changeset": 171033715,
+  "user": "Corsa5",
+  "uid": 7731115,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Bierhaus"
+  }
+},
+{
+  "type": "node",
+  "id": 5417667222,
+  "lat": 49.7782186,
+  "lon": 73.1411364,
+  "timestamp": "2023-08-21T06:05:20Z",
+  "version": 8,
+  "changeset": 140162780,
+  "user": "NorthCrab",
+  "uid": 15215305,
+  "tags": {
+    "leisure": "sauna",
+    "name": "Сауна",
+    "name:ru": "Сауна"
+  }
+},
+{
+  "type": "node",
+  "id": 5417684423,
+  "lat": 49.7762257,
+  "lon": 73.1371481,
+  "timestamp": "2023-02-25T18:26:12Z",
+  "version": 3,
+  "changeset": 133017432,
+  "user": "Mir76",
+  "uid": 204582,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "МакДак",
+    "name:en": "MacDac"
+  }
+},
+{
+  "type": "node",
+  "id": 5486470023,
+  "lat": 49.8108035,
+  "lon": 73.0818753,
+  "timestamp": "2018-03-18T13:50:12Z",
+  "version": 1,
+  "changeset": 57291373,
+  "user": "Grizli",
+  "uid": 232480,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Ресторан"
+  }
+},
+{
+  "type": "node",
+  "id": 5488041323,
+  "lat": 49.7778378,
+  "lon": 73.1416594,
+  "timestamp": "2023-08-21T06:05:20Z",
+  "version": 8,
+  "changeset": 140162780,
+  "user": "NorthCrab",
+  "uid": 15215305,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Халиф",
+    "name:ru": "Халиф"
+  }
+},
+{
+  "type": "node",
+  "id": 5488041422,
+  "lat": 49.7836408,
+  "lon": 73.1393493,
+  "timestamp": "2023-08-21T06:05:20Z",
+  "version": 8,
+  "changeset": 140162780,
+  "user": "NorthCrab",
+  "uid": 15215305,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Олимпия",
+    "name:ru": "Олимпия"
+  }
+},
+{
+  "type": "node",
+  "id": 5490562073,
+  "lat": 49.8111288,
+  "lon": 73.1068629,
+  "timestamp": "2026-07-31T04:28:54Z",
+  "version": 2,
+  "changeset": 186684403,
+  "user": "Ruslan Fatih",
+  "uid": 12875574,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Кишлак"
+  }
+},
+{
+  "type": "node",
+  "id": 5733414321,
+  "lat": 49.8055953,
+  "lon": 73.0839784,
+  "timestamp": "2023-08-21T06:05:20Z",
+  "version": 9,
+  "changeset": 140162780,
+  "user": "NorthCrab",
+  "uid": 15215305,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "Мята Fusion",
+    "name:en": "Mint Fusion",
+    "name:ru": "Мята Fusion",
+    "phone": "+77788335511",
+    "website": "http://www.mintfusion.kz"
+  }
+},
+{
+  "type": "node",
+  "id": 5734120321,
+  "lat": 49.8055216,
+  "lon": 73.0933835,
+  "timestamp": "2023-08-21T06:05:20Z",
+  "version": 8,
+  "changeset": 140162780,
+  "user": "NorthCrab",
+  "uid": 15215305,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "burger;regional;pizza",
+    "name": "Чум",
+    "name:ru": "Чум",
+    "phone": "+77212319740"
+  }
+},
+{
+  "type": "node",
+  "id": 5736066830,
+  "lat": 49.8048483,
+  "lon": 73.0838723,
+  "timestamp": "2018-07-03T09:32:23Z",
+  "version": 1,
+  "changeset": 60372024,
+  "user": "Traktorbek",
+  "uid": 7370308,
+  "tags": {
+    "addr:housenumber": "49/6",
+    "addr:street": "проспект Бухар-жырау",
+    "amenity": "restaurant",
+    "cuisine": "burger;pasta;salad",
+    "name": "Manufacture, ресто-бар",
+    "outdoor_seating": "yes",
+    "phone": "+77780092015"
+  }
+},
+{
+  "type": "node",
+  "id": 5761097607,
+  "lat": 49.7786793,
+  "lon": 73.1271661,
+  "timestamp": "2018-07-15T05:39:19Z",
+  "version": 1,
+  "changeset": 60725080,
+  "user": "aRGUM",
+  "uid": 6359219,
+  "tags": {
+    "leisure": "water_park",
+    "name": "Акваленд"
+  }
+},
+{
+  "type": "node",
+  "id": 5901450343,
+  "lat": 49.7777481,
+  "lon": 72.9643947,
+  "timestamp": "2018-09-12T09:16:10Z",
+  "version": 1,
+  "changeset": 62513611,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Мерей"
+  }
+},
+{
+  "type": "node",
+  "id": 5903936080,
+  "lat": 49.8025101,
+  "lon": 73.0868858,
+  "timestamp": "2018-09-13T12:58:15Z",
+  "version": 1,
+  "changeset": 62551063,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "name": "Арбат",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5903936203,
+  "lat": 49.7822512,
+  "lon": 73.0628398,
+  "timestamp": "2018-09-13T12:58:15Z",
+  "version": 1,
+  "changeset": 62551063,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Столоввая"
+  }
+},
+{
+  "type": "node",
+  "id": 5903936627,
+  "lat": 49.7883281,
+  "lon": 73.0804378,
+  "timestamp": "2018-09-13T12:58:18Z",
+  "version": 1,
+  "changeset": 62551063,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "ОСДЮШОР по видам борьбы \"Даулет\""
+  }
+},
+{
+  "type": "node",
+  "id": 6015476487,
+  "lat": 49.7908510,
+  "lon": 73.0863112,
+  "timestamp": "2023-08-21T06:05:20Z",
+  "version": 7,
+  "changeset": 140162780,
+  "user": "NorthCrab",
+  "uid": 15215305,
+  "tags": {
+    "leisure": "sauna",
+    "name": "Kedr monsha",
+    "name:en": "Kedr sauna",
+    "name:ru": "Баня Кедр",
+    "opening_hours": "Th-Mo 10:00-22:00; Tu-We 14:00-22:00",
+    "phone": "+77017792002"
+  }
+},
+{
+  "type": "node",
+  "id": 6371770486,
+  "lat": 49.7880032,
+  "lon": 73.1038766,
+  "timestamp": "2023-08-21T06:05:20Z",
+  "version": 8,
+  "changeset": 140162780,
+  "user": "NorthCrab",
+  "uid": 15215305,
+  "tags": {
+    "addr:housenumber": "1Б/1",
+    "addr:street": "улица Космонавтов",
+    "amenity": "cafe",
+    "cuisine": "oriental;local",
+    "name": "Чайхана",
+    "name:en": "Chaihana",
+    "name:ru": "Чайхана"
+  }
+},
+{
+  "type": "node",
+  "id": 6494912165,
+  "lat": 49.7885020,
+  "lon": 73.1067210,
+  "timestamp": "2020-04-02T14:10:22Z",
+  "version": 3,
+  "changeset": 82985037,
+  "user": "Asumarin",
+  "uid": 9644791,
+  "tags": {
+    "amenity": "cafe",
+    "contact:email": "hotline@coffee-like.com",
+    "contact:phone": "+7 341 2908292;+7 800 3334130",
+    "contact:website": "https://coffee-like.com/",
+    "name": "Coffee Like",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "operator": "\"Tulpar Kazakhstan\""
+  }
+},
+{
+  "type": "node",
+  "id": 6494912166,
+  "lat": 49.8509270,
+  "lon": 73.1894700,
+  "timestamp": "2020-04-02T14:10:22Z",
+  "version": 3,
+  "changeset": 82985037,
+  "user": "Asumarin",
+  "uid": 9644791,
+  "tags": {
+    "amenity": "cafe",
+    "contact:email": "hotline@coffee-like.com",
+    "contact:phone": "+7 341 2908292;+7 800 3334130",
+    "contact:website": "https://coffee-like.com/",
+    "name": "Coffee Like",
+    "opening_hours": "Mo-Su 08:00-20:00"
+  }
+},
+{
+  "type": "node",
+  "id": 6627165178,
+  "lat": 49.7761502,
+  "lon": 73.1340234,
+  "timestamp": "2019-07-18T08:28:25Z",
+  "version": 1,
+  "changeset": 72378418,
+  "user": "aRGUM",
+  "uid": 6359219,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "pizza",
+    "name": "Chicago",
+    "outdoor_seating": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 6627165179,
+  "lat": 49.7761109,
+  "lon": 73.1339498,
+  "timestamp": "2019-07-18T08:28:25Z",
+  "version": 1,
+  "changeset": 72378418,
+  "user": "aRGUM",
+  "uid": 6359219,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "sushi",
+    "name": "Sushiwok"
+  }
+},
+{
+  "type": "node",
+  "id": 6669822287,
+  "lat": 49.7996154,
+  "lon": 73.0874843,
+  "timestamp": "2023-08-21T06:05:20Z",
+  "version": 7,
+  "changeset": 140162780,
+  "user": "NorthCrab",
+  "uid": 15215305,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Tri Samuraya",
+    "name:ru": "Три Самурая"
+  }
+},
+{
+  "type": "node",
+  "id": 6816797286,
+  "lat": 49.8116280,
+  "lon": 73.0827507,
+  "timestamp": "2019-09-23T07:13:32Z",
+  "version": 1,
+  "changeset": 74791144,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Пивоварофф"
+  }
+},
+{
+  "type": "node",
+  "id": 6817076685,
+  "lat": 49.7882819,
+  "lon": 73.1359017,
+  "timestamp": "2020-06-30T14:05:09Z",
+  "version": 4,
+  "changeset": 87352756,
+  "user": "Asumarin",
+  "uid": 9644791,
+  "tags": {
+    "alt_name": "Kentucky Fried Chicken",
+    "amenity": "fast_food",
+    "brand": "KFC",
+    "brand:wikidata": "Q524757",
+    "brand:wikipedia": "en:KFC",
+    "contact:facebook": "https://www.facebook.com/kfckz",
+    "contact:instagram": "https://www.instagram.com/kfc_kz",
+    "contact:phone": "+7 727 334 1156;7797",
+    "contact:vk": "https://vk.com/kfckz",
+    "contact:website": "https://www.kfc-kazakhstan.kz/",
+    "cuisine": "chicken",
+    "name": "KFC",
+    "opening_hours": "Mo-Su 10:00-24:00",
+    "operator": "The Caspian International Restaurants Company",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6817942067,
+  "lat": 49.7790690,
+  "lon": 73.1360116,
+  "timestamp": "2024-03-15T12:10:24Z",
+  "version": 2,
+  "changeset": 148685129,
+  "user": "lauraarkenova1991",
+  "uid": 21207882,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Енбек"
+  }
+},
+{
+  "type": "node",
+  "id": 6819366464,
+  "lat": 49.8027178,
+  "lon": 73.0893159,
+  "timestamp": "2019-09-24T08:44:43Z",
+  "version": 1,
+  "changeset": 74843211,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Старая мельница"
+  }
+},
+{
+  "type": "node",
+  "id": 6820738542,
+  "lat": 49.8069105,
+  "lon": 73.1528842,
+  "timestamp": "2019-09-24T16:33:28Z",
+  "version": 1,
+  "changeset": 74867415,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "name": "GLOBAL CITY",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 6830935439,
+  "lat": 49.8220960,
+  "lon": 73.0735820,
+  "timestamp": "2019-09-27T14:46:58Z",
+  "version": 1,
+  "changeset": 75013082,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "amenity": "cafe",
+    "name": "кафе Нури"
+  }
+},
+{
+  "type": "node",
+  "id": 6856941259,
+  "lat": 49.8953048,
+  "lon": 73.2101306,
+  "timestamp": "2019-10-07T08:53:44Z",
+  "version": 1,
+  "changeset": 75364403,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "name": "Восток",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 6856941261,
+  "lat": 49.9021120,
+  "lon": 73.2010446,
+  "timestamp": "2019-10-07T08:53:44Z",
+  "version": 1,
+  "changeset": 75364403,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "regional",
+    "description": "Кулинария,торты на заказ, пирожные,булочки, столовая",
+    "internet_access": "no",
+    "name": "ЛАКОМКА",
+    "opening_hours": "Mo-Sa 09:00-19:00",
+    "phone": "+77212791799"
+  }
+},
+{
+  "type": "node",
+  "id": 6859321593,
+  "lat": 49.8996439,
+  "lon": 73.0827035,
+  "timestamp": "2019-10-08T04:13:26Z",
+  "version": 1,
+  "changeset": 75399096,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "Молодёжный ДК"
+  }
+},
+{
+  "type": "node",
+  "id": 6859365970,
+  "lat": 49.9019738,
+  "lon": 73.0753577,
+  "timestamp": "2019-10-08T05:45:50Z",
+  "version": 1,
+  "changeset": 75400074,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "ДЮСШ"
+  }
+},
+{
+  "type": "node",
+  "id": 6869314186,
+  "lat": 49.8509394,
+  "lon": 73.1883377,
+  "timestamp": "2023-01-20T15:36:32Z",
+  "version": 2,
+  "changeset": 131513182,
+  "user": "rbondare",
+  "uid": 17890392,
+  "tags": {
+    "name": "ТЦ \"Ануар\"",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 6869526756,
+  "lat": 49.8757486,
+  "lon": 73.1991577,
+  "timestamp": "2019-10-11T09:55:59Z",
+  "version": 1,
+  "changeset": 75554458,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Физкультурно-оздоровительный комплекс им. Геннадия Головкина"
+  }
+},
+{
+  "type": "node",
+  "id": 6869537739,
+  "lat": 49.8612820,
+  "lon": 73.1946918,
+  "timestamp": "2019-10-11T09:55:59Z",
+  "version": 1,
+  "changeset": 75554458,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "amenity": "cafe",
+    "name": "кафе \"Наурыз\""
+  }
+},
+{
+  "type": "node",
+  "id": 6869537746,
+  "lat": 49.8625027,
+  "lon": 73.1931201,
+  "timestamp": "2019-10-11T09:55:59Z",
+  "version": 1,
+  "changeset": 75554458,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "leisure": "sauna",
+    "name": "Баня"
+  }
+},
+{
+  "type": "node",
+  "id": 6869537776,
+  "lat": 49.8663340,
+  "lon": 73.1941822,
+  "timestamp": "2019-10-11T09:55:59Z",
+  "version": 1,
+  "changeset": 75554458,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Стимул"
+  }
+},
+{
+  "type": "node",
+  "id": 6869623555,
+  "lat": 49.8425353,
+  "lon": 73.1875759,
+  "timestamp": "2019-10-11T10:27:40Z",
+  "version": 1,
+  "changeset": 75556268,
+  "user": "dansit",
+  "uid": 1459583,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "Зәм Зәм"
+  }
+},
+{
+  "type": "node",
+  "id": 7861180885,
+  "lat": 49.7738538,
+  "lon": 73.1260305,
+  "timestamp": "2023-08-21T06:05:20Z",
+  "version": 7,
+  "changeset": 140162780,
+  "user": "NorthCrab",
+  "uid": 15215305,
+  "tags": {
+    "addr:postcode": "100026",
+    "amenity": "restaurant",
+    "email": "ak.saray@mail.ru",
+    "name": "Ақ Сарай",
+    "name:en": "Ak Sarai",
+    "name:ru": "Ак Сарай",
+    "opening_hours": "Mo-Su 10:00-19:00",
+    "phone": "+77019415050"
+  }
+},
+{
+  "type": "node",
+  "id": 7917967631,
+  "lat": 49.7738676,
+  "lon": 73.1475787,
+  "timestamp": "2025-11-01T06:57:34Z",
+  "version": 2,
+  "changeset": 174047850,
+  "user": "Глеб",
+  "uid": 346125,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Дуэт"
+  }
+},
+{
+  "type": "node",
+  "id": 9019253944,
+  "lat": 49.8153435,
+  "lon": 73.0921220,
+  "timestamp": "2021-08-19T07:40:44Z",
+  "version": 1,
+  "changeset": 109914690,
+  "user": "НИЗАР",
+  "uid": 13336048,
+  "tags": {
+    "addr:housenumber": "24",
+    "addr:street": "Проспект Нурсултана Назарбаева",
+    "amenity": "restaurant",
+    "name": "Line Brew",
+    "phone": "+77212563180",
+    "website": "line-brew.kz"
+  }
+},
+{
+  "type": "node",
+  "id": 10064384667,
+  "lat": 49.8011287,
+  "lon": 73.0892784,
+  "timestamp": "2022-11-02T13:59:59Z",
+  "version": 2,
+  "changeset": 128394508,
+  "user": "Evgeniya_rocketdata",
+  "uid": 17513069,
+  "tags": {
+    "amenity": "restaurant",
+    "contact:email": "delpapa.alm.bhzh@abr.kz",
+    "contact:phone": "+7 727 313 2410",
+    "contact:website": "https://abr.kz",
+    "name": "Del Papa",
+    "name:en": "Del Papa",
+    "opening_hours": "Fr-Sa 09:00-00:00; Mo-Th,Su 09:00-23:00",
+    "operator": "\"Del Papa\""
+  }
+},
+{
+  "type": "node",
+  "id": 10081817417,
+  "lat": 49.8035464,
+  "lon": 73.1474135,
+  "timestamp": "2023-08-21T06:05:20Z",
+  "version": 5,
+  "changeset": 140162780,
+  "user": "NorthCrab",
+  "uid": 15215305,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "XALVA",
+    "name:ru": "ХАЛВА"
+  }
+},
+{
+  "type": "node",
+  "id": 10108011167,
+  "lat": 49.8045646,
+  "lon": 73.0872997,
+  "timestamp": "2025-08-14T15:55:48Z",
+  "version": 3,
+  "changeset": 170444193,
+  "user": "huronOSM",
+  "uid": 21167494,
+  "tags": {
+    "addr:city": "Караганда",
+    "addr:housenumber": "50/1",
+    "addr:street": "проспект Бухар-жырау",
+    "amenity": "restaurant",
+    "contact:email": "Lanzhoukafe@gmail.com",
+    "contact:instagram": "https://www.instagram.com/lanzhou_krg/",
+    "contact:phone": "+7 700 140 0010",
+    "contact:website": "https://lapsha.kz/",
+    "cuisine": "chinese",
+    "name": "Lanzhou",
+    "opening_hours": "Mo-Su 11:00-00:00",
+    "operator": "ТОО \"Караганда Ланджоу\""
+  }
+},
+{
+  "type": "node",
+  "id": 10572477865,
+  "lat": 49.7882088,
+  "lon": 73.1070893,
+  "timestamp": "2026-05-13T15:26:22Z",
+  "version": 2,
+  "changeset": 182607565,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
+  "tags": {
+    "addr:city": "Караганда",
+    "addr:housenumber": "1В",
+    "addr:postcode": "100022",
+    "addr:street": "улица Космонавтов",
+    "name": "Торговый Город \"Таир\"",
+    "operator": "ИП «Амир»",
+    "shop": "mall",
+    "website": "https://tair.shop/"
+  }
+},
+{
+  "type": "node",
+  "id": 10575784611,
+  "lat": 49.7851486,
+  "lon": 73.1041677,
+  "timestamp": "2023-01-23T04:46:08Z",
+  "version": 1,
+  "changeset": 131590167,
+  "user": "Ks_Ko",
+  "uid": 18302970,
+  "tags": {
+    "name": "Алтын Арба",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 10575864221,
+  "lat": 49.8595535,
+  "lon": 73.1908831,
+  "timestamp": "2023-08-21T06:05:20Z",
+  "version": 5,
+  "changeset": 140162780,
+  "user": "NorthCrab",
+  "uid": 15215305,
+  "tags": {
+    "addr:city": "Караганда",
+    "addr:housenumber": "41/1",
+    "addr:street": "улица Карла Маркса",
+    "name": "BALA park",
+    "name:ru": "Бала парк",
+    "tourism": "theme_park",
+    "website": "https://www.instagram.com/bala_park_krg/"
+  }
+},
+{
+  "type": "node",
+  "id": 10575893477,
+  "lat": 49.8413673,
+  "lon": 73.1869788,
+  "timestamp": "2023-01-23T06:08:50Z",
+  "version": 1,
+  "changeset": 131592011,
+  "user": "Ks_Ko",
+  "uid": 18302970,
+  "tags": {
+    "addr:housenumber": "24/1",
+    "addr:street": "улица Мамраева",
+    "name": "Каскад",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 10575945413,
+  "lat": 49.7966087,
+  "lon": 73.1592700,
+  "timestamp": "2025-05-17T08:58:02Z",
+  "version": 3,
+  "changeset": 166382104,
+  "user": "Karagozek",
+  "uid": 19913150,
+  "tags": {
+    "addr:city": "Караганда",
+    "addr:housenumber": "ст10/9",
+    "addr:street": "Таттимбета улица",
+    "amenity": "cafe",
+    "cuisine": "oriental;european",
+    "name": "Тапчан",
+    "website": "https://www.instagram.com/p/B9HzL6EHR6r/"
+  }
+},
+{
+  "type": "node",
+  "id": 10672319304,
+  "lat": 49.7821107,
+  "lon": 73.1330946,
+  "timestamp": "2023-02-17T07:20:14Z",
+  "version": 1,
+  "changeset": 132661259,
+  "user": "Mir76",
+  "uid": 204582,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Теннис"
+  }
+},
+{
+  "type": "node",
+  "id": 10688423983,
+  "lat": 49.7712842,
+  "lon": 73.1273078,
+  "timestamp": "2023-02-23T14:33:25Z",
+  "version": 1,
+  "changeset": 132929361,
+  "user": "Mir76",
+  "uid": 204582,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "Бургер"
+  }
+},
+{
+  "type": "node",
+  "id": 10765349232,
+  "lat": 49.7993447,
+  "lon": 73.0906381,
+  "timestamp": "2023-03-27T06:37:29Z",
+  "version": 1,
+  "changeset": 134161195,
+  "user": "Mir76",
+  "uid": 204582,
+  "tags": {
+    "amenity": "fast_food",
+    "fast_food": "cafeteria",
+    "name": "Городская столовая на 45-ом"
+  }
+},
+{
+  "type": "node",
+  "id": 10824200762,
+  "lat": 49.8155613,
+  "lon": 73.1046876,
+  "timestamp": "2023-04-19T12:03:02Z",
+  "version": 1,
+  "changeset": 135099706,
+  "user": "Evgeniya_rocketdata",
+  "uid": 17513069,
+  "tags": {
+    "contact:email": "krg@warpoint.ru",
+    "contact:instagram": "https://www.instagram.com/warpoint_krg/",
+    "contact:phone": "+7 707 852 0752;+7 778 653 4352",
+    "contact:website": "https://krg.warpoint.com/",
+    "contact:youtube": "https://www.youtube.com/channel/UCMamuf6L2hvP8dcG62zYaLg",
+    "leisure": "amusement_arcade",
+    "name": "Warpoint",
+    "opening_hours": "Mo-Su 11:00-23:00",
+    "operator": "\"УК \"ВАРПОИНТ\""
+  }
+},
+{
+  "type": "node",
+  "id": 11051178209,
+  "lat": 49.8173530,
+  "lon": 73.0987703,
+  "timestamp": "2023-07-17T14:23:26Z",
+  "version": 1,
+  "changeset": 138624978,
+  "user": "temu4in",
+  "uid": 319822,
+  "tags": {
+    "addr:housenumber": "32",
+    "addr:street": "Гоголя",
+    "amenity": "bar",
+    "name": "Лондонъ",
+    "phone": "+77005001010",
+    "website": "https://docs.google.com/document/d/1MOqZyFxfup7mgpY1y_N3kDaxLjV9JfuVH9hFgY6kJsY/mobilebasic"
+  }
+},
+{
+  "type": "node",
+  "id": 11054461211,
+  "lat": 49.7869561,
+  "lon": 73.0787373,
+  "timestamp": "2023-07-19T09:30:53Z",
+  "version": 1,
+  "changeset": 138706672,
+  "user": "temu4in",
+  "uid": 319822,
+  "tags": {
+    "addr:housenumber": "59/4",
+    "addr:street": "Ермекова",
+    "amenity": "cafe",
+    "description": "Столовая, доставка горячих блюд",
+    "name": "Асай столовая",
+    "phone": "+77023909222"
+  }
+},
+{
+  "type": "node",
+  "id": 11443113043,
+  "lat": 49.8053595,
+  "lon": 73.1485013,
+  "timestamp": "2023-12-22T10:10:47Z",
+  "version": 1,
+  "changeset": 145400587,
+  "user": "Evgeniya_rocketdata",
+  "uid": 17513069,
+  "tags": {
+    "amenity": "fast_food",
+    "contact:email": "cheburekme_krg@mail.ru",
+    "contact:phone": "+7 700 392 9400",
+    "contact:vk": "https://vk.com/cheburekme.russia",
+    "contact:website": "https://cheburek.me",
+    "name": "ЧебурекМи",
+    "opening_hours": "Mo-Su 10:00-20:00"
+  }
+},
+{
+  "type": "node",
+  "id": 12487597603,
+  "lat": 49.7996047,
+  "lon": 73.1677752,
+  "timestamp": "2025-01-10T03:35:53Z",
+  "version": 1,
+  "changeset": 161190530,
+  "user": "Rondfor(dina)",
+  "uid": 22366835,
+  "tags": {
+    "addr:city": "Караганда",
+    "addr:housenumber": "52",
+    "addr:place": "микрорайон Орбита",
+    "addr:postcode": "100000",
+    "amenity": "bar",
+    "brewery": "various;efes",
+    "min_age": "52",
+    "name": "Эрос",
+    "opening_hours": "22:00-08:00"
+  }
+},
+{
+  "type": "node",
+  "id": 12656752648,
+  "lat": 49.7973839,
+  "lon": 73.0910256,
+  "timestamp": "2025-03-12T14:53:11Z",
+  "version": 1,
+  "changeset": 163531459,
+  "user": "asylzhann",
+  "uid": 18402684,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "name": "I'm Cafe",
+    "outdoor_seating": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12748876801,
+  "lat": 49.7806034,
+  "lon": 73.1309186,
+  "timestamp": "2025-04-11T21:02:00Z",
+  "version": 1,
+  "changeset": 164833764,
+  "user": "Rau0109",
+  "uid": 22744838,
+  "tags": {
+    "addr:street": "проспект Строителей",
+    "amenity": "bar",
+    "name": "Max time"
+  }
+},
+{
+  "type": "node",
+  "id": 13027946102,
+  "lat": 49.8119923,
+  "lon": 73.0840174,
+  "timestamp": "2026-08-10T10:06:16Z",
+  "version": 2,
+  "changeset": 187221868,
+  "user": "Ruslan Fatih",
+  "uid": 12875574,
+  "tags": {
+    "addr:housenumber": "3",
+    "addr:street": "Проспект Нурсултана Назарбаева",
+    "amenity": "restaurant",
+    "name": "Ricé"
+  }
+},
+{
+  "type": "node",
+  "id": 13074390901,
+  "lat": 49.7978521,
+  "lon": 73.0903980,
+  "timestamp": "2025-08-16T14:26:24Z",
+  "version": 1,
+  "changeset": 170526151,
+  "user": "huronOSM",
+  "uid": 21167494,
+  "tags": {
+    "addr:housenumber": "75",
+    "addr:street": "проспект Бухар-жырау",
+    "amenity": "restaurant",
+    "name": "Точка чебуреков",
+    "name:en": "Tochka cheburekov"
+  }
+},
+{
+  "type": "node",
+  "id": 13095704594,
+  "lat": 49.8013929,
+  "lon": 73.0864884,
+  "timestamp": "2025-08-25T07:11:16Z",
+  "version": 1,
+  "changeset": 170959206,
+  "user": "Павел П С",
+  "uid": 22068460,
+  "tags": {
+    "addr:city": "Караганда",
+    "addr:housenumber": "57",
+    "addr:postcode": "100012",
+    "addr:street": "проспект Бухар-жырау",
+    "amenity": "cafe",
+    "cuisine": "кафе;oriental",
+    "name": "KAFISHKA & DONER SIYOMA BURGER"
+  }
+},
+{
+  "type": "node",
+  "id": 13273470648,
+  "lat": 49.7938845,
+  "lon": 73.1634588,
+  "timestamp": "2025-11-01T06:57:34Z",
+  "version": 1,
+  "changeset": 174047850,
+  "user": "Глеб",
+  "uid": 346125,
+  "tags": {
+    "addr:housenumber": "18а",
+    "addr:street": "Таттимбета улица",
+    "amenity": "restaurant",
+    "name": "Toi Grand"
+  }
+},
+{
+  "type": "node",
+  "id": 14042199974,
+  "lat": 49.8061304,
+  "lon": 73.0659891,
+  "timestamp": "2026-07-23T19:03:25Z",
+  "version": 1,
+  "changeset": 186253127,
+  "user": "huronOSM",
+  "uid": 21167494,
+  "tags": {
+    "addr:city": "Караганда",
+    "addr:housenumber": "5/1",
+    "addr:postcode": "100019",
+    "addr:street": "проспект Сакена Сейфуллина",
+    "amenity": "restaurant",
+    "cuisine": "doner",
+    "name": "Doner Love",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "phone": "+77009905737"
+  }
+},
+{
+  "type": "node",
+  "id": 14073541848,
+  "lat": 49.8017812,
+  "lon": 73.0841446,
+  "timestamp": "2026-08-04T20:07:31Z",
+  "version": 1,
+  "changeset": 186945799,
+  "user": "huronOSM",
+  "uid": 21167494,
+  "tags": {
+    "addr:city": "Караганда",
+    "addr:housenumber": "53a/2",
+    "addr:postcode": "100000",
+    "addr:street": "проспект Бухар-жырау",
+    "amenity": "restaurant",
+    "cuisine": "italian",
+    "name": "Napo Pizza",
+    "opening_hours": "Mo-Su 09:00-22:00",
+    "phone": "+77005080808",
+    "website": "https://napopizza.foodpicasso.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 14081011938,
+  "lat": 49.8074050,
+  "lon": 73.0714647,
+  "timestamp": "2026-08-08T21:03:08Z",
+  "version": 1,
+  "changeset": 187153252,
+  "user": "huronOSM",
+  "uid": 21167494,
+  "tags": {
+    "addr:city": "Караганда",
+    "addr:housenumber": "11а",
+    "addr:postcode": "100019",
+    "addr:street": "Мичурина улица",
+    "amenity": "restaurant",
+    "name": "Чайка",
+    "opening_hours": "24/7",
+    "phone": "+77003809809, +7(7212)415320",
+    "website": "https://www.chaikahotel.kz"
+  }
+},
+{
+  "type": "node",
+  "id": 14085171788,
+  "lat": 49.8122332,
+  "lon": 73.0851413,
+  "timestamp": "2026-08-10T10:06:16Z",
+  "version": 1,
+  "changeset": 187221868,
+  "user": "Ruslan Fatih",
+  "uid": 12875574,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Диетстоловая"
+  }
+},
+{
+  "type": "node",
+  "id": 14086616933,
+  "lat": 49.7984003,
+  "lon": 73.0903935,
+  "timestamp": "2026-08-11T01:13:41Z",
+  "version": 1,
+  "changeset": 187259224,
+  "user": "Ruslan Fatih",
+  "uid": 12875574,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "name": "DD Coffee"
+  }
+},
+{
+  "type": "node",
+  "id": 14086616937,
+  "lat": 49.7988322,
+  "lon": 73.0900052,
+  "timestamp": "2026-08-11T01:13:41Z",
+  "version": 1,
+  "changeset": 187259224,
+  "user": "Ruslan Fatih",
+  "uid": 12875574,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Tagam"
+  }
+},
+{
+  "type": "way",
+  "id": 53279669,
+  "timestamp": "2026-07-31T04:28:54Z",
+  "version": 11,
+  "changeset": 186684403,
+  "user": "Ruslan Fatih",
+  "uid": 12875574,
+  "center": {
+    "lat": 49.8141701,
+    "lon": 73.0937395
+  },
+  "nodes": [
+    674143445,
+    674143446,
+    674154874,
+    674143439,
+    674143440,
+    674154872,
+    674143441,
+    674143442,
+    674154871,
+    9167659948,
+    674143430,
+    674143444,
+    674154873,
+    674143445
+  ],
+  "tags": {
+    "addr:city": "Караганда",
+    "addr:housenumber": "19/1",
+    "addr:street": "Проспект Нурсултана Назарбаева",
+    "amenity": "theatre",
+    "building": "yes",
+    "name": "Театр имени Станиславского"
+  }
+},
+{
+  "type": "way",
+  "id": 53369553,
+  "timestamp": "2026-10-23T12:08:38Z",
+  "version": 11,
+  "changeset": 190926350,
+  "user": "Aianov",
+  "uid": 20180657,
+  "center": {
+    "lat": 49.8051515,
+    "lon": 73.0850003
+  },
+  "nodes": [
+    674908788,
+    674908791,
+    674908778,
+    674908781,
+    5736310077,
+    5736310078,
+    674908809,
+    5736310079,
+    674908875,
+    674908878,
+    674908788
+  ],
+  "tags": {
+    "addr:housenumber": "49",
+    "addr:street": "проспект Бухар-жырау",
+    "building": "yes",
+    "building:levels": "10",
+    "name": "Қазақстан",
+    "name:ru": "Казахстан",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 53369556,
+  "timestamp": "2026-10-23T12:08:38Z",
+  "version": 11,
+  "changeset": 190926350,
+  "user": "Aianov",
+  "uid": 20180657,
+  "center": {
+    "lat": 49.8059772,
+    "lon": 73.0849851
+  },
+  "nodes": [
+    674908864,
+    674908858,
+    674908861,
+    674908866,
+    674908811,
+    674908822,
+    674908828,
+    674908864
+  ],
+  "tags": {
+    "addr:housenumber": "47",
+    "addr:street": "проспект Бухар-жырау",
+    "building": "yes",
+    "building:levels": "5",
+    "email": "info@ecomuseum.kz",
+    "name": "Экомұражай",
+    "name:en": "Ecological Museum",
+    "name:ru": "ЭкоМузей",
+    "phone": "+77212413344",
+    "tourism": "museum",
+    "website": "https://ecomuseum.kz/"
+  }
+},
+{
+  "type": "way",
+  "id": 53436655,
+  "timestamp": "2023-07-08T12:16:55Z",
+  "version": 6,
+  "changeset": 138261697,
+  "user": "literan",
+  "uid": 830106,
+  "center": {
+    "lat": 49.8152803,
+    "lon": 73.1068907
+  },
+  "nodes": [
+    674780440,
+    674780439,
+    674780426,
+    674780428,
+    674780437,
+    674780427,
+    674780425,
+    674780430,
+    674780433,
+    674780424,
+    674780423,
+    674780447,
+    674780431,
+    674780445,
+    674780446,
+    674780429,
+    674780436,
+    674780434,
+    674780441,
+    674780442,
+    674780440
+  ],
+  "tags": {
+    "addr:city": "Караганда",
+    "addr:housenumber": "49/1",
+    "addr:street": "Проспект Назарбаева",
+    "amenity": "restaurant",
+    "building": "yes",
+    "contact:instagram": "https://www.instagram.com/lifegarden_krg/",
+    "contact:phone": "+77754639440",
+    "name": "Life garden restaurant.",
+    "opening_hours": "Tu-Fr 12:00-00:00; Sa, Su 10:00-00:00"
+  }
+},
+{
+  "type": "way",
+  "id": 53436918,
+  "timestamp": "2026-10-04T10:25:36Z",
+  "version": 13,
+  "changeset": 189970931,
+  "user": "Mir76",
+  "uid": 204582,
+  "center": {
+    "lat": 49.8133265,
+    "lon": 73.0899064
+  },
+  "nodes": [
+    674780353,
+    674780351,
+    674780341,
+    14247818402,
+    14247818403,
+    14247818404,
+    14247818401,
+    674780357,
+    674780358,
+    14247722437,
+    674780354,
+    14247722434,
+    14247722435,
+    674780353
+  ],
+  "tags": {
+    "addr:checked": "yes",
+    "addr:city": "Караганда",
+    "addr:housenumber": "15",
+    "addr:street": "Проспект Нурсултана Назарбаева",
+    "building": "yes",
+    "building:levels": "3",
+    "name": "ТД Галерея",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 53841097,
+  "timestamp": "2026-10-23T12:08:38Z",
+  "version": 8,
+  "changeset": 190926350,
+  "user": "Aianov",
+  "uid": 20180657,
+  "center": {
+    "lat": 49.8152459,
+    "lon": 73.0818565
+  },
+  "nodes": [
+    679747570,
+    679747569,
+    679747571,
+    679747568,
+    679747570
+  ],
+  "tags": {
+    "addr:city": "Караганда",
+    "addr:housenumber": "7",
+    "addr:street": "улица Костенко",
+    "amenity": "theatre",
+    "building": "yes",
+    "building:levels": "2",
+    "name": "Шалқым",
+    "name:kk": "Шалқым",
+    "name:ru": "Шалкыма",
+    "theatre:type": "concert_hall",
+    "wikidata": "Q56417153"
+  }
+},
+{
+  "type": "way",
+  "id": 54044279,
+  "timestamp": "2017-04-30T09:30:41Z",
+  "version": 4,
+  "changeset": 48276838,
+  "user": "JanTernary08880",
+  "uid": 5758250,
+  "center": {
+    "lat": 49.8109972,
+    "lon": 73.0941615
+  },
+  "nodes": [
+    681477961,
+    681477940,
+    681477936,
+    681477947,
+    4826663479,
+    681477949,
+    681477945,
+    681477942,
+    4826663494,
+    4826663497,
+    684318780,
+    684318779,
+    684318778,
+    684318782,
+    684318781,
+    681477957,
+    681477959,
+    681477961
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Парк Победы"
+  }
+},
+{
+  "type": "way",
+  "id": 54049106,
+  "timestamp": "2026-08-11T01:13:41Z",
+  "version": 5,
+  "changeset": 187259224,
+  "user": "Ruslan Fatih",
+  "uid": 12875574,
+  "center": {
+    "lat": 49.7974311,
+    "lon": 73.0909245
+  },
+  "nodes": [
+    681595662,
+    681595661,
+    681595659,
+    681595658,
+    681595662
+  ],
+  "tags": {
+    "addr:housenumber": "75/4",
+    "addr:street": "проспект Бухар-жырау",
+    "amenity": "fast_food",
+    "brand": "Food Solutions",
+    "building": "yes",
+    "contact:email": "info@foodsolutions.kz",
+    "contact:facebook": "https://www.facebook.com/mcd.kazakhstan/",
+    "contact:instagram": "https://www.instagram.com/mcdonalds.kaz/",
+    "contact:phone": "+7 721 290 3117;+7 727 332 4020",
+    "contact:website": "https://foodsolutions.kz/",
+    "cuisine": "burger;chicken;kebab;fries;donut;wings",
+    "diet:halal": "yes",
+    "drive_through": "yes",
+    "internet_access": "wlan",
+    "name": "I'm",
+    "not:brand:wikidata": "Q118149812",
+    "opening_hours": "Mo-Su 05:00-04:00",
+    "operator": "Food Solutions",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 54417224,
+  "timestamp": "2022-06-29T08:52:30Z",
+  "version": 11,
+  "changeset": 122991329,
+  "user": "Dante Devil",
+  "uid": 15454530,
+  "center": {
+    "lat": 49.7880608,
+    "lon": 73.1069619
+  },
+  "nodes": [
+    685538873,
+    9414425170,
+    685538867,
+    685538874,
+    4800668087,
+    4800668086,
+    685538871,
+    685538872,
+    685538873
+  ],
+  "tags": {
+    "addr:housenumber": "ст1/29",
+    "addr:street": "улица Космонавтов",
+    "building": "yes",
+    "name": "ТАИР",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 54419670,
+  "timestamp": "2025-06-04T09:11:55Z",
+  "version": 9,
+  "changeset": 167168312,
+  "user": "Jay May",
+  "uid": 694371,
+  "center": {
+    "lat": 49.8190946,
+    "lon": 73.1055923
+  },
+  "nodes": [
+    685565898,
+    685565945,
+    685565895,
+    685565944,
+    685565915,
+    685565897,
+    685565898
+  ],
+  "tags": {
+    "addr:city": "Караганда",
+    "addr:housenumber": "56/3",
+    "addr:street": "Проспект Нурсултана Назарбаева",
+    "building": "yes",
+    "int_name": "QarMTW sport keşeni",
+    "leisure": "sports_centre",
+    "name": "ҚарМТУ спорт кешені",
+    "name:kk": "ҚарМТУ спорт кешені",
+    "name:ru": "Спорткомплекс КарГТУ"
+  }
+},
+{
+  "type": "way",
+  "id": 54420309,
+  "timestamp": "2022-06-28T12:08:18Z",
+  "version": 8,
+  "changeset": 122954624,
+  "user": "Dante Devil",
+  "uid": 15454530,
+  "center": {
+    "lat": 49.8212547,
+    "lon": 73.1073726
+  },
+  "nodes": [
+    685592285,
+    685592295,
+    685592293,
+    685592279,
+    685592285
+  ],
+  "tags": {
+    "addr:city": "Караганда",
+    "addr:housenumber": "61/1",
+    "addr:street": "улица Абая",
+    "amenity": "cinema",
+    "building": "yes",
+    "name": "Кинотеатр им. Ленина"
+  }
+},
+{
+  "type": "way",
+  "id": 55494236,
+  "timestamp": "2016-12-04T05:55:12Z",
+  "version": 6,
+  "changeset": 44150993,
+  "user": "chnav",
+  "uid": 248768,
+  "center": {
+    "lat": 49.8590936,
+    "lon": 73.1922942
+  },
+  "nodes": [
+    697321544,
+    697321543,
+    697321546,
+    697321545,
+    697321544
+  ],
+  "tags": {
+    "addr:city": "Караганда",
+    "addr:housenumber": "25/1",
+    "addr:street": "Винницкая улица",
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Алтын"
+  }
+},
+{
+  "type": "way",
+  "id": 70543114,
+  "timestamp": "2016-01-24T20:01:20Z",
+  "version": 3,
+  "changeset": 36783387,
+  "user": "parukhin",
+  "uid": 519501,
+  "center": {
+    "lat": 49.8061055,
+    "lon": 73.0663196
+  },
+  "nodes": [
+    841893382,
+    841893357,
+    841893380,
+    841893363,
+    841893382
+  ],
+  "tags": {
+    "amenity": "cafe",
+    "name": "5-й элемент"
+  }
+},
+{
+  "type": "way",
+  "id": 71195592,
+  "timestamp": "2017-09-07T04:47:43Z",
+  "version": 4,
+  "changeset": 51798214,
+  "user": "Rusto",
+  "uid": 531059,
+  "center": {
+    "lat": 49.8145410,
+    "lon": 73.1189896
+  },
+  "nodes": [
+    847575248,
+    847575295,
+    847575347,
+    847575321,
+    847575248
+  ],
+  "tags": {
+    "addr:housenumber": "39",
+    "addr:street": "улица Пичугина",
+    "addr:unit": "37",
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "Кафе \"Кироги\""
+  }
+},
+{
+  "type": "way",
+  "id": 71245565,
+  "timestamp": "2026-06-29T21:41:34Z",
+  "version": 17,
+  "changeset": 184820417,
+  "user": "huronOSM",
+  "uid": 21167494,
+  "center": {
+    "lat": 49.8022915,
+    "lon": 73.0729352
+  },
+  "nodes": [
+    848076121,
+    10883103793,
+    848076099,
+    848076136,
+    848076144,
+    5903936923,
+    1259782957,
+    8841712082,
+    848076096,
+    8855866540,
+    848076158,
+    848076132,
+    848076167,
+    828826434,
+    848076196,
+    827785707,
+    827785675,
+    2452436140,
+    827785651,
+    2452436138,
+    2452436137,
+    827785680,
+    2452436136,
+    2452436135,
+    686402487,
+    10753336801,
+    2452436134,
+    2452436133,
+    2452436132,
+    2452436131,
+    13976022050,
+    686402508,
+    2452436125,
+    2452436127,
+    13975997082,
+    2452436129,
+    2452436128,
+    828764143,
+    2452436124,
+    2452436123,
+    2452436118,
+    13005939867,
+    5277335103,
+    2452436120,
+    2452436122,
+    2452436121,
+    2452436117,
+    2452436113,
+    2452436116,
+    686402494,
+    2452436112,
+    2452436111,
+    989355451,
+    686402503,
+    686402504,
+    686402505,
+    986781359,
+    986781264,
+    686402506,
+    686402507,
+    686402498,
+    686402499,
+    686402501,
+    686402502,
+    686402496,
+    1294981823,
+    1294981807,
+    1294981840,
+    686402497,
+    1294981800,
+    1294981838,
+    1294981819,
+    686402495,
+    10753336796,
+    10753336798,
+    10753336797,
+    686402492,
+    686402493,
+    11980930436,
+    11980887246,
+    686402488,
+    686402490,
+    5449992955,
+    11980991298,
+    686402491,
+    686402484,
+    686402485,
+    686402483,
+    848076189,
+    5903936924,
+    848076154,
+    848076163,
+    1259824850,
+    848076202,
+    848076119,
+    848076139,
+    848076121
+  ],
+  "tags": {
+    "int_name": "Ortalıq sayabaq",
+    "leisure": "park",
+    "name": "Орталық саябақ",
+    "name:en": "Central Park",
+    "name:kk": "Орталық саябақ",
+    "name:ru": "Центральный парк"
+  }
+},
+{
+  "type": "way",
+  "id": 81674512,
+  "timestamp": "2025-03-27T12:23:48Z",
+  "version": 2,
+  "changeset": 164161756,
+  "user": "Jay May",
+  "uid": 694371,
+  "center": {
+    "lat": 49.8931223,
+    "lon": 73.1969238
+  },
+  "nodes": [
+    951757664,
+    951758054,
+    951758403,
+    951758177,
+    951757607,
+    951757835,
+    951758121,
+    951757948,
+    951758309,
+    951757666,
+    951757891,
+    951757776,
+    951757664
+  ],
+  "tags": {
+    "int_name": "Qazaqstannıñ 50 jıldığı atındağı sayabaq",
+    "leisure": "park",
+    "name": "Қазақстанның 50 жылдығы атындағы саябақ",
+    "name:kk": "Қазақстанның 50 жылдығы атындағы саябақ",
+    "name:ru": "Парк им. 50-летия Казахстана"
+  }
+},
+{
+  "type": "way",
+  "id": 85203459,
+  "timestamp": "2025-06-04T09:18:35Z",
+  "version": 4,
+  "changeset": 167168586,
+  "user": "Jay May",
+  "uid": 694371,
+  "center": {
+    "lat": 49.8186082,
+    "lon": 73.0731392
+  },
+  "nodes": [
+    988110433,
+    988102380,
+    988102236,
+    988102359,
+    988102198,
+    988102327,
+    988110433
+  ],
+  "tags": {
+    "addr:housenumber": "1/4",
+    "addr:street": "Инженерная улица",
+    "building": "yes",
+    "int_name": "Sport mektebi",
+    "leisure": "sports_centre",
+    "name": "Спорт мектебі",
+    "name:kk": "Спорт мектебі",
+    "name:ru": "Спортивная школа"
+  }
+},
+{
+  "type": "way",
+  "id": 85204366,
+  "timestamp": "2026-04-03T18:27:41Z",
+  "version": 5,
+  "changeset": 180825777,
+  "user": "Hidden Mountain",
+  "uid": 14202257,
+  "center": {
+    "lat": 49.8192210,
+    "lon": 73.0739486
+  },
+  "nodes": [
+    988110427,
+    12620513139,
+    988110425,
+    12620513136,
+    12620513135,
+    988120191,
+    988110449,
+    988110452,
+    988110417,
+    988110427
+  ],
+  "tags": {
+    "int_name": "«Şaxter» stadïonı",
+    "leisure": "stadium",
+    "name": "«Шахтер» стадионы",
+    "name:en": "Shakhter stadium",
+    "name:kk": "«Шахтер» стадионы",
+    "name:ru": "Стадион \"Шахтёр\"",
+    "wikidata": "Q846879",
+    "wikipedia": "kk:Шахтёр (стадион, Қарағанды)"
+  }
+},
+{
+  "type": "way",
+  "id": 85335760,
+  "timestamp": "2012-09-29T08:58:21Z",
+  "version": 3,
+  "changeset": 13293755,
+  "user": "Grizli",
+  "uid": 232480,
+  "center": {
+    "lat": 49.8104591,
+    "lon": 73.0746160
+  },
+  "nodes": [
+    989370965,
+    989371007,
+    989371028,
+    989371082,
+    989370965
+  ],
+  "tags": {
+    "building": "yes",
+    "leisure": "sports_centre",
+    "name": "Sport Line"
+  }
+},
+{
+  "type": "way",
+  "id": 88853856,
+  "timestamp": "2023-01-26T13:29:16Z",
+  "version": 7,
+  "changeset": 131732826,
+  "user": "weed514",
+  "uid": 3272290,
+  "center": {
+    "lat": 49.7746029,
+    "lon": 73.1510804
+  },
+  "nodes": [
+    1031143300,
+    1031142486,
+    1031142512,
+    1031143109,
+    1031143964,
+    1031143869,
+    1031143846,
+    1031143208,
+    1031143819,
+    1031142543,
+    1031143134,
+    1031142454,
+    1031143300
+  ],
+  "tags": {
+    "addr:checked": "yes",
+    "addr:city": "Караганда",
+    "addr:housenumber": "9",
+    "addr:street": "улица Муканова",
+    "building": "yes",
+    "name": "ТД Раха",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 94999921,
+  "timestamp": "2026-08-01T21:34:21Z",
+  "version": 2,
+  "changeset": 186783312,
+  "user": "huronOSM",
+  "uid": 21167494,
+  "center": {
+    "lat": 49.8073474,
+    "lon": 73.0556124
+  },
+  "nodes": [
+    1102389178,
+    1102389161,
+    1102389157,
+    1102389180,
+    1102389178
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Сквер памяти жертвам политических репрессий"
+  }
+},
+{
+  "type": "way",
+  "id": 96597298,
+  "timestamp": "2026-04-15T05:23:16Z",
+  "version": 6,
+  "changeset": 181349824,
+  "user": "Dacha2",
+  "uid": 23379063,
+  "center": {
+    "lat": 49.8549394,
+    "lon": 73.1918152
+  },
+  "nodes": [
+    1118923780,
+    2376046891,
+    1118923863,
+    1118923769,
+    1118923880,
+    1118923780
+  ],
+  "tags": {
+    "building:levels": "2",
+    "building:part": "yes",
+    "name": "Умай",
+    "opening_hours": "10:00-23:00",
+    "shop": "mall",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 110971439,
+  "timestamp": "2026-02-18T17:46:54Z",
+  "version": 4,
+  "changeset": 178736608,
+  "user": "Karagozek",
+  "uid": 19913150,
+  "center": {
+    "lat": 49.7834843,
+    "lon": 73.1579104
+  },
+  "nodes": [
+    1265311681,
+    1265311988,
+    1265311941,
+    1265311723,
+    1265311681
+  ],
+  "tags": {
+    "addr:city": "Караганда",
+    "addr:housenumber": "49/4",
+    "addr:street": "улица Муканова",
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Каркаралы"
+  }
+},
+{
+  "type": "way",
+  "id": 112966009,
+  "timestamp": "2026-10-23T11:56:16Z",
+  "version": 3,
+  "changeset": 190925918,
+  "user": "Aianov",
+  "uid": 20180657,
+  "center": {
+    "lat": 49.7873500,
+    "lon": 73.0721099
+  },
+  "nodes": [
+    831903143,
+    831903175,
+    831903212,
+    831903157,
+    1259781699,
+    1282647248,
+    831903207,
+    831903141,
+    831903173,
+    831903242,
+    831903163,
+    831903199,
+    831903156,
+    831903234,
+    831903255,
+    831903160,
+    831903240,
+    831903205,
+    831903171,
+    831903139,
+    831903216,
+    831903179,
+    831903148,
+    831903226,
+    1282647381,
+    1282647266,
+    831903185,
+    1282647239,
+    1282647308,
+    1282647354,
+    1282647402,
+    831903143
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Ботаникалық бақ",
+    "name:ru": "Ботанический сад"
+  }
+},
+{
+  "type": "way",
+  "id": 112966034,
+  "timestamp": "2026-08-13T17:53:43Z",
+  "version": 7,
+  "changeset": 187404902,
+  "user": "Aianov",
+  "uid": 20180657,
+  "center": {
+    "lat": 49.7862876,
+    "lon": 73.0613694
+  },
+  "nodes": [
+    831903184,
+    5903936919,
+    831903145,
+    10899693761,
+    1282647384,
+    848060155,
+    848060158,
+    1282647284,
+    848060156,
+    1282647377,
+    10899693736,
+    848060171,
+    1282647334,
+    848060153,
+    13852528647,
+    13852528649,
+    13852528648,
+    848076170,
+    831903184
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Хайуанаттар бағы",
+    "name:ru": "Зоопарк",
+    "tourism": "zoo",
+    "wikidata": "Q290283",
+    "wikipedia": "kk:Қарағанды хайуанаттар бағы"
+  }
+},
+{
+  "type": "way",
+  "id": 157721004,
+  "timestamp": "2025-05-19T13:19:35Z",
+  "version": 5,
+  "changeset": 166476525,
+  "user": "Karagozek",
+  "uid": 19913150,
+  "center": {
+    "lat": 49.7982420,
+    "lon": 73.1588406
+  },
+  "nodes": [
+    1699815231,
+    1699815230,
+    1699815222,
+    1699815229,
+    1699815231
+  ],
+  "tags": {
+    "addr:housenumber": "82",
+    "addr:street": "проспект Шахтёров",
+    "building": "yes",
+    "name": "Magnum",
+    "opening_hours": "24/7",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 157736581,
+  "timestamp": "2024-10-25T21:07:19Z",
+  "version": 4,
+  "changeset": 158355194,
+  "user": "Karagozek",
+  "uid": 19913150,
+  "center": {
+    "lat": 49.7853057,
+    "lon": 73.1330574
+  },
+  "nodes": [
+    1699903943,
+    1699903907,
+    1699903905,
+    1699903899,
+    1699903911,
+    1699903926,
+    1699903929,
+    1699903962,
+    1699903960,
+    1699903965,
+    1699903954,
+    1699903940,
+    1699903943
+  ],
+  "tags": {
+    "addr:city": "Караганда",
+    "addr:housenumber": "16а",
+    "addr:street": "микрорайон Орбита",
+    "building": "yes",
+    "name": "Торговый центр, Auto city",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 157736583,
+  "timestamp": "2017-11-26T15:44:52Z",
+  "version": 5,
+  "changeset": 54098191,
+  "user": "AquariusNox",
+  "uid": 3026005,
+  "center": {
+    "lat": 49.7860975,
+    "lon": 73.1288426
+  },
+  "nodes": [
+    1699904025,
+    1699904010,
+    1699904023,
+    1699904006,
+    1699904016,
+    1699904028,
+    1699904037,
+    1699904029,
+    1699904048,
+    1699904055,
+    1699904054,
+    1699904050,
+    1699904046,
+    1699904052,
+    1699904025
+  ],
+  "tags": {
+    "addr:housenumber": "12/2",
+    "addr:street": "микрорайон Орбита",
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Ресторан \"Форпост\""
+  }
+},
+{
+  "type": "way",
+  "id": 157736592,
+  "timestamp": "2025-06-04T12:08:11Z",
+  "version": 7,
+  "changeset": 167176438,
+  "user": "Jay May",
+  "uid": 694371,
+  "center": {
+    "lat": 49.7841112,
+    "lon": 73.1364737
+  },
+  "nodes": [
+    1699903148,
+    12340606850,
+    1699903155,
+    1699904014,
+    10698695449,
+    1699903148
+  ],
+  "tags": {
+    "int_name": "Jeñis sayabağı",
+    "leisure": "park",
+    "name": "Жеңіс саябағы",
+    "name:kk": "Жеңіс саябағы",
+    "name:ru": "парк Победы",
+    "operator": "Управления парками культуры и отдыха города Караганды"
+  }
+},
+{
+  "type": "way",
+  "id": 157743588,
+  "timestamp": "2025-06-04T12:06:27Z",
+  "version": 10,
+  "changeset": 167176334,
+  "user": "Jay May",
+  "uid": 694371,
+  "center": {
+    "lat": 49.7762936,
+    "lon": 73.1266093
+  },
+  "nodes": [
+    1699963368,
+    10694209556,
+    10694209542,
+    10698610082,
+    10698610083,
+    1699963452,
+    10698610084,
+    10698610085,
+    10702399633,
+    10698610086,
+    10702399632,
+    10702399631,
+    1699963516,
+    1699963512,
+    1699963511,
+    1699963513,
+    1699963583,
+    1699963519,
+    10583695719,
+    12337811998,
+    10583695720,
+    5037389686,
+    1699963433,
+    1699963423,
+    1699963407,
+    1699963410,
+    1699963400,
+    10583695730,
+    10583695731,
+    1699963368
+  ],
+  "tags": {
+    "int_name": "Qazaqstan Täwelsizdiginiñ 10 jıldığı atındağı étnosayabaq",
+    "leisure": "park",
+    "name": "Қазақстан Тәуелсіздігінің 10 жылдығы атындағы этносаябақ",
+    "name:kk": "Қазақстан Тәуелсіздігінің 10 жылдығы атындағы этносаябақ",
+    "name:ru": "Этнопарк им. 10-летия Независимости Казахстана",
+    "operator": "Управления парками культуры и отдыха города Караганды",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 215516722,
+  "timestamp": "2023-11-29T10:24:17Z",
+  "version": 7,
+  "changeset": 144582051,
+  "user": "tg4567",
+  "uid": 12500589,
+  "center": {
+    "lat": 49.7908129,
+    "lon": 73.1362529
+  },
+  "nodes": [
+    2249766283,
+    2249766276,
+    2249766274,
+    2249766278,
+    5037390949,
+    5037390948,
+    5037390950,
+    5037390947,
+    5037390946,
+    2249766283
+  ],
+  "tags": {
+    "addr:housenumber": "13",
+    "addr:street": "Республики проспект",
+    "building": "yes",
+    "leisure": "sports_centre",
+    "name": "Қарағанды-Арена",
+    "name:kk": "Қарағанды-Арена",
+    "name:ru": "Караганды-Арена",
+    "sport": "ice_hockey",
+    "wikidata": "Q4213697",
+    "wikimedia_commons": "Category:Karagandy-Arena",
+    "wikipedia": "en:Karagandy-Arena"
+  }
+},
+{
+  "type": "way",
+  "id": 215516723,
+  "timestamp": "2018-09-13T12:58:48Z",
+  "version": 4,
+  "changeset": 62551063,
+  "user": "dansit",
+  "uid": 1459583,
+  "center": {
+    "lat": 49.7918910,
+    "lon": 73.1334925
+  },
+  "nodes": [
+    2249766288,
+    2249766285,
+    2249766281,
+    2249766286,
+    2249766288
+  ],
+  "tags": {
+    "addr:housenumber": "11/1",
+    "addr:street": "Республики проспект",
+    "building": "yes",
+    "leisure": "sports_centre",
+    "name": "Теннисный Центр",
+    "sport": "tennis"
+  }
+},
+{
+  "type": "way",
+  "id": 242429740,
+  "timestamp": "2018-11-30T12:11:04Z",
+  "version": 9,
+  "changeset": 65042155,
+  "user": "Ayaulym Ybraeva",
+  "uid": 9172232,
+  "center": {
+    "lat": 49.9764329,
+    "lon": 73.2126020
+  },
+  "nodes": [
+    2499037982,
+    2499037983,
+    2499037984,
+    2499037985,
+    2499037982
+  ],
+  "tags": {
+    "addr:city": "Караганда",
+    "addr:housenumber": "129а",
+    "addr:postcode": "100010",
+    "addr:street": "улица Жекибаева",
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Орда",
+    "opening_hours": "09:00-20:00"
+  }
+},
+{
+  "type": "way",
+  "id": 242435227,
+  "timestamp": "2013-10-26T15:13:13Z",
+  "version": 3,
+  "changeset": 18552730,
+  "user": "ta4at",
+  "uid": 1776794,
+  "center": {
+    "lat": 49.9787256,
+    "lon": 73.2171338
+  },
+  "nodes": [
+    2499069390,
+    2499069391,
+    2499069392,
+    2499069393,
+    2499069394,
+    2499069390
+  ],
+  "tags": {
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "Гриль бар"
+  }
+},
+{
+  "type": "way",
+  "id": 242578131,
+  "timestamp": "2016-12-24T10:27:04Z",
+  "version": 4,
+  "changeset": 44642107,
+  "user": "Grizli",
+  "uid": 232480,
+  "center": {
+    "lat": 49.9756438,
+    "lon": 73.2141954
+  },
+  "nodes": [
+    2500460469,
+    2500460470,
+    2500460471,
+    2500460472,
+    2500460469
+  ],
+  "tags": {
+    "addr:city": "Караганда",
+    "addr:housenumber": "21а",
+    "addr:postcode": "100010",
+    "addr:street": "Мануильского улица",
+    "building": "yes",
+    "building:levels": "1",
+    "name": "Нур",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 243017734,
+  "timestamp": "2013-10-26T15:13:13Z",
+  "version": 2,
+  "changeset": 18552730,
+  "user": "ta4at",
+  "uid": 1776794,
+  "center": {
+    "lat": 49.9750725,
+    "lon": 73.2169483
+  },
+  "nodes": [
+    2504592041,
+    2504592042,
+    2504592043,
+    2504592044,
+    2504592045,
+    2504592046,
+    2504592047,
+    2504592048,
+    2504592049,
+    2504592050,
+    2504592051,
+    2504592052,
+    2504592053,
+    2504592054,
+    2504592055,
+    2504592056,
+    2504592041
+  ],
+  "tags": {
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "Пилигрим"
+  }
+},
+{
+  "type": "way",
+  "id": 243018143,
+  "timestamp": "2016-12-24T10:27:04Z",
+  "version": 6,
+  "changeset": 44642107,
+  "user": "Grizli",
+  "uid": 232480,
+  "center": {
+    "lat": 49.9742591,
+    "lon": 73.2192585
+  },
+  "nodes": [
+    2504594586,
+    2504594588,
+    2504594590,
+    2504594591,
+    2504594586
+  ],
+  "tags": {
+    "addr:city": "Караганда",
+    "addr:housenumber": "15/2",
+    "addr:postcode": "100010",
+    "addr:street": "Мануильского улица",
+    "amenity": "cafe",
+    "building": "yes",
+    "building:levels": "1",
+    "name": "Жастар Алеми"
+  }
+},
+{
+  "type": "way",
+  "id": 257227229,
+  "timestamp": "2026-01-15T04:27:00Z",
+  "version": 3,
+  "changeset": 177243681,
+  "user": "Ruslan Fatih",
+  "uid": 12875574,
+  "center": {
+    "lat": 49.9703525,
+    "lon": 73.2117314
+  },
+  "nodes": [
+    2628263287,
+    2628263289,
+    2628263275,
+    2628263285,
+    2628263298,
+    2628263266,
+    2628263269,
+    2628263283,
+    2628263279,
+    2628263268,
+    2628263273,
+    2628263271,
+    2628263291,
+    2628263296,
+    2628263281,
+    2628263293,
+    2628263299,
+    2628263277,
+    2628263287
+  ],
+  "tags": {
+    "leisure": "stadium",
+    "name": "Локомотив",
+    "name:kk": "310 А"
+  }
+},
+{
+  "type": "way",
+  "id": 382603601,
+  "timestamp": "2017-12-10T13:24:28Z",
+  "version": 2,
+  "changeset": 54510290,
+  "user": "toyotagps",
+  "uid": 528240,
+  "center": {
+    "lat": 49.8189194,
+    "lon": 73.0799633
+  },
+  "nodes": [
+    3858184696,
+    3858184697,
+    3858184698,
+    3858184699,
+    3858184696
+  ],
+  "tags": {
+    "addr:city": "Караганда",
+    "addr:housenumber": "9/1",
+    "addr:street": "Сатпаева улица",
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "PECULIAR"
+  }
+},
+{
+  "type": "way",
+  "id": 428697148,
+  "timestamp": "2025-04-14T18:35:41Z",
+  "version": 3,
+  "changeset": 164952686,
+  "user": "Rico557",
+  "uid": 3281808,
+  "center": {
+    "lat": 49.8048892,
+    "lon": 73.1078337
+  },
+  "nodes": [
+    4277816349,
+    4277816350,
+    4277816352,
+    4277816351,
+    4277816349
+  ],
+  "tags": {
+    "addr:city": "Караганда",
+    "addr:housenumber": "147/1",
+    "addr:street": "улица Новосёлов",
+    "amenity": "cafe",
+    "building": "retail",
+    "contact:phone": "+77003644298;+77212515383",
+    "cuisine": "regional",
+    "internet_access": "no",
+    "name": "Кымызхана",
+    "smoking": "outside"
+  }
+},
+{
+  "type": "way",
+  "id": 456940138,
+  "timestamp": "2016-12-01T09:10:38Z",
+  "version": 1,
+  "changeset": 44081236,
+  "user": "Iv_Vika",
+  "uid": 4906730,
+  "center": {
+    "lat": 49.8560853,
+    "lon": 73.1915837
+  },
+  "nodes": [
+    4531658233,
+    4531658234,
+    4531658235,
+    4531658236,
+    4531658233
+  ],
+  "tags": {
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "Достар"
+  }
+},
+{
+  "type": "way",
+  "id": 490481894,
+  "timestamp": "2026-08-12T08:24:38Z",
+  "version": 3,
+  "changeset": 187324645,
+  "user": "huronOSM",
+  "uid": 21167494,
+  "center": {
+    "lat": 49.8102258,
+    "lon": 73.0951944
+  },
+  "nodes": [
+    4826663490,
+    4826663491,
+    4826663492,
+    14089243646,
+    14089243649,
+    14089243650,
+    14089243651,
+    14089243648,
+    14089243647,
+    4826663493,
+    4826663490
+  ],
+  "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "Мәңгілік алау",
+    "name:en": "Eternal flame",
+    "name:kk": "Мәңгілік алау",
+    "name:ru": "Вечный огонь",
+    "tourism": "attraction",
+    "wikidata": "Q63243643",
+    "wikipedia": "ru:Вечный огонь (Караганда)"
+  }
+},
+{
+  "type": "way",
+  "id": 652287475,
+  "timestamp": "2018-12-04T11:40:42Z",
+  "version": 1,
+  "changeset": 65157205,
+  "user": "ChernEvgen",
+  "uid": 5576424,
+  "center": {
+    "lat": 49.9002357,
+    "lon": 73.0863518
+  },
+  "nodes": [
+    6115531397,
+    6115531398,
+    6115531399,
+    669921188,
+    6115531397
+  ],
+  "tags": {
+    "addr:city": "Караганда",
+    "addr:housenumber": "14",
+    "addr:street": "22 мкр",
+    "building": "yes",
+    "leisure": "amusement_arcade",
+    "name": "Игротека",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "way",
+  "id": 727843961,
+  "timestamp": "2024-11-18T18:54:32Z",
+  "version": 2,
+  "changeset": 159295746,
+  "user": "Karagozek",
+  "uid": 19913150,
+  "center": {
+    "lat": 49.8065804,
+    "lon": 73.1523858
+  },
+  "nodes": [
+    6820738546,
+    6820738545,
+    6820738544,
+    6820738543,
+    6820738546
+  ],
+  "tags": {
+    "addr:housenumber": "ст921",
+    "addr:street": "​134-й учетный квартал",
+    "building": "yes",
+    "building:levels": "1",
+    "name": "Global City",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 987907525,
+  "timestamp": "2022-06-28T12:08:18Z",
+  "version": 2,
+  "changeset": 122954624,
+  "user": "Dante Devil",
+  "uid": 15454530,
+  "center": {
+    "lat": 49.8210790,
+    "lon": 73.1109133
+  },
+  "nodes": [
+    9131342322,
+    9131342323,
+    9131342326,
+    9131342327,
+    9131342322
+  ],
+  "tags": {
+    "addr:housenumber": "28/2",
+    "addr:street": "улица Терешковой",
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "Столовка"
+  }
+},
+{
+  "type": "way",
+  "id": 1020733718,
+  "timestamp": "2022-01-13T04:18:54Z",
+  "version": 1,
+  "changeset": 116089615,
+  "user": "Maax1976",
+  "uid": 13526659,
+  "center": {
+    "lat": 49.7894721,
+    "lon": 73.1029176
+  },
+  "nodes": [
+    9414367465,
+    9414367466,
+    9414367467,
+    9414367468,
+    9414367465
+  ],
+  "tags": {
+    "amenity": "fast_food",
+    "brand": "Бургер Кинг",
+    "brand:en": "Burger King",
+    "brand:ru": "Бургер Кинг",
+    "brand:wikidata": "Q177054",
+    "brand:wikipedia": "en:Burger King",
+    "building": "yes",
+    "cuisine": "burger",
+    "name": "Бургер Кинг",
+    "name:en": "Burger King",
+    "name:ru": "Бургер Кинг",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1034791243,
+  "timestamp": "2022-06-29T08:52:30Z",
+  "version": 2,
+  "changeset": 122991329,
+  "user": "Dante Devil",
+  "uid": 15454530,
+  "center": {
+    "lat": 49.7981131,
+    "lon": 73.1273522
+  },
+  "nodes": [
+    9532356168,
+    9532356169,
+    9532356170,
+    9532356171,
+    9532356168
+  ],
+  "tags": {
+    "addr:housenumber": "34",
+    "addr:street": "улица Гудермесская",
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "Korean town"
+  }
+},
+{
+  "type": "way",
+  "id": 1149956103,
+  "timestamp": "2026-09-24T17:03:57Z",
+  "version": 3,
+  "changeset": 189508553,
+  "user": "Mir76",
+  "uid": 204582,
+  "center": {
+    "lat": 49.8682642,
+    "lon": 73.1103454
+  },
+  "nodes": [
+    10697668791,
+    14212404044,
+    14212404045,
+    10697668792,
+    10697668793,
+    14212404042,
+    14212404041,
+    14212404043,
+    14212404040,
+    14212404039,
+    10697668794,
+    10697668795,
+    10697668796,
+    14212404038,
+    14212404037,
+    10697668797,
+    10697668798,
+    10697668791
+  ],
+  "tags": {
+    "building": "ruins",
+    "historic": "ruins",
+    "int_name": "Qazdramteatrdıñ eski ğïmaratı",
+    "name": "Қаздрамтеатрдың ескі ғимараты",
+    "name:kk": "Қаздрамтеатрдың ескі ғимараты",
+    "name:ru": "Старое здание Каздрамтеатра",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 1159381534,
+  "timestamp": "2023-10-20T09:39:40Z",
+  "version": 2,
+  "changeset": 142860394,
+  "user": "murskey",
+  "uid": 20489076,
+  "center": {
+    "lat": 49.8090879,
+    "lon": 73.1087514
+  },
+  "nodes": [
+    10781669186,
+    10781669187,
+    10781669188,
+    10781669189,
+    10781669190,
+    10781669191,
+    10781669192,
+    10781669186
+  ],
+  "tags": {
+    "addr:street": "проспект Нуркена Абдирова",
+    "leisure": "park",
+    "name": "Аллея",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "way",
+  "id": 1328242532,
+  "timestamp": "2024-10-25T21:11:29Z",
+  "version": 1,
+  "changeset": 158355282,
+  "user": "Karagozek",
+  "uid": 19913150,
+  "center": {
+    "lat": 49.7867729,
+    "lon": 73.1353277
+  },
+  "nodes": [
+    12288873904,
+    12288873905,
+    12288873906,
+    12288873907,
+    12288873904
+  ],
+  "tags": {
+    "addr:city": "Караганда",
+    "addr:housenumber": "ст32/1",
+    "addr:place": "микрорайон Орбита",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "regional",
+    "name": "TURAN-EL",
+    "opening_hours": "Mo-Su 12:00-23:00"
+  }
+},
+{
+  "type": "way",
+  "id": 1328366903,
+  "timestamp": "2024-11-13T20:59:40Z",
+  "version": 3,
+  "changeset": 159107483,
+  "user": "Karagozek",
+  "uid": 19913150,
+  "center": {
+    "lat": 49.7813004,
+    "lon": 73.1274374
+  },
+  "nodes": [
+    12289961593,
+    12289961595,
+    12289961596,
+    12337946911,
+    12289961594,
+    12289961593
+  ],
+  "tags": {
+    "addr:city": "Караганда",
+    "addr:housenumber": "67/1А",
+    "addr:street": "улица Камали Дюсембекова",
+    "amenity": "bar",
+    "building": "yes",
+    "name": "Old School"
+  }
+},
+{
+  "type": "way",
+  "id": 1335143404,
+  "timestamp": "2024-11-18T19:44:10Z",
+  "version": 1,
+  "changeset": 159297753,
+  "user": "Karagozek",
+  "uid": 19913150,
+  "center": {
+    "lat": 49.7852322,
+    "lon": 73.1093305
+  },
+  "nodes": [
+    12351971721,
+    12351971722,
+    12351971723,
+    12351971724,
+    12351971721
+  ],
+  "tags": {
+    "addr:city": "Караганда",
+    "addr:housenumber": "85/2",
+    "addr:street": "проспект Бухар-жырау",
+    "building": "yes",
+    "name": "Technodom.kz",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1349900953,
+  "timestamp": "2025-01-10T04:02:03Z",
+  "version": 1,
+  "changeset": 161190852,
+  "user": "Rondfor(dina)",
+  "uid": 22366835,
+  "center": {
+    "lat": 49.7995924,
+    "lon": 73.1677606
+  },
+  "nodes": [
+    12487610065,
+    12487610066,
+    12487610067,
+    12487610068,
+    12487610065
+  ],
+  "tags": {
+    "addr:city": "Караганда",
+    "addr:housenumber": "123",
+    "addr:postcode": "100000",
+    "addr:street": "невская",
+    "amenity": "cafe",
+    "building": "yes",
+    "cuisine": "grill",
+    "internet_access": "yes",
+    "name": "бар",
+    "opening_hours": "22:00-08:00"
+  }
+},
+{
+  "type": "way",
+  "id": 1412811312,
+  "timestamp": "2025-07-06T18:38:38Z",
+  "version": 1,
+  "changeset": 168574246,
+  "user": "huronOSM",
+  "uid": 21167494,
+  "center": {
+    "lat": 49.8081375,
+    "lon": 73.0803166
+  },
+  "nodes": [
+    12983303347,
+    12983303348,
+    12983303349,
+    12983303350,
+    12983303347
+  ],
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "burger",
+    "name": "Two Brothers Burgers",
+    "phone": "+77212785599"
+  }
+},
+{
+  "type": "way",
+  "id": 1412994659,
+  "timestamp": "2025-07-07T09:20:57Z",
+  "version": 1,
+  "changeset": 168594753,
+  "user": "huronOSM",
+  "uid": 21167494,
+  "center": {
+    "lat": 49.8060917,
+    "lon": 73.0781978
+  },
+  "nodes": [
+    12985293156,
+    12985293157,
+    12985293158,
+    12985293159,
+    12985293156
+  ],
+  "tags": {
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "Fontan"
+  }
+},
+{
+  "type": "way",
+  "id": 1412994662,
+  "timestamp": "2025-07-07T09:20:57Z",
+  "version": 1,
+  "changeset": 168594753,
+  "user": "huronOSM",
+  "uid": 21167494,
+  "center": {
+    "lat": 49.8065282,
+    "lon": 73.0777240
+  },
+  "nodes": [
+    12985293164,
+    12985293165,
+    12985293166,
+    12985293167,
+    12985293164
+  ],
+  "tags": {
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "The Tale"
+  }
+},
+{
+  "type": "way",
+  "id": 1448414084,
+  "timestamp": "2025-11-08T13:58:07Z",
+  "version": 1,
+  "changeset": 174377617,
+  "user": "Karagozek",
+  "uid": 19913150,
+  "center": {
+    "lat": 49.7867302,
+    "lon": 73.1519703
+  },
+  "nodes": [
+    13289073649,
+    13289073656,
+    13289073657,
+    13289073658,
+    13289073659,
+    13289073660,
+    13289073661,
+    13289073662,
+    13289073651,
+    13289073649
+  ],
+  "tags": {
+    "addr:housenumber": "30",
+    "addr:place": "Степной-4",
+    "building": "yes",
+    "name": "Торговый дом \"Алмаз\"",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1533602342,
+  "timestamp": "2026-10-23T12:08:38Z",
+  "version": 2,
+  "changeset": 190926350,
+  "user": "Aianov",
+  "uid": 20180657,
+  "center": {
+    "lat": 49.7999751,
+    "lon": 73.0846571
+  },
+  "nodes": [
+    13975326297,
+    13975326243,
+    13975326244,
+    13975326245,
+    13975326298,
+    13975326246,
+    13975326247,
+    13975326248,
+    13975326249,
+    13975326250,
+    13975326259,
+    13975326260,
+    13975326261,
+    13975326262,
+    13975326263,
+    13975326264,
+    13975326265,
+    13975326266,
+    13975326267,
+    13975326251,
+    13975326252,
+    13975326253,
+    13975326254,
+    13975326255,
+    13975326256,
+    13975326257,
+    13975326258,
+    13975326268,
+    13975326269,
+    13975326296,
+    13975326299,
+    13975326297
+  ],
+  "tags": {
+    "addr:housenumber": "45",
+    "addr:street": "улица Комиссарова",
+    "amenity": "theatre",
+    "building": "yes",
+    "int_name": "Qarağandy tsirkı",
+    "name": "Қарағанды Циркі",
+    "name:en": "Karaganda Circus",
+    "name:kk": "Qarağandy Cirkı",
+    "name:ru": "Карагандинский цирк",
+    "theatre:type": "circus",
+    "wikidata": "Q205955",
+    "wikipedia": "ru:Карагандинский цирк"
+  }
+},
+{
+  "type": "way",
+  "id": 1533610452,
+  "timestamp": "2026-06-29T19:01:31Z",
+  "version": 1,
+  "changeset": 184813449,
+  "user": "huronOSM",
+  "uid": 21167494,
+  "center": {
+    "lat": 49.8002684,
+    "lon": 73.0876980
+  },
+  "nodes": [
+    13975397769,
+    13975397766,
+    13975397777,
+    13975397770,
+    13975397771,
+    13975397783,
+    13975397772,
+    13975397773,
+    13975397774,
+    13975397784,
+    13975397775,
+    13975397776,
+    13975397778,
+    13975397767,
+    13975397768,
+    13975397769
+  ],
+  "tags": {
+    "addr:checked": "yes",
+    "addr:housenumber": "59/2",
+    "addr:street": "проспект Бухар-жырау",
+    "building": "yes",
+    "building:levels": "3",
+    "closed": "no",
+    "name": "CITY MALL",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1533610453,
+  "timestamp": "2026-06-29T19:01:31Z",
+  "version": 1,
+  "changeset": 184813449,
+  "user": "huronOSM",
+  "uid": 21167494,
+  "center": {
+    "lat": 49.8006591,
+    "lon": 73.0884324
+  },
+  "nodes": [
+    13975397766,
+    13975397781,
+    13975397782,
+    13975397783,
+    13975397771,
+    13975397770,
+    13975397777,
+    13975397766
+  ],
+  "tags": {
+    "amenity": "fast_food",
+    "brand": "Бургер Кинг",
+    "brand:en": "Burger King",
+    "brand:ru": "Бургер Кинг",
+    "brand:wikidata": "Q177054",
+    "building": "yes",
+    "cuisine": "burger",
+    "name": "Бургер Кинг",
+    "name:en": "Burger King",
+    "name:ru": "Бургер Кинг",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1533610454,
+  "timestamp": "2026-08-11T01:13:41Z",
+  "version": 2,
+  "changeset": 187259224,
+  "user": "Ruslan Fatih",
+  "uid": 12875574,
+  "center": {
+    "lat": 49.8003733,
+    "lon": 73.0886575
+  },
+  "nodes": [
+    13975397784,
+    13975397779,
+    13975397780,
+    13975397767,
+    13975397778,
+    13975397776,
+    13975397775,
+    13975397784
+  ],
+  "tags": {
+    "alt_name": "Kentucky Fried Chicken",
+    "amenity": "fast_food",
+    "brand": "KFC",
+    "brand:wikidata": "Q524757",
+    "brand:wikipedia": "en:KFC",
+    "building": "yes",
+    "contact:facebook": "https://www.facebook.com/kfckz",
+    "contact:instagram": "https://www.instagram.com/kfc_kz",
+    "contact:phone": "+7 727 334 1156;7797",
+    "contact:vk": "https://vk.com/kfckz",
+    "contact:website": "https://www.kfc-kazakhstan.kz/",
+    "cuisine": "chicken",
+    "name": "KFC",
+    "opening_hours": "Mo-Su 10:00-24:00",
+    "operator": "The Caspian International Restaurants Company",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1533713088,
+  "timestamp": "2026-06-29T21:41:34Z",
+  "version": 1,
+  "changeset": 184820417,
+  "user": "huronOSM",
+  "uid": 21167494,
+  "center": {
+    "lat": 49.7994108,
+    "lon": 73.0820317
+  },
+  "nodes": [
+    13976022052,
+    13976022053,
+    13976022061,
+    13976022055,
+    13976022056,
+    13976022057,
+    13976022058,
+    13976022059,
+    13976022060,
+    13976022062,
+    13976022054,
+    13976022051,
+    13976022052
+  ],
+  "tags": {
+    "addr:housenumber": "45а",
+    "addr:street": "улица Комиссарова",
+    "building": "yes",
+    "int_name": "Jeñil atletïka alañı",
+    "leisure": "sports_centre",
+    "name": "Жеңіл атлетика алаңы",
+    "name:kk": "Жеңіл атлетика алаңы",
+    "name:ru": "Легкоатлетический манеж",
+    "sport": "athletics"
+  }
+},
+{
+  "type": "way",
+  "id": 1548299366,
+  "timestamp": "2026-08-09T12:09:24Z",
+  "version": 1,
+  "changeset": 187176090,
+  "user": "Danil Moiseenko",
+  "uid": 22162994,
+  "center": {
+    "lat": 49.8138579,
+    "lon": 73.1601936
+  },
+  "nodes": [
+    14081971355,
+    14081971356,
+    14081971357,
+    14081971358,
+    14081971355
+  ],
+  "tags": {
+    "building": "yes",
+    "leisure": "sports_centre",
+    "name": "Nomad Arena"
+  }
+},
+{
+  "type": "way",
+  "id": 1549996602,
+  "timestamp": "2026-08-15T19:15:09Z",
+  "version": 1,
+  "changeset": 187504359,
+  "user": "Danil Moiseenko",
+  "uid": 22162994,
+  "center": {
+    "lat": 49.8467537,
+    "lon": 73.1891636
+  },
+  "nodes": [
+    14097586538,
+    14097586539,
+    14097586540,
+    14097586541,
+    14097586542,
+    14097586538
+  ],
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Алтын Орда"
+  }
+},
+{
+  "type": "relation",
+  "id": 21041558,
+  "timestamp": "2026-06-28T22:54:03Z",
+  "version": 1,
+  "changeset": 184766088,
+  "user": "huronOSM",
+  "uid": 21167494,
+  "center": {
+    "lat": 49.8112375,
+    "lon": 73.0798925
+  },
+  "members": [
+    {
+      "type": "way",
+      "ref": 1533362287,
+      "role": "outer"
+    },
+    {
+      "type": "way",
+      "ref": 1533362288,
+      "role": "inner"
+    }
+  ],
+  "tags": {
+    "amenity": "theatre",
+    "building": "yes",
+    "name": "Seifullin Atyndağy Qarağandy Oblystyq Akademialyq Qazaq Drama Teatry",
+    "name:en": "Karaganda Regional Kazakh Drama Theatre named after Säken Seifullin",
+    "name:ru": "Казахский театр имени С. Сейфуллина",
+    "type": "multipolygon",
+    "wikidata": "Q12564043",
+    "wikipedia": "en:Karaganda Regional Kazakh Drama Theatre named after Säken Seifullin"
+  }
+}
+
+  ]
+}

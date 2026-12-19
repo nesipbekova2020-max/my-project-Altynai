@@ -1,0 +1,226 @@
+{
+    "circus":  {
+                   "file":  "/photos/circus.jpg",
+                   "title":  "Цирк - panoramio.jpg",
+                   "author":  "Dmitry Rozhkov",
+                   "license":  "CC BY-SA 3.0",
+                   "licenseUrl":  "https://creativecommons.org/licenses/by-sa/3.0",
+                   "source":  "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%B8%D1%80%D0%BA_-_panoramio.jpg"
+               },
+    "lenin":  {
+                  "file":  "/photos/lenin.jpg",
+                  "title":  "Кинотеатр Ленина.JPG",
+                  "author":  "User:Wassily",
+                  "license":  "CC BY-SA 3.0",
+                  "licenseUrl":  "http://creativecommons.org/licenses/by-sa/3.0/",
+                  "source":  "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B8%D0%BD%D0%BE%D1%82%D0%B5%D0%B0%D1%82%D1%80_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0.JPG"
+              },
+    "citymall":  {
+                     "file":  "/photos/citymall.jpg",
+                     "title":  "City Mall - panoramio.jpg",
+                     "author":  "Dmitry Rozhkov",
+                     "license":  "CC BY-SA 3.0",
+                     "licenseUrl":  "https://creativecommons.org/licenses/by-sa/3.0",
+                     "source":  "https://commons.wikimedia.org/wiki/File:City_Mall_-_panoramio.jpg"
+                 },
+    "tair":  {
+                 "file":  "/photos/tair.jpg",
+                 "title":  "Торговый дом Таир (Караганда).jpg",
+                 "author":  "Aiviq",
+                 "license":  "CC BY-SA 3.0",
+                 "licenseUrl":  "https://creativecommons.org/licenses/by-sa/3.0",
+                 "source":  "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%BE%D1%80%D0%B3%D0%BE%D0%B2%D1%8B%D0%B9_%D0%B4%D0%BE%D0%BC_%D0%A2%D0%B0%D0%B8%D1%80_(%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0).jpg"
+             },
+    "abzal":  {
+                  "file":  "/photos/abzal.jpg",
+                  "title":  "Abzal - panoramio.jpg",
+                  "author":  "Dmitry Rozhkov",
+                  "license":  "CC BY-SA 3.0",
+                  "licenseUrl":  "https://creativecommons.org/licenses/by-sa/3.0",
+                  "source":  "https://commons.wikimedia.org/wiki/File:Abzal_-_panoramio.jpg"
+              },
+    "cum":  {
+                "file":  "/photos/cum.jpg",
+                "title":  "Цум.JPG",
+                "author":  "Photographed by User:Wassily",
+                "license":  "CC BY-SA 3.0",
+                "licenseUrl":  "http://creativecommons.org/licenses/by-sa/3.0/",
+                "source":  "https://commons.wikimedia.org/wiki/File:%D0%A6%D1%83%D0%BC.JPG"
+            },
+    "park":  {
+                 "file":  "/photos/park.jpg",
+                 "title":  "Караганда, ЦПКиО сверху.jpg",
+                 "author":  "Nikolai Bulykin",
+                 "license":  "CC BY-SA 4.0",
+                 "licenseUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                 "source":  "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0,_%D0%A6%D0%9F%D0%9A%D0%B8%D0%9E_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83.jpg"
+             },
+    "parknight":  {
+                      "file":  "/photos/parknight.jpg",
+                      "title":  "Г. Караганда. Вид на центральную аллею городского парка (ранее ЦПКиО им. 30летия ВЛКСМ).jpg",
+                      "author":  "Grin1372Go",
+                      "license":  "CC BY-SA 3.0",
+                      "licenseUrl":  "https://creativecommons.org/licenses/by-sa/3.0",
+                      "source":  "https://commons.wikimedia.org/wiki/File:%D0%93._%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0._%D0%92%D0%B8%D0%B4_%D0%BD%D0%B0_%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%83%D1%8E_%D0%B0%D0%BB%D0%BB%D0%B5%D1%8E_%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BF%D0%B0%D1%80%D0%BA%D0%B0_(%D1%80%D0%B0%D0%BD%D0%B5%D0%B5_%D0%A6%D0%9F%D0%9A%D0%B8%D0%9E_%D0%B8%D0%BC._30%D0%BB%D0%B5%D1%82%D0%B8%D1%8F_%D0%92%D0%9B%D0%9A%D0%A1%D0%9C).jpg"
+                  },
+    "ethnopark":  {
+                      "file":  "/photos/ethnopark.jpg",
+                      "title":  "Караганда, этнопарк сверху.jpg",
+                      "author":  "Nikolai Bulykin",
+                      "license":  "CC BY-SA 4.0",
+                      "licenseUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                      "source":  "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0,_%D1%8D%D1%82%D0%BD%D0%BE%D0%BF%D0%B0%D1%80%D0%BA_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83.jpg"
+                  },
+    "zoo":  {
+                "file":  "/photos/zoo.jpg",
+                "title":  "Bengal tiger Karaganda Zoo.jpg",
+                "author":  "Участник:Pogrebnoj-Alexandroff",
+                "license":  "CC BY 2.5",
+                "licenseUrl":  "https://creativecommons.org/licenses/by/2.5",
+                "source":  "https://commons.wikimedia.org/wiki/File:Bengal_tiger_Karaganda_Zoo.jpg"
+            },
+    "akzholtay":  {
+                      "file":  "/photos/akzholtay.jpg",
+                      "title":  "Ак Жолтай - panoramio.jpg",
+                      "author":  "Dmitry Rozhkov",
+                      "license":  "CC BY-SA 3.0",
+                      "licenseUrl":  "https://creativecommons.org/licenses/by-sa/3.0",
+                      "source":  "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BA_%D0%96%D0%BE%D0%BB%D1%82%D0%B0%D0%B9_-_panoramio.jpg"
+                  },
+    "arena":  {
+                  "file":  "/photos/arena.jpg",
+                  "title":  "Ледовый дворец - panoramio (1).jpg",
+                  "author":  "Nikolay Olkhovoy",
+                  "license":  "CC BY 3.0",
+                  "licenseUrl":  "https://creativecommons.org/licenses/by/3.0",
+                  "source":  "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B5%D0%B4%D0%BE%D0%B2%D1%8B%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80%D0%B5%D1%86_-_panoramio_(1).jpg"
+              },
+    "stadium":  {
+                    "file":  "/photos/stadium.jpg",
+                    "title":  "Shakhtyor Stadium2.JPG",
+                    "author":  "Satkangulov",
+                    "license":  "CC BY-SA 3.0",
+                    "licenseUrl":  "https://creativecommons.org/licenses/by-sa/3.0",
+                    "source":  "https://commons.wikimedia.org/wiki/File:Shakhtyor_Stadium2.JPG"
+                },
+    "tennis":  {
+                   "file":  "/photos/tennis.jpg",
+                   "title":  "Теннисный центр Караганда.jpg",
+                   "author":  "Kaiyr",
+                   "license":  "CC BY-SA 3.0",
+                   "licenseUrl":  "https://creativecommons.org/licenses/by-sa/3.0",
+                   "source":  "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B5%D0%BD%D0%BD%D0%B8%D1%81%D0%BD%D1%8B%D0%B9_%D1%86%D0%B5%D0%BD%D1%82%D1%80_%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0.jpg"
+               },
+    "sportkombinat":  {
+                          "file":  "/photos/sportkombinat.jpg",
+                          "title":  "Dvorec Sporta im. Nurkena Abdirova - panoramio.jpg",
+                          "author":  "Dmitry Rozhkov",
+                          "license":  "CC BY-SA 3.0",
+                          "licenseUrl":  "https://creativecommons.org/licenses/by-sa/3.0",
+                          "source":  "https://commons.wikimedia.org/wiki/File:Dvorec_Sporta_im._Nurkena_Abdirova_-_panoramio.jpg"
+                      },
+    "seifullin":  {
+                      "file":  "/photos/seifullin.jpg",
+                      "title":  "Карагандинский областной казахский драматический театр имени С.Сейфуллина.jpg",
+                      "author":  "Kaiyr",
+                      "license":  "CC BY-SA 3.0",
+                      "licenseUrl":  "https://creativecommons.org/licenses/by-sa/3.0",
+                      "source":  "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%BD%D0%BE%D0%B9_%D0%BA%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D0%BA%D0%B8%D0%B9_%D0%B4%D1%80%D0%B0%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%82%D0%B5%D0%B0%D1%82%D1%80_%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8_%D0%A1.%D0%A1%D0%B5%D0%B9%D1%84%D1%83%D0%BB%D0%BB%D0%B8%D0%BD%D0%B0.jpg"
+                  },
+    "stanislavsky":  {
+                         "file":  "/photos/stanislavsky.jpg",
+                         "title":  "Областной драматический театр в Караганде.jpg",
+                         "author":  "Алеся777",
+                         "license":  "CC BY-SA 4.0",
+                         "licenseUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                         "source":  "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%BD%D0%BE%D0%B9_%D0%B4%D1%80%D0%B0%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%82%D0%B5%D0%B0%D1%82%D1%80_%D0%B2_%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B5.jpg"
+                     },
+    "muzcomedy":  {
+                      "file":  "/photos/muzcomedy.jpg",
+                      "title":  "Театр музыкальной комедии - panoramio.jpg",
+                      "author":  "Nikolay Olkhovoy",
+                      "license":  "CC BY 3.0",
+                      "licenseUrl":  "https://creativecommons.org/licenses/by/3.0",
+                      "source":  "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B5%D0%B0%D1%82%D1%80_%D0%BC%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9_%D0%BA%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D0%B8_-_panoramio.jpg"
+                  },
+    "gornyaki":  {
+                     "file":  "/photos/gornyaki.jpg",
+                     "title":  "Дворец Культуры Горняков г.Караганда.jpg",
+                     "author":  "Алеся777",
+                     "license":  "CC BY-SA 4.0",
+                     "licenseUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                     "source":  "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%D0%9A%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D1%8B_%D0%93%D0%BE%D1%80%D0%BD%D1%8F%D0%BA%D0%BE%D0%B2_%D0%B3.%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0.jpg"
+                 },
+    "gornyakinight":  {
+                          "file":  "/photos/gornyakinight.jpg",
+                          "title":  "Г. Караганда. Дворец культуры горняков проспект Б-Жирау (ранее пр.Советский).jpg",
+                          "author":  "Grin1372Go",
+                          "license":  "CC BY-SA 3.0",
+                          "licenseUrl":  "https://creativecommons.org/licenses/by-sa/3.0",
+                          "source":  "https://commons.wikimedia.org/wiki/File:%D0%93._%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0._%D0%94%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D1%8B_%D0%B3%D0%BE%D1%80%D0%BD%D1%8F%D0%BA%D0%BE%D0%B2_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%91-%D0%96%D0%B8%D1%80%D0%B0%D1%83_(%D1%80%D0%B0%D0%BD%D0%B5%D0%B5_%D0%BF%D1%80.%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B9).jpg"
+                      },
+    "boulevard":  {
+                      "file":  "/photos/boulevard.jpg",
+                      "title":  "Г. Караганда. Бульвар Мира центральная аллея, вид на городской акимат (ранее обл.исполком).jpg",
+                      "author":  "Grin1372Go",
+                      "license":  "CC BY-SA 3.0",
+                      "licenseUrl":  "https://creativecommons.org/licenses/by-sa/3.0",
+                      "source":  "https://commons.wikimedia.org/wiki/File:%D0%93._%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0._%D0%91%D1%83%D0%BB%D1%8C%D0%B2%D0%B0%D1%80_%D0%9C%D0%B8%D1%80%D0%B0_%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%B0%D0%BB%D0%BB%D0%B5%D1%8F,_%D0%B2%D0%B8%D0%B4_%D0%BD%D0%B0_%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%BE%D0%B9_%D0%B0%D0%BA%D0%B8%D0%BC%D0%B0%D1%82_(%D1%80%D0%B0%D0%BD%D0%B5%D0%B5_%D0%BE%D0%B1%D0%BB.%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D0%BA%D0%BE%D0%BC).jpg"
+                  },
+    "railway":  {
+                    "file":  "/photos/railway.jpg",
+                    "title":  "Караганда, детская ЖД (1).jpg",
+                    "author":  "Nikolai Bulykin",
+                    "license":  "CC BY-SA 4.0",
+                    "licenseUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                    "source":  "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0,_%D0%B4%D0%B5%D1%82%D1%81%D0%BA%D0%B0%D1%8F_%D0%96%D0%94_(1).jpg"
+                },
+    "gulder":  {
+                   "file":  "/photos/gulder.jpg",
+                   "title":  "Гульдер.JPG",
+                   "author":  "Айвик",
+                   "license":  "CC BY-SA 3.0",
+                   "licenseUrl":  "https://creativecommons.org/licenses/by-sa/3.0",
+                   "source":  "https://commons.wikimedia.org/wiki/File:%D0%93%D1%83%D0%BB%D1%8C%D0%B4%D0%B5%D1%80.JPG"
+               },
+    "avenue":  {
+                   "file":  "/photos/avenue.jpg",
+                   "title":  "Караганда, проспект Бухар-Жырау сверху.jpg",
+                   "author":  "Nikolai Bulykin",
+                   "license":  "CC BY-SA 4.0",
+                   "licenseUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                   "source":  "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0,_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%91%D1%83%D1%85%D0%B0%D1%80-%D0%96%D1%8B%D1%80%D0%B0%D1%83_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83.jpg"
+               },
+    "museum":  {
+                   "file":  "/photos/museum.jpg",
+                   "title":  "In the museum in Karaganda.JPG",
+                   "author":  "Blyalova",
+                   "license":  "CC BY-SA 3.0",
+                   "licenseUrl":  "https://creativecommons.org/licenses/by-sa/3.0",
+                   "source":  "https://commons.wikimedia.org/wiki/File:In_the_museum_in_Karaganda.JPG"
+               },
+    "independence":  {
+                         "file":  "/photos/independence.jpg",
+                         "title":  "Площадь Независимости в Караганде.jpg",
+                         "author":  "Алеся777",
+                         "license":  "CC BY-SA 4.0",
+                         "licenseUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                         "source":  "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C_%D0%9D%D0%B5%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8_%D0%B2_%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B5.jpg"
+                     },
+    "fedorovka":  {
+                      "file":  "/photos/fedorovka.jpg",
+                      "title":  "Федоровское водохранилище Караганда. Панарама.jpg",
+                      "author":  "Kaiyr",
+                      "license":  "CC BY-SA 4.0",
+                      "licenseUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                      "source":  "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%B5%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B5_%D0%B2%D0%BE%D0%B4%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B8%D0%BB%D0%B8%D1%89%D0%B5_%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0._%D0%9F%D0%B0%D0%BD%D0%B0%D1%80%D0%B0%D0%BC%D0%B0.jpg"
+                  },
+    "picasso":  {
+                    "file":  "/photos/picasso.jpg",
+                    "title":  "Кафе \"Пикассо\" - panoramio.jpg",
+                    "author":  "Nikolay Olkhovoy",
+                    "license":  "CC BY 3.0",
+                    "licenseUrl":  "https://creativecommons.org/licenses/by/3.0",
+                    "source":  "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%84%D0%B5_%22%D0%9F%D0%B8%D0%BA%D0%B0%D1%81%D1%81%D0%BE%22_-_panoramio.jpg"
+                }
+}

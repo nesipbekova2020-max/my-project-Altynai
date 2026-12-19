@@ -1,0 +1,13 @@
+{
+    "version":  "0.0.1",
+    "configurations":  [
+                           {
+                               "port":  3000,
+                               "runtimeExecutable":  "runtime\\node.exe",
+                               "name":  "afisha",
+                               "runtimeArgs":  [
+                                                   "server/server.js"
+                                               ]
+                           }
+                       ]
+}
